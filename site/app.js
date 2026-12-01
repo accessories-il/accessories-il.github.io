@@ -149,15 +149,15 @@ async function loadData() {
   } catch {
     state.extras = {};
   }
-  // סדר הבית: לפי CATEGORY_ORDER, ובתוך כל מחלקה קודם מוצרים עם מפרט ותמונות נוספות
-  const hasExtras = (p) => (state.extras[String(p.sku || "").trim().toUpperCase()] ? 0 : 1);
+  state.prices = prices;
+  // סדר המוצרים: לפי CATEGORY_ORDER, ובתוך כל מחלקה לפי מחיר עולה (בלי מחיר - בסוף המחלקה)
   const rank = (p) => {
     const i = CATEGORY_ORDER.indexOf(p.category);
     return i < 0 ? CATEGORY_ORDER.length : i; // מחלקה לא מוכרת - בסוף
   };
-  state.products = products.sort((x, y) => rank(x) - rank(y) || hasExtras(x) - hasExtras(y));
+  const cost = (p) => priceFor(p) ?? Number.MAX_SAFE_INTEGER;
+  state.products = products.sort((x, y) => rank(x) - rank(y) || cost(x) - cost(y));
   state.recommendedSkus = new Set(recommended);
-  state.prices = prices;
 }
 
 // מוצרים שאינם במלאי לא מוצגים באתר כלל - הלקוח לא אמור לראות ולבקש הצעת
