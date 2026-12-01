@@ -1,4 +1,5 @@
 const WHATSAPP_NUMBER = "972506476817";
+const HIDDEN_SKUS = new Set(["17194"]); // דפי ספק שאינם מוצר ולכן לא מוצגים ("בחירת תחנת עגינה")
 const SHIPPING_PRICE = 30; // דמי משלוח שמתווספים להודעת ההזמנה בוואטסאפ
 
 // סימני LRM סביב מק"ט, כדי ש-470-BFBN לא יוצג הפוך בתוך טקסט עברי (גם בוואטסאפ)
@@ -132,7 +133,7 @@ async function loadData() {
     fetch("data/prices.json", { cache: "no-cache" }).catch(() => null),
     fetch("data/product-extras.json", { cache: "no-cache" }).catch(() => null),
   ]);
-  const products = await productsRes.json();
+  const products = (await productsRes.json()).filter((p) => !HIDDEN_SKUS.has(String(p.sku)));
   let recommended = [];
   try {
     recommended = await recommendedRes.json();
