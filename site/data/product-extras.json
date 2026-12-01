@@ -1,6 +1,6 @@
 {
   "570-ABQN": {
-    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-bluetooth-travel-mouse-ms700/fvv2c/ms700p",
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-bluetooth-travel-mouse-ms700/4kww7/-",
     "intro": "עכבר נסיעות דק וקל: מסובבים כדי להפעיל, ומסובבים שוב כדי לשטח ולהכניס לתיק.",
     "highlights": [
       "מתחבר לעד 3 מכשירים, ומעבר ביניהם בלחיצת כפתור",
@@ -43,10 +43,10 @@
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
-      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-7.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
-      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-8.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-8.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-9.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
     ]
   },
   "460-BDXT": {
@@ -891,6 +891,420 @@
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb5/mg/dock-dell-pro-sd25tb5-bk-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb5/mg/dock-dell-pro-sd25tb5-bk-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb5/mg/dock-dell-pro-sd25tb5-bk-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "570-BBFX": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-bluetooth-travel-mouse-ms700/fvv2c/-",
+    "intro": "עכבר נסיעות דק וקל: מסובבים כדי להפעיל, ומסובבים שוב כדי לשטח ולהכניס לתיק.",
+    "highlights": [
+      "מתחבר לעד 3 מכשירים, ומעבר ביניהם בלחיצת כפתור",
+      "שוקל 56.9 גרם בלבד",
+      "לחיצות שקטות וגלילה במגע",
+      "מתאים ליד ימין וליד שמאל",
+      "עד 24 חודשי סוללה, לפי נתוני Dell"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "עד 4000 DPI, מתכוונן"
+      },
+      {
+        "label": "חיישן",
+        "value": "אופטי"
+      },
+      {
+        "label": "גלילה",
+        "value": "רצועת מגע"
+      },
+      {
+        "label": "סוללות",
+        "value": "2 סוללות AAA, כלולות"
+      },
+      {
+        "label": "מידות",
+        "value": "116.5 × 57.2 × 29.8 מ\"מ"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows 8.1 ומעלה, Mac, iOS, Android, Chrome, Linux"
+      },
+      {
+        "label": "צבע",
+        "value": "Misty Blue"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700-misty-blue/media-gallery/mouse-ms700-mb-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700-misty-blue/media-gallery/mouse-ms700-mb-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700-misty-blue/media-gallery/mouse-ms700-mb-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700-misty-blue/media-gallery/mouse-ms700-mb-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700-misty-blue/media-gallery/mouse-ms700-mb-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700-misty-blue/media-gallery/mouse-ms700-mb-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "570-ABHN": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-pro-5-wired-mouse-ms3220-black/tj4j7/-",
+    "intro": "עכבר לייזר חוטי ומדויק, עם לחצנים שאפשר להתאים לעבודה שלכם.",
+    "highlights": [
+      "חיישן לייזר עד 3200 DPI",
+      "5 לחצנים, 3 מהם ניתנים לתכנות",
+      "גלגלת עם גלילה לצדדים",
+      "חיבור USB, בלי סוללות"
+    ],
+    "specs": [
+      {
+        "label": "רזולוציה",
+        "value": "400 / 800 / 1600 / 3200 DPI"
+      },
+      {
+        "label": "לחצנים",
+        "value": "5"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "1.8 מטר"
+      },
+      {
+        "label": "מידות",
+        "value": "115.3 × 62.9 × 38.9 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "95.3 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/assetlink/img/global/dell-laser-wired-mouse-ms3220-black-details-hero-500-ng-dl1ba9u-large.png?wid=800",
+      "https://i.dell.com/assetlink/img/global/dell-laser-wired-mouse-ms3220-black-bestof-500-ng-dl1bag0-large.png?wid=800",
+      "https://i.dell.com/assetlink/img/global/dell-laser-wired-mouse-ms3220-black-nt-relsize-500-ng-dl1ba78-large.png?wid=800",
+      "https://i.dell.com/assetlink/img/global/dell-laser-wired-mouse-ms3220-black-relsize-nss-mtrc-500-ng-dl1baci-large.png?wid=800"
+    ]
+  },
+  "570-BBJH": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-pro-5-silent-compact-mouse-ms355/27hmm/-",
+    "intro": "עכבר אלחוטי שקט וקומפקטי, נעים לעבודה בחלל משותף.",
+    "highlights": [
+      "לחיצות שקטות",
+      "עד 3 שנות סוללה, לפי Dell",
+      "חיבור Bluetooth או 2.4GHz",
+      "רזולוציה מתכווננת עד 4020 DPI"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.1 / 2.4GHz"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "600–4020 DPI"
+      },
+      {
+        "label": "לחצנים",
+        "value": "3"
+      },
+      {
+        "label": "מידות",
+        "value": "104.5 × 60.3 × 38 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "67 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/ms355/media-gallery/mouse-dell-ms355-bk-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/ms355/media-gallery/mouse-dell-ms355-bk-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/ms355/media-gallery/mouse-dell-ms355-bk-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/ms355/media-gallery/mouse-dell-ms355-bk-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-AASI": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-slim-soundbar-sb521a/mrnjr/-",
+    "intro": "סאונדבר דק שנצמד למסך Dell תואם וחוסך מקום על השולחן.",
+    "highlights": [
+      "הצמדה מגנטית למסך",
+      "חיבור והפעלה ב-USB בלבד",
+      "שוקל 114 גרם"
+    ],
+    "specs": [
+      {
+        "label": "הספק",
+        "value": "3.6W"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB"
+      },
+      {
+        "label": "טווח תדרים",
+        "value": "180Hz–20kHz"
+      },
+      {
+        "label": "מידות",
+        "value": "29.7 × 2.3 × 1.8 ס\"מ"
+      },
+      {
+        "label": "תאימות",
+        "value": "מסכי Dell P ו-UltraSharp נבחרים, יש לוודא לפני הזמנה"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/assetlink/img/global/sb521a-cau-02-dl16xiq-large.png?wid=800",
+      "https://i.dell.com/assetlink/img/global/sb521a-cau-01-dl16xh2-large.png?wid=800",
+      "https://i.dell.com/assetlink/img/global/sb521a-cau-03-dl16xe4-large.png?wid=800"
+    ]
+  },
+  "520-BBLY": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-7-conferencing-soundbar-sb725/h4p95/-",
+    "intro": "סאונדבר לשיחות ועידה, רמקול ומיקרופון חכם במוצר אחד שמתחבר למסך.",
+    "highlights": [
+      "סינון רעשים במיקרופון מבוסס AI",
+      "כפתורי שיחה, עוצמה ו-Microsoft Teams",
+      "תומך ב-Microsoft Teams וב-Zoom"
+    ],
+    "specs": [
+      {
+        "label": "הספק",
+        "value": "3.6W"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB-A"
+      },
+      {
+        "label": "טווח קליטת מיקרופון",
+        "value": "כ-2.3 מטר"
+      },
+      {
+        "label": "מידות",
+        "value": "297.2 × 39.9 × 34.5 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "253 גרם"
+      },
+      {
+        "label": "תאימות",
+        "value": "מסכי Dell P ו-UltraSharp נבחרים, יש לוודא לפני הזמנה"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sb725-dell-pro-premium-soundbar/media-gallery/soundbar-dell-pro-sb725-bk-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sb725-dell-pro-premium-soundbar/media-gallery/soundbar-dell-pro-sb725-bk-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sb725-dell-pro-premium-soundbar/media-gallery/soundbar-dell-pro-sb725-bk-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-BBMZ": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-5-wireless-speakerphone-sl525/mt5d2/-",
+    "intro": "רמקול ועידה אלחוטי שלוקחים לכל חדר, עם סוללה ליום פגישות.",
+    "highlights": [
+      "סינון רעשים מבוסס AI ו-4 מיקרופונים",
+      "עד 12 שעות שיחה, לפי Dell",
+      "חיבור לשני מכשירים במקביל",
+      "עמידות IP64",
+      "כפתור Microsoft Teams"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.3 / USB-C, כולל מתאם USB-A"
+      },
+      {
+        "label": "טווח Bluetooth",
+        "value": "עד 30 מטר"
+      },
+      {
+        "label": "הספק",
+        "value": "8W"
+      },
+      {
+        "label": "טעינה",
+        "value": "עד 2.5 שעות, ללא מטען"
+      },
+      {
+        "label": "בקופסה",
+        "value": "מקלט אלחוטי, מתאם USB-A ונרתיק"
+      },
+      {
+        "label": "משקל",
+        "value": "355 גרם"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sl525/media-gallery/speaker-pro-plus-sl525-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sl525/media-gallery/speaker-pro-plus-sl525-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sl525/media-gallery/speaker-pro-plus-sl525-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sl525/media-gallery/speaker-pro-plus-sl525-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sl525/media-gallery/speaker-pro-plus-sl525-black-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-BBMP": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-3-wired-speakerphone-sp325/wmm7f/-",
+    "intro": "רמקול ועידה חוטי קומפקטי, לפגישות ברורות מכל שולחן.",
+    "highlights": [
+      "סינון רעשים מבוסס AI ו-4 מיקרופונים",
+      "טווח קליטה כ-2.5 מטר",
+      "עמידות IP64",
+      "כפתור Microsoft Teams"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "USB-C, כולל מתאם USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "75 ס\"מ"
+      },
+      {
+        "label": "הספק",
+        "value": "3.2W"
+      },
+      {
+        "label": "בקופסה",
+        "value": "מתאם USB-A ונרתיק"
+      },
+      {
+        "label": "קוטר",
+        "value": "125 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "295 גרם"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sp325/media-gallery/speaker-pro-sp325-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sp325/media-gallery/speaker-pro-sp325-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sp325/media-gallery/speaker-pro-sp325-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sp325/media-gallery/speaker-pro-sp325-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sp325/media-gallery/speaker-pro-sp325-black-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-AAVQ": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-3-desktop-speakerphone-sp3022/jgggx/-",
+    "intro": "רמקול ועידה שולחני עם צליל סטריאו, לשיחות ולמוזיקה.",
+    "highlights": [
+      "סינון רעשים מבוסס AI",
+      "ביטול הד ושיחה דו-כיוונית מלאה",
+      "כפתורי שיחה ו-Microsoft Teams"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "USB-C / USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "85 ס\"מ"
+      },
+      {
+        "label": "מידות",
+        "value": "226 × 71 × 58.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "327 גרם"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows 10/11"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sp3022-dell-speakerphone/media-gallery/speakerphone-sp3022-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/speakers/sp3022-dell-speakerphone/media-gallery/speakerphone-sp3022-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "460-BDSS": {
+    "source": "https://www.dell.com/en-gb/shop/cases/apd/dell-14-16-ecoloop-backpack-cp3724/kxk50/-",
+    "intro": "תרמיל קל ונוח ליום-יום, עשוי חומרים ממוחזרים.",
+    "highlights": [
+      "מתאים למחשבים 14–16 אינץ'",
+      "נפח 18 ליטר",
+      "שוקל 500 גרם בלבד",
+      "גב מרופד ורצועות מתכווננות",
+      "2 כיסי רשת צדדיים וכיס קדמי"
+    ],
+    "specs": [
+      {
+        "label": "גודל מסך",
+        "value": "14–16 אינץ'"
+      },
+      {
+        "label": "נפח",
+        "value": "18 ליטר"
+      },
+      {
+        "label": "מידות",
+        "value": "44.5 × 31.5 × 14 ס\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "500 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp3724/mg/accessories-dell-ecoloop-backpack-cp3724-bk-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp3724/mg/accessories-dell-ecoloop-backpack-cp3724-bk-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp3724/mg/accessories-dell-ecoloop-backpack-cp3724-bk-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp3724/mg/accessories-dell-ecoloop-backpack-cp3724-bk-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp3724/mg/accessories-dell-ecoloop-backpack-cp3724-bk-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "460-BFFV": {
+    "source": "https://www.dell.com/en-gb/shop/cases/apd/dell-pro-5-ecoloop-backpack-16-cp5626/y32gr/-",
+    "intro": "תרמיל עבודה מרופד עם תא נפרד לטאבלט ותחתית עמידה.",
+    "highlights": [
+      "מתאים למחשבים 14–16 אינץ'",
+      "נפח 23 ליטר",
+      "תא לטאבלט ותא לאביזרים",
+      "רוכסן עמיד במים ותחתית עמידה במים ובלכלוך"
+    ],
+    "specs": [
+      {
+        "label": "גודל מסך",
+        "value": "14–16 אינץ'"
+      },
+      {
+        "label": "נפח",
+        "value": "23 ליטר"
+      },
+      {
+        "label": "מידות",
+        "value": "45 × 29.5 × 15 ס\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "762 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp5626/media-gallery/backpack-dell-pro-cp5626-c-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp5626/media-gallery/backpack-dell-pro-cp5626-c-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp5626/media-gallery/backpack-dell-pro-cp5626-c-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp5626/media-gallery/backpack-dell-pro-cp5626-c-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp5626/media-gallery/backpack-dell-pro-cp5626-c-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
     ]
   }
 }
