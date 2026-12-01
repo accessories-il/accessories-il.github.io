@@ -149,7 +149,9 @@ async function loadData() {
   } catch {
     state.extras = {};
   }
-  state.products = products;
+  // מוצרים עם מפרט ותמונות נוספות מוצגים ראשונים (שאר הסדר נשמר)
+  const hasExtras = (p) => (state.extras[String(p.sku || "").trim().toUpperCase()] ? 0 : 1);
+  state.products = products.sort((x, y) => hasExtras(x) - hasExtras(y));
   state.recommendedSkus = new Set(recommended);
   state.prices = prices;
 }
