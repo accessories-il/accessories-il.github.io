@@ -655,3 +655,7 @@ body {
 .modal-extras ul { margin: 0; padding-inline-start: 20px; }
 .modal-extras { margin-top: 16px; }
 .modal-card:has(.modal-gallery:not([hidden])) .modal-image-wrap { background: #fff; aspect-ratio: 16 / 10; }
+
+/* סרגל הסינון מתחיל בגובה המוצרים: 20px שורת המספר + 12px רווח */
+.results-bar { line-height: 20px; }
+@media (min-width: 901px) { .filters-panel { margin-top: 32px; } }
