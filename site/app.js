@@ -90,6 +90,16 @@ function priceFor(p) {
   return typeof v === "number" && v > 0 ? v : null;
 }
 
+// מוצג באתר: מוצר במלאי, או מוצר במלאי בדרך שיש לו מחיר
+function isAvailable(p) {
+  return p.inStock || (p.incoming === true && priceFor(p) !== null);
+}
+
+function fillStockBadge(badge, p) {
+  badge.className = `stock-badge ${p.inStock ? "in" : "incoming"}`;
+  badge.textContent = p.inStock ? "במלאי" : "מלאי בדרך";
+}
+
 function formatPrice(v) {
   return `₪${v.toLocaleString("he-IL")}`;
 }
@@ -97,7 +107,7 @@ function formatPrice(v) {
 function singleProductMessage(p) {
   const price = priceFor(p);
   if (price) {
-    return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)}) במחיר ${formatPrice(price)} + ${formatPrice(SHIPPING_PRICE)} משלוח, סה"כ ${formatPrice(price + SHIPPING_PRICE)}`;
+    return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${p.inStock ? "" : " - מלאי בדרך"} במחיר ${formatPrice(price)} + ${formatPrice(SHIPPING_PRICE)} משלוח, סה"כ ${formatPrice(price + SHIPPING_PRICE)}`;
   }
   const specs = specListForMessage(p);
   const specsPart = specs ? `, עם המפרט: ${specs}` : "";
@@ -152,23 +162,23 @@ async function loadData() {
     state.extras = {};
   }
   state.prices = prices;
-  // סדר המוצרים: לפי CATEGORY_ORDER, ובתוך כל מחלקה לפי מחיר עולה (בלי מחיר - בסוף המחלקה)
+  // סדר המוצרים: לפי CATEGORY_ORDER, ובתוך כל מחלקה קודם במלאי ואז מלאי בדרך, לפי מחיר עולה
   const rank = (p) => {
     const i = CATEGORY_ORDER.indexOf(p.category);
     return i < 0 ? CATEGORY_ORDER.length : i; // מחלקה לא מוכרת - בסוף
   };
   const cost = (p) => priceFor(p) ?? Number.MAX_SAFE_INTEGER;
-  state.products = products.sort((x, y) => rank(x) - rank(y) || cost(x) - cost(y));
+  state.products = products.sort((x, y) => rank(x) - rank(y) || Number(y.inStock) - Number(x.inStock) || cost(x) - cost(y));
   state.recommendedSkus = new Set(recommended);
 }
 
-// מוצרים שאינם במלאי לא מוצגים באתר כלל - הלקוח לא אמור לראות ולבקש הצעת
+// מוצרים שאינם במלאי ואינם בדרך לא מוצגים באתר כלל - הלקוח לא אמור לראות ולבקש הצעת
 // מחיר על משהו שממילא לא זמין אצל הספק כרגע. אם לא נבחרה אף קטגוריה בסינון,
 // מוצגות כל הקטגוריות.
 function visibleProducts() {
   return state.products.filter(
     (p) =>
-      p.inStock &&
+      isAvailable(p) &&
       (state.selectedCategories.size === 0 || state.selectedCategories.has(p.category || "mice"))
   );
 }
@@ -176,7 +186,7 @@ function visibleProducts() {
 function categoryCounts() {
   const counts = {};
   for (const p of state.products) {
-    if (!p.inStock) continue;
+    if (!isAvailable(p)) continue;
     const cat = p.category || "mice";
     counts[cat] = (counts[cat] || 0) + 1;
   }
@@ -372,7 +382,7 @@ function toggleFilterValue(key, value, checked) {
 }
 
 function matchesFilters(p) {
-  if (!p.inStock) return false;
+  if (!isAvailable(p)) return false;
   if (state.selectedCategories.size > 0 && !state.selectedCategories.has(p.category || "mice")) {
     return false;
   }
@@ -458,8 +468,7 @@ function createProductCard(p) {
   card.appendChild(spec);
 
   const stockBadge = document.createElement("span");
-  stockBadge.className = `stock-badge ${p.inStock ? "in" : "out"}`;
-  stockBadge.textContent = p.inStock ? "במלאי" : "אינו במלאי";
+  fillStockBadge(stockBadge, p);
   card.appendChild(stockBadge);
 
   const priceNote = document.createElement("p");
@@ -567,9 +576,7 @@ function openProductModal(p) {
   document.getElementById("modalSku").textContent = `מק"ט: ${ltr(p.sku)}`;
   document.getElementById("modalSpec").textContent = specLine(p);
 
-  const stockBadge = document.getElementById("modalStockBadge");
-  stockBadge.className = `stock-badge ${p.inStock ? "in" : "out"}`;
-  stockBadge.textContent = p.inStock ? "במלאי" : "אינו במלאי";
+  fillStockBadge(document.getElementById("modalStockBadge"), p);
 
   document.getElementById("modalRecommendedBadge").hidden = !state.recommendedSkus.has(p.sku);
 
@@ -682,7 +689,7 @@ async function init() {
 
   // קישור ישיר למוצר: ‎#570-ABQN
   const sku = decodeURIComponent(location.hash.slice(1)).toUpperCase();
-  const linked = sku && state.products.find((p) => p.inStock && String(p.sku).toUpperCase() === sku);
+  const linked = sku && state.products.find((p) => isAvailable(p) && String(p.sku).toUpperCase() === sku);
   if (linked) openProductModal(linked);
 }
 

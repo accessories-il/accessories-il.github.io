@@ -672,3 +672,5 @@ body {
 .product-card .product-spec { margin-top: 4px; }
 .product-card .stock-badge { align-self: start; }
 .product-card .card-footer { align-self: end; }
+
+.stock-badge.incoming { background: var(--notice-bg); color: var(--notice-text); }

@@ -172,6 +172,7 @@ function parseProductCard($, el, category) {
   const attributes = parseAccessoryAttributes(attributesText, name);
 
   const inStock = classList.includes("instock");
+  const incoming = !inStock && $el.find(".incoming-stock").length > 0; // "מלאי בדרך" אצל הספק
 
   if (!name || !url || !sku) {
     return null;
@@ -184,6 +185,7 @@ function parseProductCard($, el, category) {
     url,
     image,
     inStock,
+    incoming,
     rawSpec: attributesText,
     ...attributes,
   };
