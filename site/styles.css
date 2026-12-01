@@ -663,3 +663,12 @@ body {
 /* כפתור פרטים בכרטיס מוצר שיש לו מידע נוסף */
 .details-btn { width: 100%; margin: 0 0 8px; padding: 9px 12px; background: #fff; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 8px; font: inherit; font-size: 0.88rem; font-weight: 600; cursor: pointer; }
 .details-btn:hover { background: #eef5fc; }
+
+/* אחידות בין כרטיסים: כל שורה (שם, מק"ט, אחריות, מלאי, מחיר, כפתורים) מיושרת לאורך השורה */
+.products-grid { row-gap: 0; }
+.product-card { display: grid; grid-row: span 8; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr); row-gap: 0; margin-bottom: 16px; }
+.product-card > * { min-width: 0; }
+.product-spec, .modal-spec { white-space: pre-line; direction: rtl; }
+.product-card .product-spec { margin-top: 4px; }
+.product-card .stock-badge { align-self: start; }
+.product-card .card-footer { align-self: end; }

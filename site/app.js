@@ -12,12 +12,13 @@ const ACCESSORY_FILTER_FIELDS = [
   { key: "connectivity", label: "קישוריות" },
 ];
 
+// כל נתון בשורה משלו והאחריות תמיד ראשונה, כדי שתופיע באותו מקום בכל הכרטיסים
 function accessorySpecLine(p) {
   const parts = [];
+  if (p.warranty_years) parts.push(`אחריות: ${p.warranty_years === 1 ? "שנה" : `${p.warranty_years} שנים`}`);
   if (p.color) parts.push(`צבע: ${p.color}`);
   if (p.connectivity) parts.push(`קישוריות: ${p.connectivity}`);
-  if (p.warranty_years) parts.push(`אחריות: ${p.warranty_years} שנים`);
-  return parts.join(" | ");
+  return parts.join("\n");
 }
 
 function accessorySpecListForMessage(p) {
