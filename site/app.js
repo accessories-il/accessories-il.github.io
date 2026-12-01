@@ -10,7 +10,6 @@ function ltr(text) {
 const ACCESSORY_FILTER_FIELDS = [
   { key: "color", label: "צבע" },
   { key: "connectivity", label: "קישוריות" },
-  { key: "warranty_years", label: "אחריות", format: (v) => `${v} שנים` },
 ];
 
 function accessorySpecLine(p) {
