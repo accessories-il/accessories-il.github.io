@@ -473,6 +473,44 @@ function createProductCard(p) {
   return card;
 }
 
+// שרת התמונות דוחה הרבה בקשות בבת אחת, לכן טוענים אחת אחרי השנייה עם ניסיון חוזר.
+function loadImage(src) {
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.alt = "";
+    img.onload = () => resolve(img);
+    img.onerror = () => resolve(null);
+    img.src = src;
+  });
+}
+
+async function loadThumbs(gallery, main, urls, token) {
+  if (urls.length < 2) {
+    gallery.hidden = true;
+    return;
+  }
+  for (const [i, url] of urls.entries()) {
+    const img = (await loadImage(url)) || (await loadImage(url + "&retry=1"));
+    if (gallery.loadToken !== token) return; // נפתח מוצר אחר
+    if (!img) continue;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "gallery-thumb" + (i === 0 ? " active" : "");
+    btn.setAttribute("aria-label", `תמונה ${i + 1} מתוך ${urls.length}`);
+    btn.appendChild(img);
+    btn.addEventListener("click", () => {
+      main.onerror = () => {
+        main.onerror = null;
+        main.src = url + "&retry=1";
+      };
+      main.src = img.src;
+      gallery.querySelectorAll(".active").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+    });
+    gallery.appendChild(btn);
+  }
+}
+
 // גלריה, תיאור ויתרונות למוצרים שיש להם מידע נוסף. למוצר בלי מידע החלון נשאר כרגיל.
 function fillExtras(p, extras) {
   const gallery = document.getElementById("modalGallery");
@@ -481,31 +519,19 @@ function fillExtras(p, extras) {
   gallery.hidden = !extras;
   const box = document.getElementById("modalExtras");
   box.hidden = !extras;
+  gallery.loadToken = null;
+  main.onerror = null;
   if (!extras) return;
 
-  const urls = extras.images.map((n) => extras.imageBase.replace("{n}", n));
+  const urls = extras.images;
   main.onerror = () => {
     main.onerror = null;
     main.src = p.image; // אם תמונת Dell לא זמינה - תמונת הספק
   };
   main.src = urls[0];
-  urls.forEach((url, i) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "gallery-thumb" + (i === 0 ? " active" : "");
-    btn.setAttribute("aria-label", `תמונה ${i + 1} מתוך ${urls.length}`);
-    const img = document.createElement("img");
-    img.src = url.replace("wid=800&hei=600", "wid=120&hei=120");
-    img.alt = "";
-    img.onerror = () => btn.remove();
-    btn.appendChild(img);
-    btn.addEventListener("click", () => {
-      main.src = url;
-      gallery.querySelectorAll(".active").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-    });
-    gallery.appendChild(btn);
-  });
+  const token = {};
+  gallery.loadToken = token;
+  loadThumbs(gallery, main, urls, token);
 
   document.getElementById("modalIntro").textContent = extras.intro || "";
   const list = document.getElementById("modalHighlights");
@@ -542,7 +568,7 @@ function openProductModal(p) {
   const extras = state.extras[String(p.sku || "").trim().toUpperCase()];
   fillExtras(p, extras);
   let fullSpecs = Array.isArray(p.fullSpecs) ? p.fullSpecs : [];
-  if (fullSpecs.length === 0 && extras) fullSpecs = extras.specs || [];
+  if (extras) fullSpecs = [...(extras.specs || []), ...fullSpecs];
   const showFullSpecs = fullSpecs.length > 0;
   specsTitle.hidden = !showFullSpecs;
   specsTable.hidden = !showFullSpecs;

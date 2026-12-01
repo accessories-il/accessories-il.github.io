@@ -10,15 +10,887 @@
       "עד 24 חודשי סוללה, לפי נתוני Dell"
     ],
     "specs": [
-      { "label": "חיבור", "value": "Bluetooth" },
-      { "label": "רזולוציה", "value": "עד 4000 DPI, מתכוונן" },
-      { "label": "חיישן", "value": "אופטי" },
-      { "label": "גלילה", "value": "רצועת מגע" },
-      { "label": "סוללות", "value": "2 סוללות AAA, כלולות" },
-      { "label": "מידות", "value": "116.5 × 57.2 × 29.8 מ\"מ" },
-      { "label": "תאימות", "value": "Windows 8.1 ומעלה, Mac, iOS, Android, Chrome, Linux" }
+      {
+        "label": "חיבור",
+        "value": "Bluetooth"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "עד 4000 DPI, מתכוונן"
+      },
+      {
+        "label": "חיישן",
+        "value": "אופטי"
+      },
+      {
+        "label": "גלילה",
+        "value": "רצועת מגע"
+      },
+      {
+        "label": "סוללות",
+        "value": "2 סוללות AAA, כלולות"
+      },
+      {
+        "label": "מידות",
+        "value": "116.5 × 57.2 × 29.8 מ\"מ"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows 8.1 ומעלה, Mac, iOS, Android, Chrome, Linux"
+      }
     ],
-    "images": [1, 2, 3, 5, 6, 7, 8],
-    "imageBase": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-{n}.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-7.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-8.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "460-BDXT": {
+    "source": "https://www.dell.com/en-gb/shop/cases/apd/dell-pro-7-ecoloop-backpack-16-cp7625/42g87/-",
+    "intro": "תרמיל מרווח למחשב ולטאבלט, עם חלקים ממוחזרים ועמידות במים.",
+    "highlights": [
+      "מתאים למחשבים 14–16 אינץ'",
+      "נפח 23 ליטר",
+      "תא נפרד לטאבלט ותא קדמי",
+      "רוכסן שניתן לנעילה",
+      "רצועה לחיבור למזוודה"
+    ],
+    "specs": [
+      {
+        "label": "גודל מסך",
+        "value": "14–16 אינץ'"
+      },
+      {
+        "label": "נפח",
+        "value": "23 ליטר"
+      },
+      {
+        "label": "מידות",
+        "value": "44 × 30 × 21 ס\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "1.13 ק\"ג"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp7625/mg/backpack-cp7625-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/carrying-cases/dell-ecoloop-premier-backpack-cp7625/dell-cp7625-backpack-c-00040rf-bk-updates.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/carrying-cases/dell-ecoloop-premier-backpack-cp7625/dell-cp7625-backpack-c-00040lf-bk-updates.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp7625/mg/backpack-cp7625-black-gallery-10.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-BBLV": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-wired-headset-wh125/cxn5k/-",
+    "intro": "אוזניות חוטיות קלות לשיחות ולפגישות, מחברים ל-USB ומתחילים לדבר.",
+    "highlights": [
+      "מיקרופון זרוע מסנן רעשים",
+      "בקר על הכבל: השתקה ועוצמה",
+      "שוקלות 125 גרם",
+      "מאושרות ל-Microsoft Teams ול-Zoom"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "2.1 מטר"
+      },
+      {
+        "label": "רמקול",
+        "value": "27 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "125 גרם"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows, macOS, ChromeOS, Linux"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh125/media-gallery/headphone-wired-wh125-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh125/media-gallery/headphone-wired-wh125-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh125/media-gallery/headphone-wired-wh125-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh125/media-gallery/headphone-wired-wh125-black-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-BBDH": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-wh3024-wired-on-ear-stereo-headset-black/p37g2/-",
+    "intro": "אוזניות סטריאו חוטיות וקלות, עם ריפוד נוח ושני מיקרופונים.",
+    "highlights": [
+      "סינון רעשי רקע במיקרופון מבוסס AI",
+      "מתקפלות, 110 גרם בלבד",
+      "כריות ורצועת ראש עם ספוג זיכרון",
+      "מאושרות ל-Microsoft Teams ול-Zoom"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "USB-C"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "2 מטר"
+      },
+      {
+        "label": "מיקרופונים",
+        "value": "2"
+      },
+      {
+        "label": "רמקול",
+        "value": "28 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "110 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh3024/media-gallery/headset-dell-wh3024-bk-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh3024/media-gallery/headset-dell-wh3024-bk-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh3024/media-gallery/headset-dell-wh3024-bk-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh3024/media-gallery/headset-dell-wh3024-bk-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh3024/media-gallery/headset-dell-wh3024-bk-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-BBGQ": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-plus-wired-anc-headset-wh5024/mn5ym/-",
+    "intro": "אוזניות חוטיות עם ביטול רעשים אקטיבי, לריכוז ולשיחות ברורות.",
+    "highlights": [
+      "ביטול רעשים אקטיבי (ANC)",
+      "מיקרופון זרוע מסנן רעשים",
+      "ריפוד ספוג זיכרון",
+      "מאושרות ל-Microsoft Teams ול-Zoom"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "USB-C, כולל מתאם USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "2 מטר"
+      },
+      {
+        "label": "רמקול",
+        "value": "40 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "189 גרם"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows, macOS"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh5024/media-gallery/accessories-dell-wh5024-anc-bk-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh5024/media-gallery/accessories-dell-wh5024-anc-bk-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh5024/media-gallery/accessories-dell-wh5024-anc-bk-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh5024/media-gallery/accessories-dell-wh5024-anc-bk-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wh5024/media-gallery/accessories-dell-wh5024-anc-bk-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-BBDG": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-wireless-headset-wl3024/rdh0c/-",
+    "intro": "אוזניות אלחוטיות ליום עבודה שלם, עם מיקרופון חכם וטעינה מהירה.",
+    "highlights": [
+      "עד 41 שעות האזנה ועד 25 שעות שיחה, לפי Dell",
+      "מיקרופון עם סינון רעשים מבוסס AI",
+      "טווח עד 30 מטר",
+      "מאושרות ל-Microsoft Teams ול-Zoom"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.3"
+      },
+      {
+        "label": "טעינה",
+        "value": "USB-C, עד 1.5 שעות"
+      },
+      {
+        "label": "סוללה",
+        "value": "500mAh"
+      },
+      {
+        "label": "רמקול",
+        "value": "28 מ\"מ"
+      },
+      {
+        "label": "עוזרות קוליות",
+        "value": "Siri, Google Assistant, Bixby"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl3024/media-gallery/headset-dell-wl3024-bk-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl3024/media-gallery/headset-dell-wl3024-bk-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl3024/media-gallery/headset-dell-wl3024-bk-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl3024/media-gallery/headset-dell-wl3024-bk-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl3024/media-gallery/headset-dell-wl3024-bk-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "520-BBGM": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-plus-wireless-anc-headset-wl5024/nfp0g/-",
+    "intro": "אוזניות אלחוטיות עם ביטול רעשים אקטיבי, למי שנמצא הרבה בשיחות.",
+    "highlights": [
+      "ביטול רעשים היברידי ומצב שקיפות",
+      "עד 78 שעות האזנה, לפי Dell",
+      "עד 34 שעות שיחה בלי ANC, ו-20 שעות עם ANC, לפי Dell",
+      "נורית 'עסוק' וחיבור לכמה מכשירים",
+      "מאושרות ל-Microsoft Teams ול-Zoom"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.3"
+      },
+      {
+        "label": "טווח",
+        "value": "עד 30 מטר"
+      },
+      {
+        "label": "סוללה",
+        "value": "750mAh, טעינה מהירה"
+      },
+      {
+        "label": "עוזרות קוליות",
+        "value": "Siri, Google Assistant, Bixby"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl5024/media-gallery/headset-dell-wl5024-bk-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl5024/media-gallery/headset-dell-wl5024-bk-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl5024/media-gallery/headset-dell-wl5024-bk-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl5024/media-gallery/headset-dell-wl5024-bk-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl5024/media-gallery/headset-dell-wl5024-bk-gallery-8.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/wl5024/media-gallery/headset-dell-wl5024-bk-gallery-9.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "722-BBBV": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-3-webcam-2k-wb3023/dp1x1/-",
+    "intro": "מצלמת רשת 2K עם תמונה חדה גם בתנאי תאורה מאתגרים.",
+    "highlights": [
+      "רזולוציית 2K, עד 60 פריימים לשנייה",
+      "חיישן Sony ו-HDR",
+      "פוקוס אוטומטי וזיהוי פנים",
+      "מיקרופון מובנה"
+    ],
+    "specs": [
+      {
+        "label": "רזולוציה",
+        "value": "2560×1440"
+      },
+      {
+        "label": "זווית צילום",
+        "value": "78°"
+      },
+      {
+        "label": "זום",
+        "value": "דיגיטלי ×2"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "1.5 מטר"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows 10/11, macOS"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb3023-dell-webcam/media-gallery/webcam-wb3023-black-gallery-1-zoom.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb3023-dell-webcam/media-gallery/webcam-wb3023-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb3023-dell-webcam/media-gallery/webcam-wb3023-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb3023-dell-webcam/media-gallery/webcam-wb3023-black-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb3023-dell-webcam/media-gallery/webcam-wb3023-black-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb3023-dell-webcam/media-gallery/webcam-wb3023-black-gallery-7.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb3023-dell-webcam/media-gallery/webcam-wb3023-black-gallery-8.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "722-BBCV": {
+    "source": "https://www.dell.com/en-gb/shop/clientaudiovideo/apd/dell-pro-7-webcam-4k-wb726/v813w/-",
+    "intro": "מצלמת 4K מקצועית עם מסגור חכם, לפגישות שבהן רואים אתכם מצוין.",
+    "highlights": [
+      "רזולוציית 4K, עד 60 פריימים לשנייה",
+      "מעקב פנים ומסגור אוטומטי מבוסס AI",
+      "חיישן Sony וזום דיגיטלי ×4",
+      "מיקרופון מובנה, עד 3 מטר"
+    ],
+    "specs": [
+      {
+        "label": "רזולוציה",
+        "value": "3840×2160"
+      },
+      {
+        "label": "זווית צילום",
+        "value": "90°"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB-C"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "2 מטר"
+      },
+      {
+        "label": "עובי מסך מרבי",
+        "value": "46 מ\"מ"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows 11, macOS 14 ומעלה"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb726-dell-pro-7-webcam/media-gallery/webcam-pro-wb726-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb726-dell-pro-7-webcam/media-gallery/webcam-pro-wb726-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb726-dell-pro-7-webcam/media-gallery/webcam-pro-wb726-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb726-dell-pro-7-webcam/media-gallery/webcam-pro-wb726-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb726-dell-pro-7-webcam/media-gallery/webcam-pro-wb726-black-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb726-dell-pro-7-webcam/media-gallery/webcam-pro-wb726-black-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb726-dell-pro-7-webcam/media-gallery/webcam-pro-wb726-black-gallery-7.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb726-dell-pro-7-webcam/media-gallery/webcam-pro-wb726-black-gallery-8.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "570-AAIS": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-pro-3-wired-mouse-ms116-black/xtwh3/-",
+    "intro": "עכבר חוטי פשוט ואמין לעבודה יומיומית.",
+    "highlights": [
+      "חיבור USB, בלי סוללות",
+      "חיישן אופטי",
+      "כבל 1.8 מטר"
+    ],
+    "specs": [
+      {
+        "label": "רזולוציה",
+        "value": "1000 DPI"
+      },
+      {
+        "label": "לחצנים",
+        "value": "2 וגלגלת"
+      },
+      {
+        "label": "מידות",
+        "value": "113.6 × 61.1 × 36 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "87 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": [
+      "https://snpi.dell.com/snp/images2/542/JCYP0_Main.jpg?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://snpi.dell.com/snp/images2/549/JCYP0_Alternate-Image1.jpg?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://snpi.dell.com/snp/images2/550/JCYP0_Alternate-Image2.jpg?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "570-AAMH": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-wireless-mouse-wm126/ntx5x/-",
+    "intro": "עכבר אלחוטי קטן וקל, שנשאר מוכן לעבודה לאורך זמן.",
+    "highlights": [
+      "עד שנה של סוללה, לפי Dell",
+      "שוקל 58 גרם",
+      "מקלט USB קטן, סוללה כלולה"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "אלחוטי 2.4GHz, מקלט USB-A"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1000 DPI"
+      },
+      {
+        "label": "לחצנים",
+        "value": "3"
+      },
+      {
+        "label": "סוללה",
+        "value": "AA אחת, כלולה"
+      },
+      {
+        "label": "מידות",
+        "value": "94.8 × 57.3 × 35.6 מ\"מ"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/assetlink/img/global/peripherals-dell-wireless-mouse-wm126-gallery-1-dl1108g8-large.png?wid=800",
+      "https://i.dell.com/assetlink/img/global/peripherals-dell-wireless-mouse-wm126-gallery-2-dl1108fd-large.png?wid=800",
+      "https://i.dell.com/assetlink/img/global/peripherals-dell-wireless-mouse-wm126-gallery-3-dl1108lt-large.png?wid=800"
+    ]
+  },
+  "570-ABHL": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-pro-5-compact-mouse-ms5120w-grey/0021k/-",
+    "intro": "עכבר אלחוטי קומפקטי עם לחצני קיצור וסוללה לשנים.",
+    "highlights": [
+      "עד 3 שנות סוללה, לפי Dell",
+      "חיבור Bluetooth או 2.4GHz",
+      "7 לחצנים, כולל קיצורים",
+      "רזולוציה מתכווננת עד 4000 DPI"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5 / 2.4GHz"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1000–4000 DPI"
+      },
+      {
+        "label": "סוללה",
+        "value": "AA אחת, כלולה"
+      },
+      {
+        "label": "מידות",
+        "value": "104.1 × 61.5 × 38.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "73.7 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "Titan Gray"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/assetlink/img/en/dell-ms5120w-mouse-titangray-details-hero-500-ng-dl1e0pb-large.png?wid=800"
+    ]
+  },
+  "570-ABHI": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-pro-plus-mouse-ms5320w/pcnc1/-",
+    "intro": "עכבר אלחוטי בגודל מלא, נוח לעבודה ממושכת.",
+    "highlights": [
+      "עד 3 שנות סוללה, לפי Dell",
+      "חיבור Bluetooth או 2.4GHz",
+      "7 לחצנים",
+      "רזולוציה מתכווננת עד 4000 DPI"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5 / 2.4GHz"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1000–4000 DPI"
+      },
+      {
+        "label": "סוללה",
+        "value": "AA אחת, כלולה"
+      },
+      {
+        "label": "מידות",
+        "value": "114.3 × 69.6 × 41.7 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "86.2 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "Titan Gray"
+      }
+    ],
+    "images": [
+      "https://snpi.dell.com/snp/images2/542/WP2JY_Main.jpg?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "570-ABLO": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-pro-premium-compact-mouse-ms7421w-platinum-silver/vnndf/-",
+    "intro": "עכבר נטען ומעוצב, בלי צורך להחליף סוללות.",
+    "highlights": [
+      "עד 6 חודשים בטעינה, לפי Dell",
+      "עובד באלחוטי או בכבל USB-C",
+      "חיבור Bluetooth או 2.4GHz",
+      "7 לחצנים, רזולוציה עד 4000 DPI"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5 / 2.4GHz / USB-C"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1000–4000 DPI"
+      },
+      {
+        "label": "בקופסה",
+        "value": "עכבר וכבל USB-C, ללא מטען"
+      },
+      {
+        "label": "מידות",
+        "value": "101.6 × 62 × 35.6 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "81.6 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "Platinum Silver"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/pointing-devices/ms7421w/ms7421w-xkb-04-gy.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/pointing-devices/ms7421w/ms7421w-ckb-90000td-gy.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/pointing-devices/ms7421w/ms7421w-xkb-05-gy.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/pointing-devices/ms7421w/ms7421w-xkb-02-gy.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/images/products/electronics-and-accessories/dell/pointing-devices/ms7421w/ms7421w-ckb-90000bu-gy.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "570-BBCB": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-pro-premium-mouse-ms900/rc9j2/-",
+    "intro": "עכבר פרימיום נטען ומדויק, שעובד גם על זכוכית.",
+    "highlights": [
+      "רזולוציה עד 8000 DPI",
+      "מעקב גם על משטח זכוכית",
+      "גלילה אנכית ואופקית",
+      "עד 3 חודשים בטעינה, לפי Dell",
+      "7 לחצנים"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.1 / 2.4GHz / USB-C"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "800–8000 DPI"
+      },
+      {
+        "label": "בקופסה",
+        "value": "עכבר, מקלט USB וכבל USB-C, ללא מטען"
+      },
+      {
+        "label": "מידות",
+        "value": "127 × 89.7 × 45.7 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "136.1 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "Graphite"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/peripherals/input-devices/dell/mouse/ms900/media-gallery/mouse-ms900-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/peripherals/input-devices/dell/mouse/ms900/media-gallery/mouse-ms900-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/peripherals/input-devices/dell/mouse/ms900/media-gallery/mouse-ms900-black-gallery-6.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/peripherals/input-devices/dell/mouse/ms900/media-gallery/mouse-ms900-black-gallery-7.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/peripherals/input-devices/dell/mouse/ms900/media-gallery/mouse-ms900-black-gallery-8.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "470-BGCG": {
+    "source": "https://www.dell.com/en-gb/shop/cablesadapters/apd/dell-pro-7-in-1-usb-c-travel-hub-da326/50c79/-",
+    "intro": "מפצל קומפקטי שמוסיף למחשב את כל החיבורים, במשרד ובדרכים.",
+    "highlights": [
+      "7 חיבורים במכשיר אחד",
+      "עד 2 מסכים",
+      "העברת טעינה עד 100W למחשבי Dell",
+      "רשת קווית 2.5 גיגה"
+    ],
+    "specs": [
+      {
+        "label": "חיבור למחשב",
+        "value": "USB-C"
+      },
+      {
+        "label": "תצוגה",
+        "value": "HDMI 2.1 ו-DisplayPort 1.4, עד 6K ב-60Hz"
+      },
+      {
+        "label": "USB-A",
+        "value": "2"
+      },
+      {
+        "label": "USB-C",
+        "value": "2"
+      },
+      {
+        "label": "רשת",
+        "value": "RJ-45, ‏2.5Gb"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "24.8 ס\"מ"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/adapters/da326/media-gallery/accessories-travelhub-da326-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/adapters/da326/media-gallery/accessories-travelhub-da326-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/adapters/da326/media-gallery/accessories-travelhub-da326-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/adapters/da326/media-gallery/accessories-travelhub-da326-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/adapters/da326/media-gallery/accessories-travelhub-da326-black-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "210-BRFQ": {
+    "source": "https://www.dell.com/en-gb/shop/docks/apd/dell-pro-dock-wd25/wd25_dock/-",
+    "intro": "תחנת עגינה שמחברת את כל שולחן העבודה בכבל אחד.",
+    "highlights": [
+      "עד 4 מסכים",
+      "העברת טעינה עד 100W למחשבי Dell ו-96W לאחרים",
+      "4 חיבורי USB-A ו-2 חיבורי USB-C",
+      "רשת קווית 2.5 גיגה"
+    ],
+    "specs": [
+      {
+        "label": "חיבור למחשב",
+        "value": "USB-C"
+      },
+      {
+        "label": "תצוגה",
+        "value": "2 × DisplayPort 1.4, ‏HDMI 2.1, ‏USB-C"
+      },
+      {
+        "label": "USB-A",
+        "value": "4 (10Gbps)"
+      },
+      {
+        "label": "רשת",
+        "value": "RJ-45, ‏2.5Gb"
+      },
+      {
+        "label": "ספק כוח",
+        "value": "130W, כלול"
+      },
+      {
+        "label": "מידות",
+        "value": "205 × 89.9 × 35.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "548.8 גרם"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/wd25/media-gallery/dock-station-wd25-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/wd25/media-gallery/dock-station-wd25-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/wd25/media-gallery/dock-station-wd25-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/wd25/media-gallery/dock-station-wd25-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "210-BTJB": {
+    "source": "https://www.dell.com/en-gb/shop/docks/apd/dell-pro-dock-wd25z/wd25z/-",
+    "intro": "תחנת עגינה עם הספק טעינה מוגבר, לכל שולחן העבודה בכבל אחד.",
+    "highlights": [
+      "עד 4 מסכים",
+      "העברת טעינה עד 130W למחשבי Dell ו-96W לאחרים",
+      "4 חיבורי USB-A ו-2 חיבורי USB-C",
+      "רשת קווית 2.5 גיגה"
+    ],
+    "specs": [
+      {
+        "label": "חיבור למחשב",
+        "value": "USB-C"
+      },
+      {
+        "label": "תצוגה",
+        "value": "2 × DisplayPort 1.4, ‏HDMI 2.1, ‏USB-C"
+      },
+      {
+        "label": "USB-A",
+        "value": "4 (10Gbps)"
+      },
+      {
+        "label": "רשת",
+        "value": "RJ-45, ‏2.5Gb"
+      },
+      {
+        "label": "ספק כוח",
+        "value": "180W, כלול"
+      },
+      {
+        "label": "מידות",
+        "value": "205 × 89.9 × 35.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "550 גרם"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/wd25z/media-gallery/dock-station-wd25z-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/wd25z/media-gallery/dock-station-wd25z-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/wd25z/media-gallery/dock-station-wd25z-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/wd25z/media-gallery/dock-station-wd25z-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "210-BRFM": {
+    "source": "https://www.dell.com/en-gb/shop/docks/apd/dell-pro-smart-dock-sd25/sd25_dock/-",
+    "intro": "תחנת עגינה חכמה לעבודה עם כמה מסכים.",
+    "highlights": [
+      "עד 4 מסכים",
+      "העברת טעינה עד 130W למחשבי Dell ו-96W לאחרים",
+      "4 חיבורי USB-A ו-2 חיבורי USB-C",
+      "רשת קווית 2.5 גיגה"
+    ],
+    "specs": [
+      {
+        "label": "חיבור למחשב",
+        "value": "USB-C"
+      },
+      {
+        "label": "תצוגה",
+        "value": "2 × DisplayPort 1.4, ‏HDMI 2.1, ‏USB-C"
+      },
+      {
+        "label": "USB-A",
+        "value": "4 (10Gbps)"
+      },
+      {
+        "label": "רשת",
+        "value": "RJ-45, ‏2.5Gb"
+      },
+      {
+        "label": "ספק כוח",
+        "value": "180W, כלול"
+      },
+      {
+        "label": "מידות",
+        "value": "205 × 89.9 × 35.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "562.5 גרם"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25/media-gallery/dock-station-sd25-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25/media-gallery/dock-station-sd25-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25/media-gallery/dock-station-sd25-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25/media-gallery/dock-station-sd25-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "210-BRFL": {
+    "source": "https://www.dell.com/en-gb/shop/docks/apd/dell-pro-thunderbolt-4-smart-dock-sd25tb4/sd25tb4_dock/-",
+    "intro": "תחנת עגינה חכמה עם Thunderbolt 4, לעבודה תובענית.",
+    "highlights": [
+      "עד 4 מסכים",
+      "העברת טעינה עד 130W למחשבי Dell ו-96W לאחרים",
+      "4 חיבורי USB-A ו-2 חיבורי USB-C",
+      "רשת קווית 2.5 גיגה",
+      "2 חיבורי Thunderbolt 4",
+      "תמיכה בעד מסך 8K אחד ב-60Hz"
+    ],
+    "specs": [
+      {
+        "label": "חיבור למחשב",
+        "value": "Thunderbolt 4"
+      },
+      {
+        "label": "תצוגה",
+        "value": "2 × DisplayPort 1.4, ‏HDMI 2.1, ‏USB-C"
+      },
+      {
+        "label": "USB-A",
+        "value": "4 (10Gbps)"
+      },
+      {
+        "label": "רשת",
+        "value": "RJ-45, ‏2.5Gb"
+      },
+      {
+        "label": "ספק כוח",
+        "value": "180W, כלול"
+      },
+      {
+        "label": "מידות",
+        "value": "205 × 89.9 × 35.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "580.6 גרם"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb4/media-gallery/dock-station-sd25tb4-black-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb4/media-gallery/dock-station-sd25tb4-black-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb4/media-gallery/dock-station-sd25tb4-black-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb4/media-gallery/dock-station-sd25tb4-black-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
+  },
+  "210-BRFN": {
+    "source": "https://www.dell.com/en-gb/shop/docks/apd/dell-pro-thunderbolt-5-smart-dock-sd25tb5/sd25tb5/-",
+    "intro": "תחנת העגינה החזקה בסדרה, עם Thunderbolt 5.",
+    "highlights": [
+      "עד 4 מסכים",
+      "העברת טעינה עד 300W למחשבי Dell ו-240W לאחרים",
+      "4 חיבורי USB-A ו-2 חיבורי USB-C",
+      "רשת קווית 2.5 גיגה",
+      "2 חיבורי Thunderbolt 5",
+      "תמיכה בעד 4 מסכי 4K ב-120Hz"
+    ],
+    "specs": [
+      {
+        "label": "חיבור למחשב",
+        "value": "Thunderbolt 5"
+      },
+      {
+        "label": "תצוגה",
+        "value": "2 × DisplayPort 2.1, ‏HDMI 2.1, ‏USB-C"
+      },
+      {
+        "label": "USB-A",
+        "value": "4 (10Gbps)"
+      },
+      {
+        "label": "רשת",
+        "value": "RJ-45, ‏2.5Gb"
+      },
+      {
+        "label": "ספק כוח",
+        "value": "330W, כלול"
+      },
+      {
+        "label": "מידות",
+        "value": "205 × 89.9 × 35.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "621.4 גרם"
+      }
+    ],
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb5/mg/dock-dell-pro-sd25tb5-bk-gallery-1.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb5/mg/dock-dell-pro-sd25tb5-bk-gallery-2.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb5/mg/dock-dell-pro-sd25tb5-bk-gallery-3.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/docks/sd25tb5/mg/dock-dell-pro-sd25tb5-bk-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+    ]
   }
 }
