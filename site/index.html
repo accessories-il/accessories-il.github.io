@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>אביזרי וציוד Dell לעובדים</title>
-  <link rel="stylesheet" href="styles.css?v=20261201" />
+  <link rel="stylesheet" href="styles.css?v=20261201c" />
 </head>
 <body>
   <header class="site-header">
@@ -62,6 +62,7 @@
       <div class="modal-image-wrap">
         <img id="modalImage" alt="" />
       </div>
+      <div id="modalGallery" class="modal-gallery" hidden></div>
       <div class="modal-body">
         <span id="modalRecommendedBadge" class="recommended-badge" hidden>מומלץ</span>
         <h3 id="modalProductName" class="modal-product-name"></h3>
@@ -70,6 +71,10 @@
         <span id="modalStockBadge" class="stock-badge"></span>
         <p id="modalPriceNote" class="price-note">מחיר בהתאמה אישית</p>
         <a id="modalWhatsappBtn" class="whatsapp-btn" target="_blank" rel="noopener">הזמינו בוואטסאפ</a>
+        <div id="modalExtras" class="modal-extras" hidden>
+          <p id="modalIntro"></p>
+          <ul id="modalHighlights"></ul>
+        </div>
         <h4 class="modal-specs-title">מפרט מלא</h4>
         <div class="modal-specs-table-wrap">
           <table id="modalSpecsTable" class="modal-specs-table"></table>
@@ -78,6 +83,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261201b"></script>
+  <script src="app.js?v=20261201c"></script>
 </body>
 </html>

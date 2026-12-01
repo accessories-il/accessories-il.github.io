@@ -61,6 +61,7 @@ const CATEGORY_ORDER = [
 const state = {
   products: [],
   recommendedSkus: new Set(),
+  extras: {}, // מידע ותמונות נוספים לפי מק"ט (data/product-extras.json)
   prices: {}, // מק"ט -> מחיר ללקוח (data/prices.json)
   selectedCategories: new Set(), // ריק = כל הקטגוריות
   activeFilters: {}, // key -> Set of selected values
@@ -125,10 +126,11 @@ function whatsappLabel() {
 }
 
 async function loadData() {
-  const [productsRes, recommendedRes, pricesRes] = await Promise.all([
+  const [productsRes, recommendedRes, pricesRes, extrasRes] = await Promise.all([
     fetch("data/products.json"),
     fetch("data/recommended-skus.json"),
     fetch("data/prices.json").catch(() => null),
+    fetch("data/product-extras.json").catch(() => null),
   ]);
   const products = await productsRes.json();
   let recommended = [];
@@ -142,6 +144,11 @@ async function loadData() {
     if (pricesRes && pricesRes.ok) prices = await pricesRes.json();
   } catch {
     prices = {};
+  }
+  try {
+    if (extrasRes && extrasRes.ok) state.extras = await extrasRes.json();
+  } catch {
+    state.extras = {};
   }
   state.products = products;
   state.recommendedSkus = new Set(recommended);
@@ -466,6 +473,50 @@ function createProductCard(p) {
   return card;
 }
 
+// גלריה, תיאור ויתרונות למוצרים שיש להם מידע נוסף. למוצר בלי מידע החלון נשאר כרגיל.
+function fillExtras(p, extras) {
+  const gallery = document.getElementById("modalGallery");
+  const main = document.getElementById("modalImage");
+  gallery.innerHTML = "";
+  gallery.hidden = !extras;
+  const box = document.getElementById("modalExtras");
+  box.hidden = !extras;
+  if (!extras) return;
+
+  const urls = extras.images.map((n) => extras.imageBase.replace("{n}", n));
+  main.onerror = () => {
+    main.onerror = null;
+    main.src = p.image; // אם תמונת Dell לא זמינה - תמונת הספק
+  };
+  main.src = urls[0];
+  urls.forEach((url, i) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "gallery-thumb" + (i === 0 ? " active" : "");
+    btn.setAttribute("aria-label", `תמונה ${i + 1} מתוך ${urls.length}`);
+    const img = document.createElement("img");
+    img.src = url.replace("wid=800&hei=600", "wid=120&hei=120");
+    img.alt = "";
+    img.onerror = () => btn.remove();
+    btn.appendChild(img);
+    btn.addEventListener("click", () => {
+      main.src = url;
+      gallery.querySelectorAll(".active").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+    });
+    gallery.appendChild(btn);
+  });
+
+  document.getElementById("modalIntro").textContent = extras.intro || "";
+  const list = document.getElementById("modalHighlights");
+  list.innerHTML = "";
+  for (const text of extras.highlights || []) {
+    const li = document.createElement("li");
+    li.textContent = text;
+    list.appendChild(li);
+  }
+}
+
 function openProductModal(p) {
   document.getElementById("modalImage").src = p.image;
   document.getElementById("modalImage").alt = p.name;
@@ -488,7 +539,10 @@ function openProductModal(p) {
   const specsTable = document.getElementById("modalSpecsTable");
   specsTable.innerHTML = "";
   const specsTitle = document.querySelector(".modal-specs-title");
-  const fullSpecs = Array.isArray(p.fullSpecs) ? p.fullSpecs : [];
+  const extras = state.extras[String(p.sku || "").trim().toUpperCase()];
+  fillExtras(p, extras);
+  let fullSpecs = Array.isArray(p.fullSpecs) ? p.fullSpecs : [];
+  if (fullSpecs.length === 0 && extras) fullSpecs = extras.specs || [];
   const showFullSpecs = fullSpecs.length > 0;
   specsTitle.hidden = !showFullSpecs;
   specsTable.hidden = !showFullSpecs;
@@ -504,6 +558,7 @@ function openProductModal(p) {
   }
 
   document.getElementById("productModal").hidden = false;
+  document.querySelector("#productModal .modal-card").scrollTop = 0;
 }
 
 function closeProductModal() {
@@ -581,6 +636,11 @@ async function init() {
   setupClearFilters();
   setupMobileFilters();
   setupModal();
+
+  // קישור ישיר למוצר: ‎#570-ABQN
+  const sku = decodeURIComponent(location.hash.slice(1)).toUpperCase();
+  const linked = sku && state.products.find((p) => p.inStock && String(p.sku).toUpperCase() === sku);
+  if (linked) openProductModal(linked);
 }
 
 init();

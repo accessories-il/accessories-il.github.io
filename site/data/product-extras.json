@@ -1,0 +1,24 @@
+{
+  "570-ABQN": {
+    "source": "https://www.dell.com/en-gb/shop/keyboardsmice/apd/dell-bluetooth-travel-mouse-ms700/fvv2c/ms700p",
+    "intro": "עכבר נסיעות דק וקל: מסובבים כדי להפעיל, ומסובבים שוב כדי לשטח ולהכניס לתיק.",
+    "highlights": [
+      "מתחבר לעד 3 מכשירים, ומעבר ביניהם בלחיצת כפתור",
+      "שוקל 56.9 גרם בלבד",
+      "לחיצות שקטות וגלילה במגע",
+      "מתאים ליד ימין וליד שמאל",
+      "עד 24 חודשי סוללה, לפי נתוני Dell"
+    ],
+    "specs": [
+      { "label": "חיבור", "value": "Bluetooth" },
+      { "label": "רזולוציה", "value": "עד 4000 DPI, מתכוונן" },
+      { "label": "חיישן", "value": "אופטי" },
+      { "label": "גלילה", "value": "רצועת מגע" },
+      { "label": "סוללות", "value": "2 סוללות AAA, כלולות" },
+      { "label": "מידות", "value": "116.5 × 57.2 × 29.8 מ\"מ" },
+      { "label": "תאימות", "value": "Windows 8.1 ומעלה, Mac, iOS, Android, Chrome, Linux" }
+    ],
+    "images": [1, 2, 3, 5, 6, 7, 8],
+    "imageBase": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/dell-bluetooth-travel-mouse-ms700/media-gallery/black/mouse-ms700-black-gallery-{n}.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
+  }
+}
