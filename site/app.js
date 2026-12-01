@@ -46,15 +46,15 @@ for (const key of Object.keys(CATEGORY_CONFIG)) {
   CATEGORY_CONFIG[key].specListForMessage = accessorySpecListForMessage;
 }
 const CATEGORY_ORDER = [
+  "webcams",
+  "headphones",
+  "docking-stations",
+  "keyboard-mouse-sets",
   "mice",
   "keyboards",
-  "keyboard-mouse-sets",
-  "headphones",
   "speakers",
-  "webcams",
-  "docking-stations",
-  "chargers",
   "bags",
+  "chargers",
 ];
 
 const state = {
@@ -149,9 +149,13 @@ async function loadData() {
   } catch {
     state.extras = {};
   }
-  // מוצרים עם מפרט ותמונות נוספות מוצגים ראשונים (שאר הסדר נשמר)
+  // סדר הבית: לפי CATEGORY_ORDER, ובתוך כל מחלקה קודם מוצרים עם מפרט ותמונות נוספות
   const hasExtras = (p) => (state.extras[String(p.sku || "").trim().toUpperCase()] ? 0 : 1);
-  state.products = products.sort((x, y) => hasExtras(x) - hasExtras(y));
+  const rank = (p) => {
+    const i = CATEGORY_ORDER.indexOf(p.category);
+    return i < 0 ? CATEGORY_ORDER.length : i; // מחלקה לא מוכרת - בסוף
+  };
+  state.products = products.sort((x, y) => rank(x) - rank(y) || hasExtras(x) - hasExtras(y));
   state.recommendedSkus = new Set(recommended);
   state.prices = prices;
 }
