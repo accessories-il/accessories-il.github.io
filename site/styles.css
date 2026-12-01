@@ -659,3 +659,7 @@ body {
 /* סרגל הסינון מתחיל בגובה המוצרים: 20px שורת המספר + 12px רווח */
 .results-bar { line-height: 20px; }
 @media (min-width: 901px) { .filters-panel { margin-top: 32px; } }
+
+/* כפתור פרטים בכרטיס מוצר שיש לו מידע נוסף */
+.details-btn { width: 100%; margin: 0 0 8px; padding: 9px 12px; background: #fff; color: var(--brand-dark); border: 1px solid var(--brand); border-radius: 8px; font: inherit; font-size: 0.88rem; font-weight: 600; cursor: pointer; }
+.details-btn:hover { background: #eef5fc; }

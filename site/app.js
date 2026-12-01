@@ -126,10 +126,10 @@ function whatsappLabel() {
 
 async function loadData() {
   const [productsRes, recommendedRes, pricesRes, extrasRes] = await Promise.all([
-    fetch("data/products.json"),
-    fetch("data/recommended-skus.json"),
-    fetch("data/prices.json").catch(() => null),
-    fetch("data/product-extras.json").catch(() => null),
+    fetch("data/products.json", { cache: "no-cache" }),
+    fetch("data/recommended-skus.json", { cache: "no-cache" }),
+    fetch("data/prices.json", { cache: "no-cache" }).catch(() => null),
+    fetch("data/product-extras.json", { cache: "no-cache" }).catch(() => null),
   ]);
   const products = await productsRes.json();
   let recommended = [];
@@ -460,6 +460,16 @@ function createProductCard(p) {
 
   const footer = document.createElement("div");
   footer.className = "card-footer";
+  const extras = state.extras[String(p.sku || "").trim().toUpperCase()];
+  if (extras) {
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "details-btn";
+    more.textContent = extras.images.length > 1 ? `מפרט ו-${extras.images.length} תמונות` : "תיאור ומפרט";
+    more.setAttribute("aria-label", `${more.textContent}: ${p.name}`);
+    more.addEventListener("click", () => openProductModal(p));
+    footer.appendChild(more);
+  }
   const waBtn = document.createElement("a");
   waBtn.className = "whatsapp-btn";
   waBtn.href = buildWhatsappUrl(singleProductMessage(p));
