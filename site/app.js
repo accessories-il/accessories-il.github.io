@@ -493,7 +493,7 @@ function createProductCard(p) {
   waBtn.target = "_blank";
   waBtn.rel = "noopener";
   waBtn.textContent = whatsappLabel();
-  if (isCharger(p)) waBtn.dataset.chargerSku = p.sku;
+  if (needsFitCheck(p)) waBtn.dataset.chargerSku = p.sku;
   footer.appendChild(waBtn);
   card.appendChild(footer);
 
@@ -585,10 +585,10 @@ function openProductModal(p) {
 
   const waBtn = document.getElementById("modalWhatsappBtn");
   waBtn.href = buildWhatsappUrl(singleProductMessage(p));
-  if (isCharger(p)) waBtn.dataset.chargerSku = p.sku;
+  if (needsFitCheck(p)) waBtn.dataset.chargerSku = p.sku;
   else delete waBtn.dataset.chargerSku;
   const tagSlot = document.getElementById("modalServiceTag");
-  tagSlot.replaceChildren(...(isCharger(p) ? [createServiceTagField("modal")] : []));
+  tagSlot.replaceChildren(...(needsFitCheck(p) ? [createServiceTagField("modal")] : []));
   waBtn.textContent = whatsappLabel();
 
   const specsTable = document.getElementById("modalSpecsTable");
@@ -640,11 +640,16 @@ function renderProducts() {
 
   grid.innerHTML = "";
   let guideShown = false;
+  let dockGuideShown = false;
   filtered.forEach((p) => {
-    // מדריך בחירת מטען לפני המטען הראשון
+    // מדריך בחירת מטען לפני המטען הראשון, ומדריך תחנות עגינה לפני התחנה הראשונה
     if (!guideShown && isCharger(p)) {
       grid.appendChild(createChargerGuide());
       guideShown = true;
+    }
+    if (!dockGuideShown && isDock(p)) {
+      grid.appendChild(createDockGuide(filtered));
+      dockGuideShown = true;
     }
     grid.appendChild(createProductCard(p));
   });

@@ -691,3 +691,12 @@ body {
 .st-hint { font-size: 0.8rem !important; color: var(--text-muted); margin-top: 6px !important; min-height: 1em; }
 #modalServiceTag .st-field { margin: 4px 0 12px; padding: 12px; background: #eef5fc; border-radius: 10px; }
 .st-help { display: inline-block; margin-top: 6px; font-size: 0.8rem; color: var(--brand-dark); }
+
+/* מדריך תחנות עגינה */
+.dg-table-wrap { overflow-x: auto; margin: 14px 0 12px; }
+.dg-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.85rem; min-width: 640px; }
+.dg-table th, .dg-table td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: right; vertical-align: top; }
+.dg-table thead th { background: #dcebf9; font-weight: 700; }
+.dg-table td[dir="ltr"] { text-align: right; }
+.dg-name { background: none; border: 0; padding: 0; font: inherit; font-weight: 700; color: var(--brand-dark); text-decoration: underline; cursor: pointer; text-align: right; unicode-bidi: plaintext; }
+.dock-guide .cg-tag { max-width: 420px; }
