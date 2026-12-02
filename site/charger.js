@@ -192,8 +192,9 @@ function createPickGuide({ id, title, picks, note, products }) {
   const shown = new Map(products.map((p) => [p.sku, p]));
   const items = picks
     .map((pick) => {
-      const ps = pick.skus.map((s) => shown.get(s)).filter(Boolean);
-      if (!ps.length) return "";
+      const ps = pick.skus.map((s) => shown.get(s)).filter(Boolean).sort((x, y) => (priceFor(x) ?? Infinity) - (priceFor(y) ?? Infinity));
+      if (!ps.length) return null;
+      const min = priceFor(ps[0]) ?? Infinity;
       const btns = ps
         .map((p) => {
           const model = (p.name.match(/\b([A-Z]{2}-?\d{2,4}[A-Z]?(?:TB[45])?)\b/) || [p.name])[0].replace("-", "");
@@ -201,8 +202,12 @@ function createPickGuide({ id, title, picks, note, products }) {
           return `<button type="button" class="dg-pick" data-sku="${p.sku}"><bdi>${model}</bdi>${price ? ` · ${formatPrice(price)}` : ""}</button>`;
         })
         .join("");
-      return `<li><span class="dg-need">${pick.need}</span><span class="dg-arrow" aria-hidden="true">←</span><span class="dg-btns">${btns}</span><span class="dg-why">${pick.why}</span></li>`;
+      return { min, html: `<li><span class="dg-need">${pick.need}</span><span class="dg-arrow" aria-hidden="true">←</span><span class="dg-btns">${btns}</span><span class="dg-why">${pick.why}</span></li>` };
     })
+    .filter(Boolean)
+    // מחיר עולה, כמו המוצרים עצמם
+    .sort((x, y) => x.min - y.min)
+    .map((x) => x.html)
     .join("");
   guide.innerHTML = `<h2 id="${id}">${title}</h2><ul class="dg-list">${items}</ul>${note ? `<p class="dg-note">${note}</p>` : ""}`;
   guide.querySelectorAll(".dg-pick").forEach((b) =>
