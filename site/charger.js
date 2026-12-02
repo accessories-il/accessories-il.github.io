@@ -132,7 +132,7 @@ function createChargerGuide() {
 const DOCK_PICKS = [
   { need: "עובדים בדרכים ורוצים משהו קטן", why: "עד 2 מסכים", skus: ["470-BGCG"] },
   { need: "עמדה במשרד או בבית, עם עד 3 מסכים", why: "גם 3 מסכי 4K", skus: ["210-BRFQ"] },
-  { need: "מחשב Dell חזק שצריך יותר טעינה", why: "טעינה עד 130W, מסך 4K אחד", skus: ["210-BTJB", "210-BRFM"] },
+  { need: "המטען של המחשב חזק מ-100W (למשל 130W)", why: "טוענות עד 130W, מסך 4K אחד", skus: ["210-BTJB", "210-BRFM"] },
   { need: "במחשב יש חיבור Thunderbolt ⚡", why: "גם 3 מסכי 4K", skus: ["210-BRFL"] },
   { need: "תחנת עבודה או מחשב חזק במיוחד", why: "4 מסכי 4K, טעינה עד 300W", skus: ["210-BRFN"] },
 ];
