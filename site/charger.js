@@ -196,7 +196,7 @@ function createPickGuide({ id, title, picks, note, products }) {
       if (!ps.length) return "";
       const btns = ps
         .map((p) => {
-          const model = (p.name.match(/\b([A-Z]{2}\d{2,4}Z?(?:TB[45])?)\b/) || [p.name])[0];
+          const model = (p.name.match(/\b([A-Z]{2}-?\d{2,4}[A-Z]?(?:TB[45])?)\b/) || [p.name])[0].replace("-", "");
           const price = priceFor(p);
           return `<button type="button" class="dg-pick" data-sku="${p.sku}"><bdi>${model}</bdi>${price ? ` · ${formatPrice(price)}` : ""}</button>`;
         })
