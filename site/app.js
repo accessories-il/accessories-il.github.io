@@ -168,7 +168,7 @@ async function loadData() {
     return i < 0 ? CATEGORY_ORDER.length : i; // מחלקה לא מוכרת - בסוף
   };
   const cost = (p) => priceFor(p) ?? Number.MAX_SAFE_INTEGER;
-  state.products = products.sort((x, y) => rank(x) - rank(y) || Number(y.inStock) - Number(x.inStock) || cost(x) - cost(y));
+  state.products = products.sort((x, y) => rank(x) - rank(y) || cost(x) - cost(y));
   state.recommendedSkus = new Set(recommended);
 }
 
