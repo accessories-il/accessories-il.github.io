@@ -655,6 +655,11 @@ function renderProducts() {
   for (const [category, show, make] of guides) {
     if (show && lastCard[category]) lastCard[category].after(make());
   }
+  // מקלדות וסטים: הסבר אחד, מתחת לאחרון מבין שתי המחלקות
+  if (filtered.some((p) => KEYBOARD_PICKS.some((x) => x.skus.includes(p.sku)))) {
+    const target = lastCard.keyboards || lastCard["keyboard-mouse-sets"];
+    if (target) target.after(createKeyboardGuide(filtered));
+  }
 
   resultsCount.textContent = `${filtered.length} מוצרים מתוך ${totalVisible}`;
   emptyState.hidden = filtered.length !== 0;

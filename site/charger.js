@@ -154,6 +154,33 @@ const WEBCAM_PICKS = [
   { need: "האיכות הגבוהה ביותר", why: "4K, זווית רחבה, זום ×4, חיבור USB-C", skus: ["722-BBCV"] },
 ];
 
+// מקלדות וסטים: לפי שם הדגם (פריסה, חוטי/אלחוטי)
+const KEYBOARD_PICKS = [
+  { need: "מקלדת חוטית פשוטה, בעברית", why: "חיבור USB", skus: ["580-ADHZ"] },
+  { need: "מקלדת חוטית פשוטה, אנגלית בלבד", why: "בלי אותיות עבריות", skus: ["580-ADHK"] },
+  { need: "מקלדת חוטית לעבודה, בעברית", why: "מקשי מולטימדיה", skus: ["580-17684"] },
+  { need: "מקלדת לשיחות וידאו, בעברית", why: "דגם Collaboration", skus: ["580-BBTM"] },
+  { need: "סט אלחוטי בסיסי (מקלדת ועכבר)", why: "עברית או אנגלית - לפי הדגם", skus: ["580-AKGD", "580-AKFZ"] },
+  { need: "סט אלחוטי משודרג, בעברית", why: "סדרת Pro, צבע לבן", skus: ["580-AKHJ"] },
+  { need: "סט שקט, בעברית", why: "לחיצות שקטות", skus: ["580-BBWB"] },
+  { need: "סט דק ומעוצב, בעברית", why: "סדרת Pro 7 Slim", skus: ["580-BDHR"] },
+  { need: "סט קומפקטי ונטען, בעברית", why: "בלי סוללות", skus: ["580-BDRP"] },
+];
+
+function createKeyboardGuide(products) {
+  const g = createPickGuide({
+    id: "keyboardGuideTitle",
+    title: "איזו מקלדת או סט מתאימים לי?",
+    picks: KEYBOARD_PICKS,
+    products,
+    note: "שימו לב לשפה: בדגמים בעברית יש אותיות עבריות על המקשים. 'אנגלית בלבד' או US - בלי עברית.",
+  });
+  // שני דגמי KM3322W: מציינים את השפה על הכפתור
+  g.querySelectorAll('.dg-pick[data-sku="580-AKGD"] bdi').forEach((b) => (b.textContent += " עברית"));
+  g.querySelectorAll('.dg-pick[data-sku="580-AKFZ"] bdi').forEach((b) => (b.textContent += " אנגלית"));
+  return g;
+}
+
 function createWebcamGuide(products) {
   return createPickGuide({ id: "webcamGuideTitle", title: "מה ההבדל בין המצלמות?", picks: WEBCAM_PICKS, products });
 }
