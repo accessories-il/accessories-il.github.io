@@ -36,7 +36,7 @@
   const panel = el("div", { id: "a11y-panel", class: "a11y-panel", role: "dialog", "aria-label": "נגישות", hidden: "" });
   const head = el("div", { class: "a11y-head" });
   head.append(el("h2", {}, "נגישות"));
-  const reset = el("button", { type: "button", class: "a11y-small" }, "איפוס");
+  const reset = el("button", { type: "button", class: "a11y-small" }, "↺ איפוס הכול");
   const close = el("button", { type: "button", class: "a11y-small", "aria-label": "סגירת תפריט הנגישות" }, "✕");
   head.append(reset, close);
   panel.append(head);
@@ -49,11 +49,29 @@
       panel.append(el("h3", {}, group));
       panel.append(el("div", { class: "a11y-grid" }));
     }
+    if (o.steps) {
+      // גודל טקסט: כפתורי הקטנה והגדלה, כך שתמיד אפשר לחזור לגודל הרגיל
+      const box = el("div", { class: "a11y-opt a11y-stepper", role: "group", "aria-label": o.label });
+      const minus = el("button", { type: "button", class: "a11y-step", "aria-label": "הקטנת טקסט" }, "−");
+      const plus = el("button", { type: "button", class: "a11y-step", "aria-label": "הגדלת טקסט" }, "+");
+      const label = el("span", { class: "a11y-opt-label", "aria-live": "polite" });
+      minus.addEventListener("click", () => {
+        state[o.id] = Math.max(0, (state[o.id] || 0) - 1);
+        apply();
+      });
+      plus.addEventListener("click", () => {
+        state[o.id] = Math.min(o.steps, (state[o.id] || 0) + 1);
+        apply();
+      });
+      box.append(plus, label, minus);
+      buttons[o.id] = { box, label, minus, plus };
+      panel.lastChild.append(box);
+      continue;
+    }
     const b = el("button", { type: "button", class: "a11y-opt", "aria-pressed": "false" });
-    b.append(el("span", { class: "a11y-opt-label" }, o.label), el("span", { class: "a11y-opt-state" }));
+    b.append(el("span", { class: "a11y-opt-label" }, o.label), el("span", { class: "a11y-opt-state", "aria-hidden": "true" }));
     b.addEventListener("click", () => {
-      const v = state[o.id] || 0;
-      state[o.id] = o.steps ? (v + 1) % (o.steps + 1) : v ? 0 : 1;
+      state[o.id] = state[o.id] ? 0 : 1;
       apply();
     });
     buttons[o.id] = b;
@@ -83,9 +101,16 @@
       const v = state[o.id] || 0;
       if (o.steps) {
         for (let i = 1; i <= o.steps; i++) root.classList.toggle(`a11y-${o.id}-${i}`, v === i);
-      } else root.classList.toggle(`a11y-${o.id}`, !!v);
+        const s = buttons[o.id];
+        s.label.textContent = v ? `טקסט: ${["", "גדול", "גדול יותר", "הכי גדול"][v]}` : "גודל טקסט: רגיל";
+        s.minus.disabled = v === 0;
+        s.plus.disabled = v === o.steps;
+        s.box.classList.toggle("on", v > 0);
+        continue;
+      }
+      root.classList.toggle(`a11y-${o.id}`, !!v);
       buttons[o.id].setAttribute("aria-pressed", String(!!v));
-      buttons[o.id].lastChild.textContent = o.steps && v ? `${v}/${o.steps}` : "";
+      buttons[o.id].lastChild.textContent = v ? "✓ פעיל" : "";
     }
     mask.hidden = !state.mask;
     try {
@@ -98,7 +123,7 @@
   function openPanel(open) {
     panel.hidden = !open;
     toggle.setAttribute("aria-expanded", String(open));
-    if (open) panel.querySelector(".a11y-opt").focus();
+    if (open) panel.querySelector(".a11y-opt button, button.a11y-opt").focus();
     else toggle.focus();
   }
 

@@ -47,3 +47,10 @@ html.a11y-links body :is(a, button):not(#a11y-root *) { text-decoration: underli
 html.a11y-focus *:focus { outline: 4px solid #ffbf00 !important; outline-offset: 2px !important; box-shadow: 0 0 0 7px #000 !important; }
 html.a11y-cursor, html.a11y-cursor * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath d='M3 2l7 19 2.6-7.4L20 11z' fill='%23000' stroke='%23fff' stroke-width='1.4'/%3E%3C/svg%3E") 3 2, auto !important; }
 @media (max-width: 520px) { #a11y-root { bottom: 14px; left: 14px; } .a11y-toggle { width: 50px; height: 50px; } }
+.a11y-opt-state { position: static; display: block; margin-top: 4px; font-size: 0.72rem; font-weight: 700; color: #1d3fd8; min-height: 1em; }
+.a11y-opt { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.a11y-stepper { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; gap: 8px; cursor: default; min-height: 56px; }
+.a11y-stepper.on { border-color: #1d3fd8; background: #e8ecff; }
+.a11y-step { width: 44px; height: 40px; border: 1px solid #b9c3f5; border-radius: 10px; background: #fff; color: #1d3fd8; font: inherit; font-size: 1.4rem; font-weight: 700; line-height: 1; cursor: pointer; }
+.a11y-step:disabled { opacity: 0.35; cursor: default; }
+.a11y-step:focus-visible { outline: 3px solid #ffbf00; outline-offset: 2px; }
