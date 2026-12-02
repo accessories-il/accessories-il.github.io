@@ -128,31 +128,36 @@ function createChargerGuide() {
   return guide;
 }
 
+// בחירת תחנה לפי מצב: משפט אחד לכל מצב, והתחנה שמתאימה לו
+const DOCK_PICKS = [
+  { need: "עובדים בדרכים ורוצים משהו קטן", why: "עד 2 מסכים", skus: ["470-BGCG"] },
+  { need: "עמדה במשרד או בבית, עם עד 3 מסכים", why: "גם 3 מסכי 4K", skus: ["210-BRFQ"] },
+  { need: "מחשב Dell חזק שצריך יותר טעינה", why: "טעינה עד 130W, מסך 4K אחד", skus: ["210-BTJB", "210-BRFM"] },
+  { need: "במחשב יש חיבור Thunderbolt ⚡", why: "גם 3 מסכי 4K", skus: ["210-BRFL"] },
+  { need: "תחנת עבודה או מחשב חזק במיוחד", why: "4 מסכי 4K, טעינה עד 300W", skus: ["210-BRFN"] },
+];
+
 function createDockGuide(products) {
   const guide = document.createElement("section");
   guide.className = "charger-guide dock-guide";
   guide.setAttribute("aria-labelledby", "dockGuideTitle");
-  const rows = products
-    .filter(isDock)
-    .map((p) => {
-      const d = DOCKS[p.sku];
-      const price = priceFor(p);
-      return `<tr><th scope="row"><button type="button" class="dg-name" data-sku="${p.sku}">${p.name.replace(/^Dell (Pro )?/, "")}</button></th>
-        <td>${d.who}</td><td dir="ltr">${d.host}</td><td>${d.screens}</td><td>${d.power}</td><td>${price ? formatPrice(price) : "-"}</td></tr>`;
-    })
-    .join("");
-  guide.innerHTML = `<h2 id="dockGuideTitle">איזו תחנת עגינה מתאימה לי?</h2>
-    <div class="cg-cols">
-      <div><h3>1. החיבור במחשב</h3><p>ל-USB-C צריך חיבור שתומך בהעברת תמונה (סמל DisplayPort או ⚡ ליד החיבור). לתחנות Thunderbolt מתאים מחשב עם חיבור Thunderbolt (סמל ⚡).</p></div>
-      <div><h3>2. כמה מסכים</h3><p>שימו לב: WD25 תומכת ב-3 מסכי 4K, ו-WD25Z ו-SD25 במסך 4K אחד בלבד.</p></div>
-      <div><h3>3. טעינת המחשב</h3><p>ההספק שהתחנה מעבירה צריך להיות לפחות כמו המטען של המחשב (כתוב על המדבקה שלו).</p></div>
-    </div>
-    <div class="dg-table-wrap"><table class="dg-table">
-      <thead><tr><th scope="col">דגם</th><th scope="col">מתאים ל</th><th scope="col">חיבור</th><th scope="col">מסכים</th><th scope="col">טעינה למחשב</th><th scope="col">מחיר</th></tr></thead>
-      <tbody>${rows}</tbody></table></div>
-    <div class="cg-tag"><h3>לא בטוחים? בדקו לפי Service Tag</h3></div>`;
-  guide.querySelector(".cg-tag").append(createServiceTagField("dock"));
-  guide.querySelectorAll(".dg-name").forEach((b) =>
+  const shown = new Map(products.filter(isDock).map((p) => [p.sku, p]));
+  const items = DOCK_PICKS.map((pick) => {
+    const ps = pick.skus.map((s) => shown.get(s)).filter(Boolean);
+    if (!ps.length) return "";
+    const btns = ps
+      .map((p) => {
+        const model = (p.name.match(/\b(DA\d+|WD25Z?|SD25(?:TB[45])?)\b/) || [p.name])[0];
+        const price = priceFor(p);
+        return `<button type="button" class="dg-pick" data-sku="${p.sku}"><bdi>${model}</bdi>${price ? ` · ${formatPrice(price)}` : ""}</button>`;
+      })
+      .join("");
+    return `<li><span class="dg-need">${pick.need}</span><span class="dg-arrow" aria-hidden="true">←</span><span class="dg-btns">${btns}</span><span class="dg-why">${pick.why}</span></li>`;
+  }).join("");
+  guide.innerHTML = `<h2 id="dockGuideTitle">איזו תחנה מתאימה לי?</h2>
+    <ul class="dg-list">${items}</ul>
+    <p class="dg-note">לא בטוחים? רשמו בהודעה את ה-Service Tag של המחשב, ונציג יאשר שהתחנה מתאימה.</p>`;
+  guide.querySelectorAll(".dg-pick").forEach((b) =>
     b.addEventListener("click", () => openProductModal(state.products.find((p) => p.sku === b.dataset.sku)))
   );
   return guide;

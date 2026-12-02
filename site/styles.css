@@ -692,11 +692,17 @@ body {
 #modalServiceTag .st-field { margin: 4px 0 12px; padding: 12px; background: #eef5fc; border-radius: 10px; }
 .st-help { display: inline-block; margin-top: 6px; font-size: 0.8rem; color: var(--brand-dark); }
 
-/* מדריך תחנות עגינה */
-.dg-table-wrap { overflow-x: auto; margin: 14px 0 12px; }
-.dg-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.85rem; min-width: 640px; }
-.dg-table th, .dg-table td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: right; vertical-align: top; }
-.dg-table thead th { background: #dcebf9; font-weight: 700; }
-.dg-table td[dir="ltr"] { text-align: right; }
-.dg-name { background: none; border: 0; padding: 0; font: inherit; font-weight: 700; color: var(--brand-dark); text-decoration: underline; cursor: pointer; text-align: right; unicode-bidi: plaintext; }
-.dock-guide .cg-tag { max-width: 420px; }
+/* מדריך תחנות עגינה: רשימה פשוטה של מצב ← תחנה */
+.dg-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dg-list li { display: grid; grid-template-columns: minmax(0, 1.3fr) auto minmax(0, 1fr); grid-template-areas: "need arrow btns" "need arrow why"; align-items: center; gap: 2px 12px; background: #fff; border-radius: 10px; padding: 10px 14px; }
+.dg-need { grid-area: need; font-weight: 600; }
+.dg-arrow { grid-area: arrow; color: var(--brand); font-size: 1.2rem; }
+.dg-btns { grid-area: btns; display: flex; flex-wrap: wrap; gap: 6px; }
+.dg-why { grid-area: why; font-size: 0.8rem; color: var(--text-muted); }
+.dg-pick { border: 1px solid var(--brand); background: #fff; color: var(--brand-dark); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+.dg-pick:hover { background: #eef5fc; }
+.dg-note { margin-top: 10px !important; font-size: 0.85rem !important; color: var(--text-muted); }
+@media (max-width: 600px) {
+  .dg-list li { grid-template-columns: minmax(0, 1fr); grid-template-areas: "need" "btns" "why"; }
+  .dg-arrow { display: none; }
+}
