@@ -727,3 +727,11 @@ body {
   .tabs-row .category-tabs { flex-basis: 100%; }
   .tabs-row .search-box { flex-basis: 100%; max-width: none; }
 }
+/* חיפוש שקט, באותו גובה וסגנון של כפתורי התחומים */
+.search-box input[type="search"] {
+  height: 39px; border: 1px solid var(--border); border-radius: 999px;
+  font-size: 0.9rem; padding: 0 36px 0 14px; background: var(--card-bg);
+}
+.search-box input[type="search"]:focus { border-color: var(--brand); outline: none; box-shadow: 0 0 0 3px rgba(6, 114, 203, 0.15); }
+.search-icon { font-size: 0.85rem; opacity: 0.55; }
+.tabs-row .category-tabs { padding-bottom: 0; }
