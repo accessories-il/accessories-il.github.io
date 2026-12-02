@@ -690,3 +690,4 @@ body {
 .st-check.disabled { background: var(--border); color: var(--text-muted); pointer-events: none; }
 .st-hint { font-size: 0.8rem !important; color: var(--text-muted); margin-top: 6px !important; min-height: 1em; }
 #modalServiceTag .st-field { margin: 4px 0 12px; padding: 12px; background: #eef5fc; border-radius: 10px; }
+.st-help { display: inline-block; margin-top: 6px; font-size: 0.8rem; color: var(--brand-dark); }

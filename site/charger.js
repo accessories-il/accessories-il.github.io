@@ -16,6 +16,8 @@ function normalizeServiceTag(v) {
   return String(v || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 7);
 }
 
+const SERVICE_TAG_HELP_URL = "https://www.dell.com/support/contents/en-il/category/product-support/self-support-knowledgebase/locate-service-tag";
+
 function dellSupportUrl(tag) {
   return `https://www.dell.com/support/product-details/en-il/servicetag/${encodeURIComponent(tag)}/overview`;
 }
@@ -41,9 +43,10 @@ function createServiceTagField(idSuffix) {
   const id = `serviceTag-${idSuffix}`;
   box.innerHTML = `<label for="${id}">Service Tag של המחשב <span>(7 תווים, במדבקה בתחתית המחשב)</span></label>
     <div class="st-row">
-      <input id="${id}" type="text" autocomplete="off" spellcheck="false" maxlength="7" placeholder="לדוגמה: 1A2B3C4" dir="ltr" />
+      <input id="${id}" type="text" autocomplete="off" spellcheck="false" maxlength="7" placeholder="1A2B3C4" dir="ltr" />
       <a class="st-check" target="_blank" rel="noopener">בדיקה באתר Dell ↗</a>
     </div>
+    <a class="st-help" href="${SERVICE_TAG_HELP_URL}" target="_blank" rel="noopener">איך מוצאים את ה-Service Tag? ↗</a>
     <p class="st-hint" aria-live="polite"></p>`;
   const input = box.querySelector("input");
   const link = box.querySelector(".st-check");
@@ -51,10 +54,9 @@ function createServiceTagField(idSuffix) {
   const sync = () => {
     const ok = serviceTag.length === 7;
     input.value = serviceTag;
-    link.toggleAttribute("aria-disabled", !ok);
-    link.classList.toggle("disabled", !ok);
-    if (ok) link.href = dellSupportUrl(serviceTag);
-    else link.removeAttribute("href");
+    // בלי Service Tag תקין: הכפתור מוביל למדריך של Dell לאיתור ה-Service Tag
+    link.href = ok ? dellSupportUrl(serviceTag) : SERVICE_TAG_HELP_URL;
+    link.title = ok ? "דף המחשב באתר Dell" : "מדריך Dell: איך מוצאים את ה-Service Tag";
     hint.textContent = ok
       ? "בדף של Dell יופיע דגם המחשב. ה-Service Tag יצורף להזמנה בוואטסאפ, ונציג יאשר שהמטען מתאים."
       : serviceTag
