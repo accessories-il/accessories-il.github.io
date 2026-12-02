@@ -674,3 +674,19 @@ body {
 .product-card .card-footer { align-self: end; }
 
 .stock-badge.incoming { background: var(--notice-bg); color: var(--notice-text); }
+
+/* מדריך בחירת מטען ו-Service Tag */
+.charger-guide { grid-column: 1 / -1; margin: 4px 0 16px; padding: 16px 18px; background: #eef5fc; border: 1px solid #c6dcf3; border-radius: var(--radius); }
+.charger-guide h2 { margin: 0 0 10px; font-size: 1.1rem; color: var(--brand-dark); }
+.charger-guide h3 { margin: 0 0 6px; font-size: 0.95rem; }
+.charger-guide ul { margin: 0; padding-inline-start: 18px; }
+.charger-guide p, .charger-guide li { font-size: 0.88rem; line-height: 1.6; margin: 0; }
+.cg-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px 22px; }
+.st-field label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; }
+.st-field label span { font-weight: 400; color: var(--text-muted); }
+.st-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.st-row input { flex: 1 1 120px; min-width: 0; font: inherit; font-size: 16px; letter-spacing: 0.08em; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; text-transform: uppercase; }
+.st-check { flex: none; display: inline-flex; align-items: center; padding: 8px 12px; border-radius: 8px; background: var(--brand); color: #fff; font-size: 0.88rem; font-weight: 600; text-decoration: none; }
+.st-check.disabled { background: var(--border); color: var(--text-muted); pointer-events: none; }
+.st-hint { font-size: 0.8rem !important; color: var(--text-muted); margin-top: 6px !important; min-height: 1em; }
+#modalServiceTag .st-field { margin: 4px 0 12px; padding: 12px; background: #eef5fc; border-radius: 10px; }

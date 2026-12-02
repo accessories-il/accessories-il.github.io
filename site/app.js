@@ -107,11 +107,11 @@ function formatPrice(v) {
 function singleProductMessage(p) {
   const price = priceFor(p);
   if (price) {
-    return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${p.inStock ? "" : " - מלאי בדרך"} במחיר ${formatPrice(price)} + ${formatPrice(SHIPPING_PRICE)} משלוח, סה"כ ${formatPrice(price + SHIPPING_PRICE)}`;
+    return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${p.inStock ? "" : " - מלאי בדרך"} במחיר ${formatPrice(price)} + ${formatPrice(SHIPPING_PRICE)} משלוח, סה"כ ${formatPrice(price + SHIPPING_PRICE)}${chargerMessageExtra(p)}`;
   }
   const specs = specListForMessage(p);
   const specsPart = specs ? `, עם המפרט: ${specs}` : "";
-  return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${specsPart}`;
+  return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${specsPart}${chargerMessageExtra(p)}`;
 }
 
 function fillPriceNote(el, p) {
@@ -493,6 +493,7 @@ function createProductCard(p) {
   waBtn.target = "_blank";
   waBtn.rel = "noopener";
   waBtn.textContent = whatsappLabel();
+  if (isCharger(p)) waBtn.dataset.chargerSku = p.sku;
   footer.appendChild(waBtn);
   card.appendChild(footer);
 
@@ -584,6 +585,10 @@ function openProductModal(p) {
 
   const waBtn = document.getElementById("modalWhatsappBtn");
   waBtn.href = buildWhatsappUrl(singleProductMessage(p));
+  if (isCharger(p)) waBtn.dataset.chargerSku = p.sku;
+  else delete waBtn.dataset.chargerSku;
+  const tagSlot = document.getElementById("modalServiceTag");
+  tagSlot.replaceChildren(...(isCharger(p) ? [createServiceTagField("modal")] : []));
   waBtn.textContent = whatsappLabel();
 
   const specsTable = document.getElementById("modalSpecsTable");
@@ -634,7 +639,15 @@ function renderProducts() {
   const totalVisible = visibleProducts().length;
 
   grid.innerHTML = "";
-  filtered.forEach((p) => grid.appendChild(createProductCard(p)));
+  let guideShown = false;
+  filtered.forEach((p) => {
+    // מדריך בחירת מטען לפני המטען הראשון
+    if (!guideShown && isCharger(p)) {
+      grid.appendChild(createChargerGuide());
+      guideShown = true;
+    }
+    grid.appendChild(createProductCard(p));
+  });
 
   resultsCount.textContent = `${filtered.length} מוצרים מתוך ${totalVisible}`;
   emptyState.hidden = filtered.length !== 0;
