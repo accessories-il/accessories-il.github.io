@@ -137,28 +137,51 @@ const DOCK_PICKS = [
   { need: "תחנת עבודה או מחשב חזק במיוחד", why: "4 מסכי 4K, טעינה עד 300W", skus: ["210-BRFN"] },
 ];
 
-function createDockGuide(products) {
+// אוזניות: ההבדל בין הדגמים (לפי המפרט באתר Dell)
+const HEADSET_PICKS = [
+  { need: "חוטיות, פשוטות וזולות לשיחות", why: "חיבור USB-A, מיקרופון מסנן רעשים", skus: ["520-BBLV"] },
+  { need: "חוטיות קלות למחשב חדש", why: "חיבור USB-C, מיקרופון חכם, מתקפלות", skus: ["520-BBDH"] },
+  { need: "חוטיות עם ביטול רעשים", why: "משתיקות את הרעש מסביב, למשרד רועש", skus: ["520-BBGQ"] },
+  { need: "אלחוטיות, בלי כבלים", why: "Bluetooth, עד 41 שעות האזנה", skus: ["520-BBDG"] },
+  { need: "אלחוטיות עם ביטול רעשים, המתקדמות ביותר", why: "עד 78 שעות האזנה, נורית 'עסוק'", skus: ["520-BBGM"] },
+];
+
+function createPickGuide({ id, title, picks, note, products }) {
   const guide = document.createElement("section");
   guide.className = "charger-guide dock-guide";
-  guide.setAttribute("aria-labelledby", "dockGuideTitle");
-  const shown = new Map(products.filter(isDock).map((p) => [p.sku, p]));
-  const items = DOCK_PICKS.map((pick) => {
-    const ps = pick.skus.map((s) => shown.get(s)).filter(Boolean);
-    if (!ps.length) return "";
-    const btns = ps
-      .map((p) => {
-        const model = (p.name.match(/\b(DA\d+|WD25Z?|SD25(?:TB[45])?)\b/) || [p.name])[0];
-        const price = priceFor(p);
-        return `<button type="button" class="dg-pick" data-sku="${p.sku}"><bdi>${model}</bdi>${price ? ` · ${formatPrice(price)}` : ""}</button>`;
-      })
-      .join("");
-    return `<li><span class="dg-need">${pick.need}</span><span class="dg-arrow" aria-hidden="true">←</span><span class="dg-btns">${btns}</span><span class="dg-why">${pick.why}</span></li>`;
-  }).join("");
-  guide.innerHTML = `<h2 id="dockGuideTitle">איזו תחנה מתאימה לי?</h2>
-    <ul class="dg-list">${items}</ul>
-    <p class="dg-note">לא בטוחים? רשמו בהודעה את ה-Service Tag של המחשב, ונציג יאשר שהתחנה מתאימה.</p>`;
+  guide.setAttribute("aria-labelledby", id);
+  const shown = new Map(products.map((p) => [p.sku, p]));
+  const items = picks
+    .map((pick) => {
+      const ps = pick.skus.map((s) => shown.get(s)).filter(Boolean);
+      if (!ps.length) return "";
+      const btns = ps
+        .map((p) => {
+          const model = (p.name.match(/\b([A-Z]{2}\d{2,4}Z?(?:TB[45])?)\b/) || [p.name])[0];
+          const price = priceFor(p);
+          return `<button type="button" class="dg-pick" data-sku="${p.sku}"><bdi>${model}</bdi>${price ? ` · ${formatPrice(price)}` : ""}</button>`;
+        })
+        .join("");
+      return `<li><span class="dg-need">${pick.need}</span><span class="dg-arrow" aria-hidden="true">←</span><span class="dg-btns">${btns}</span><span class="dg-why">${pick.why}</span></li>`;
+    })
+    .join("");
+  guide.innerHTML = `<h2 id="${id}">${title}</h2><ul class="dg-list">${items}</ul>${note ? `<p class="dg-note">${note}</p>` : ""}`;
   guide.querySelectorAll(".dg-pick").forEach((b) =>
     b.addEventListener("click", () => openProductModal(state.products.find((p) => p.sku === b.dataset.sku)))
   );
   return guide;
+}
+
+function createHeadsetGuide(products) {
+  return createPickGuide({ id: "headsetGuideTitle", title: "מה ההבדל בין האוזניות?", picks: HEADSET_PICKS, products });
+}
+
+function createDockGuide(products) {
+  return createPickGuide({
+    id: "dockGuideTitle",
+    title: "איזו תחנה מתאימה לי?",
+    picks: DOCK_PICKS,
+    products: products.filter(isDock),
+    note: "לא בטוחים? רשמו בהודעה את ה-Service Tag של המחשב, ונציג יאשר שהתחנה מתאימה.",
+  });
 }

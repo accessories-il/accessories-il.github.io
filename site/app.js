@@ -641,11 +641,16 @@ function renderProducts() {
   grid.innerHTML = "";
   let guideShown = false;
   let dockGuideShown = false;
+  let headsetGuideShown = false;
   filtered.forEach((p) => {
     // מדריך בחירת מטען לפני המטען הראשון, ומדריך תחנות עגינה לפני התחנה הראשונה
     if (!guideShown && isCharger(p)) {
       grid.appendChild(createChargerGuide());
       guideShown = true;
+    }
+    if (!headsetGuideShown && p.category === "headphones" && HEADSET_PICKS.some((x) => x.skus.includes(p.sku))) {
+      grid.appendChild(createHeadsetGuide(filtered));
+      headsetGuideShown = true;
     }
     if (!dockGuideShown && isDock(p)) {
       grid.appendChild(createDockGuide(filtered));
