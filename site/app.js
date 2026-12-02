@@ -406,7 +406,10 @@ function matchesFilters(p) {
       .filter((v) => typeof v === "string" || typeof v === "number")
       .join(" ")
       .toLowerCase();
-    if (!haystack.includes(state.searchText.toLowerCase())) return false;
+    const q = state.searchText.toLowerCase();
+    // מק"ט: מתעלמים ממקפים ורווחים (580ADHZ, 580 adhz = 580-ADHZ)
+    const bare = (s) => s.replace(/[\s\-–_.\/]/g, "");
+    if (!haystack.includes(q) && !(bare(q) && bare(haystack).includes(bare(q)))) return false;
   }
 
   return true;
