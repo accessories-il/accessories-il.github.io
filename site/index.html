@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>אביזרי וציוד Dell לעובדים</title>
-  <link rel="stylesheet" href="styles.css?v=20261202k" />
+  <link rel="stylesheet" href="styles.css?v=20261202x" />
   <link rel="stylesheet" href="a11y.css?v=20261202e" />
 </head>
 <body>
@@ -21,7 +21,7 @@
         <li><strong>נציג חוזר אליכם</strong><span>עד יום עסקים אחד</span></li>
       </ol>
       <button id="toggleFiltersBtn" class="mobile-only toggle-filters-btn" type="button">
-        סינון וחיפוש
+        סינון
       </button>
     </div>
   </header>
@@ -36,11 +36,6 @@
           <button id="clearFiltersBtn" type="button" class="link-btn">נקה הכל</button>
         </div>
 
-        <div class="filter-group">
-          <label for="searchInput">חיפוש חופשי</label>
-          <input type="search" id="searchInput" placeholder="לדוגמה: Bluetooth, MS3220, מק&quot;ט 580-ADHZ..." />
-        </div>
-
         <div id="categoryFilter" hidden></div>
         <div id="filterFields"></div>
       </div>
@@ -50,6 +45,11 @@
 
     <main class="results">
       <div class="results-bar">
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden">חיפוש לפי שם, דגם או מק"ט</label>
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="חיפוש לפי שם, דגם או מק&quot;ט (למשל MS3220, 580-ADHZ)" />
+        </div>
         <span id="resultsCount" class="results-count"></span>
       </div>
       <div id="productsGrid" class="products-grid"></div>
@@ -86,7 +86,7 @@
   </div>
 
   <script src="charger.js?v=20261202v"></script>
-  <script src="app.js?v=20261202w"></script>
+  <script src="app.js?v=20261202x"></script>
   <script src="a11y.js?v=20261202e"></script>
 </body>
 </html>
