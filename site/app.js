@@ -639,25 +639,22 @@ function renderProducts() {
   const totalVisible = visibleProducts().length;
 
   grid.innerHTML = "";
-  let guideShown = false;
-  let dockGuideShown = false;
-  let headsetGuideShown = false;
+  // קודם המוצרים, ומתחת למוצר האחרון בכל מחלקה - ההסבר שלה (אם יש)
+  const lastCard = {};
   filtered.forEach((p) => {
-    // מדריך בחירת מטען לפני המטען הראשון, ומדריך תחנות עגינה לפני התחנה הראשונה
-    if (!guideShown && isCharger(p)) {
-      grid.appendChild(createChargerGuide());
-      guideShown = true;
-    }
-    if (!headsetGuideShown && p.category === "headphones" && HEADSET_PICKS.some((x) => x.skus.includes(p.sku))) {
-      grid.appendChild(createHeadsetGuide(filtered));
-      headsetGuideShown = true;
-    }
-    if (!dockGuideShown && isDock(p)) {
-      grid.appendChild(createDockGuide(filtered));
-      dockGuideShown = true;
-    }
-    grid.appendChild(createProductCard(p));
+    const card = createProductCard(p);
+    grid.appendChild(card);
+    lastCard[p.category] = card;
   });
+  const guides = [
+    ["webcams", filtered.some((p) => WEBCAM_PICKS.some((x) => x.skus.includes(p.sku))), () => createWebcamGuide(filtered)],
+    ["chargers", filtered.some(isCharger), () => createChargerGuide()],
+    ["headphones", filtered.some((p) => HEADSET_PICKS.some((x) => x.skus.includes(p.sku))), () => createHeadsetGuide(filtered)],
+    ["docking-stations", filtered.some(isDock), () => createDockGuide(filtered)],
+  ];
+  for (const [category, show, make] of guides) {
+    if (show && lastCard[category]) lastCard[category].after(make());
+  }
 
   resultsCount.textContent = `${filtered.length} מוצרים מתוך ${totalVisible}`;
   emptyState.hidden = filtered.length !== 0;

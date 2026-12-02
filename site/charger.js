@@ -146,6 +146,17 @@ const HEADSET_PICKS = [
   { need: "אלחוטיות עם ביטול רעשים, המתקדמות ביותר", why: "עד 78 שעות האזנה, נורית 'עסוק'", skus: ["520-BBGM"] },
 ];
 
+// מצלמות: ההבדל בין הדגמים (לפי המפרט באתר Dell). WB5023 לא נכלל - לא נמצא לה מפרט מאומת
+const WEBCAM_PICKS = [
+  { need: "מצלמה טובה לשיחות יומיומיות", why: "2K, פוקוס אוטומטי, חיבור USB-A", skus: ["722-BBBV"] },
+  { need: "מצלמה שעוקבת אחריכם ומסדרת את הפריים", why: "2K עם מסגור אוטומטי, חיבור USB-C", skus: ["722-BBCT"] },
+  { need: "האיכות הגבוהה ביותר", why: "4K, זווית רחבה, זום ×4, חיבור USB-C", skus: ["722-BBCV"] },
+];
+
+function createWebcamGuide(products) {
+  return createPickGuide({ id: "webcamGuideTitle", title: "מה ההבדל בין המצלמות?", picks: WEBCAM_PICKS, products });
+}
+
 function createPickGuide({ id, title, picks, note, products }) {
   const guide = document.createElement("section");
   guide.className = "charger-guide dock-guide";
