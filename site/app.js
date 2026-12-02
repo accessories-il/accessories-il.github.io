@@ -124,7 +124,7 @@ function fillPriceNote(el, p) {
     amount.textContent = formatPrice(price);
     const vat = document.createElement("span");
     vat.className = "price-vat";
-    vat.textContent = "כולל מע\"מ";
+    vat.textContent = `כולל מע"מ + ${formatPrice(SHIPPING_PRICE)} משלוח`;
     el.append(amount, vat);
   } else {
     el.className = "price-note";
