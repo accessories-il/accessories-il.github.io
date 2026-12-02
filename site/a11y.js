@@ -22,6 +22,8 @@
   } catch {
     state = {};
   }
+  // רשת ביטחון: כתובת עם ?a11y=reset מחזירה את כל ההגדרות לברירת המחדל
+  if (new URLSearchParams(location.search).get("a11y") === "reset") state = {};
 
   const el = (tag, attrs = {}, text) => {
     const e = document.createElement(tag);
@@ -82,7 +84,6 @@
   wrap.append(panel, toggle);
 
   const mask = el("div", { class: "a11y-maskbar", "aria-hidden": "true" });
-  mask.append(el("div", { class: "a11y-maskbar-top" }), el("div", { class: "a11y-maskbar-bottom" }));
 
   const dialog = el("div", { class: "a11y-statement", role: "dialog", "aria-modal": "true", "aria-labelledby": "a11yStatementTitle", hidden: "" });
   dialog.innerHTML = `<div class="a11y-statement-card">
@@ -148,10 +149,19 @@
     if (!dialog.hidden) openStatement(false);
     else if (!panel.hidden) openPanel(false);
   });
+  // מסכת קריאה: פס שקוף שעוקב אחרי העכבר. מזיזים רק פעם אחת בכל פריים, עם transform בלבד
+  let maskY = window.innerHeight / 2;
+  let maskFrame = 0;
+  const moveMask = () => {
+    maskFrame = 0;
+    mask.style.transform = `translateY(${Math.round(maskY - 60)}px)`;
+  };
   document.addEventListener("pointermove", (e) => {
     if (!state.mask) return;
-    mask.style.setProperty("--a11y-y", `${e.clientY}px`);
-  });
+    maskY = e.clientY;
+    if (!maskFrame) maskFrame = requestAnimationFrame(moveMask);
+  }, { passive: true });
+  moveMask();
 
   document.body.append(wrap, mask, dialog);
   apply();
