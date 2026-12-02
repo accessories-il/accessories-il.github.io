@@ -81,8 +81,8 @@
   panel.append(statement);
   wrap.append(panel, toggle);
 
-  const mask = el("div", { class: "a11y-mask", "aria-hidden": "true" });
-  mask.append(el("div", { class: "a11y-mask-top" }), el("div", { class: "a11y-mask-bottom" }));
+  const mask = el("div", { class: "a11y-maskbar", "aria-hidden": "true" });
+  mask.append(el("div", { class: "a11y-maskbar-top" }), el("div", { class: "a11y-maskbar-bottom" }));
 
   const dialog = el("div", { class: "a11y-statement", role: "dialog", "aria-modal": "true", "aria-labelledby": "a11yStatementTitle", hidden: "" });
   dialog.innerHTML = `<div class="a11y-statement-card">
@@ -100,7 +100,7 @@
     for (const o of OPTIONS) {
       const v = state[o.id] || 0;
       if (o.steps) {
-        for (let i = 1; i <= o.steps; i++) root.classList.toggle(`a11y-${o.id}-${i}`, v === i);
+        for (let i = 1; i <= o.steps; i++) root.classList.toggle(`a11y--${o.id}-${i}`, v === i);
         const s = buttons[o.id];
         s.label.textContent = v ? `טקסט: ${["", "גדול", "גדול יותר", "הכי גדול"][v]}` : "גודל טקסט: רגיל";
         s.minus.disabled = v === 0;
@@ -108,7 +108,7 @@
         s.box.classList.toggle("on", v > 0);
         continue;
       }
-      root.classList.toggle(`a11y-${o.id}`, !!v);
+      root.classList.toggle(`a11y--${o.id}`, !!v);
       buttons[o.id].setAttribute("aria-pressed", String(!!v));
       buttons[o.id].lastChild.textContent = v ? "✓ פעיל" : "";
     }

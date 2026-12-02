@@ -21,31 +21,31 @@
 .a11y-statement-card h2 { margin-top: 0; }
 .a11y-statement-close { position: absolute; top: 12px; left: 12px; background: #eee; }
 .a11y-statement-date { color: #555; font-size: 0.85rem; }
-.a11y-mask { position: fixed; inset: 0; z-index: 85; pointer-events: none; --a11y-y: 50vh; }
-.a11y-mask[hidden] { display: none; }
-.a11y-mask-top, .a11y-mask-bottom { position: absolute; left: 0; right: 0; background: rgba(0, 0, 0, 0.55); }
-.a11y-mask-top { top: 0; height: max(0px, calc(var(--a11y-y) - 60px)); }
-.a11y-mask-bottom { top: calc(var(--a11y-y) + 60px); bottom: 0; }
+.a11y-maskbar { position: fixed; inset: 0; z-index: 85; pointer-events: none; --a11y-y: 50vh; }
+.a11y-maskbar[hidden] { display: none; }
+.a11y-maskbar-top, .a11y-maskbar-bottom { position: absolute; left: 0; right: 0; background: rgba(0, 0, 0, 0.55); }
+.a11y-maskbar-top { top: 0; height: max(0px, calc(var(--a11y-y) - 60px)); }
+.a11y-maskbar-bottom { top: calc(var(--a11y-y) + 60px); bottom: 0; }
 
 /* האפשרויות עצמן */
-html.a11y-text-1 { font-size: 112%; }
-html.a11y-text-2 { font-size: 125%; }
-html.a11y-text-3 { font-size: 140%; }
-html.a11y-text-1 body, html.a11y-text-2 body, html.a11y-text-3 body { overflow-wrap: anywhere; }
-html.a11y-spacing body :not(#a11y-root, #a11y-root *) { line-height: 1.9 !important; letter-spacing: 0.04em; word-spacing: 0.12em; }
-html.a11y-align body :is(p, h1, h2, h3, li, dd, dt, span, td, th, label) { text-align: right !important; }
-html.a11y-font body, html.a11y-font body * { font-family: Arial, "Segoe UI", sans-serif !important; }
-html.a11y-contrast { --text: #000; --text-muted: #1a1a1a; --border: #000; --bg: #fff; --card-bg: #fff; --brand: #0039a6; --brand-dark: #001f5c; }
-html.a11y-contrast body :is(p, span, h1, h2, h3, li, label, dd, dt, td, th) { color: #000 !important; }
-html.a11y-contrast .site-header, html.a11y-contrast .site-header * { color: #fff !important; background-color: #001f5c !important; }
-html.a11y-contrast .product-card, html.a11y-contrast .filters-panel-inner, html.a11y-contrast .modal-card { border: 2px solid #000 !important; }
-html.a11y-contrast :is(.whatsapp-btn, .details-btn, .order-btn) { background: #000 !important; color: #fff !important; border: 2px solid #000 !important; }
-html.a11y-gray body > :not(#a11y-root, .a11y-mask, .a11y-statement) { filter: grayscale(1); }
-html.a11y-noimg body img:not(#a11y-root *) { visibility: hidden; }
-html.a11y-still *, html.a11y-still *::before, html.a11y-still *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-html.a11y-links body :is(a, button):not(#a11y-root *) { text-decoration: underline !important; outline: 2px dashed #c00 !important; outline-offset: 2px; }
-html.a11y-focus *:focus { outline: 4px solid #ffbf00 !important; outline-offset: 2px !important; box-shadow: 0 0 0 7px #000 !important; }
-html.a11y-cursor, html.a11y-cursor * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath d='M3 2l7 19 2.6-7.4L20 11z' fill='%23000' stroke='%23fff' stroke-width='1.4'/%3E%3C/svg%3E") 3 2, auto !important; }
+html.a11y--text-1 { font-size: 112%; }
+html.a11y--text-2 { font-size: 125%; }
+html.a11y--text-3 { font-size: 140%; }
+html.a11y--text-1 body, html.a11y--text-2 body, html.a11y--text-3 body { overflow-wrap: anywhere; }
+html.a11y--spacing body :not(#a11y-root, #a11y-root *) { line-height: 1.9 !important; letter-spacing: 0.04em; word-spacing: 0.12em; }
+html.a11y--align body :is(p, h1, h2, h3, li, dd, dt, span, td, th, label) { text-align: right !important; }
+html.a11y--font body, html.a11y--font body * { font-family: Arial, "Segoe UI", sans-serif !important; }
+html.a11y--contrast { --text: #000; --text-muted: #1a1a1a; --border: #000; --bg: #fff; --card-bg: #fff; --brand: #0039a6; --brand-dark: #001f5c; }
+html.a11y--contrast body :is(p, span, h1, h2, h3, li, label, dd, dt, td, th) { color: #000 !important; }
+html.a11y--contrast .site-header, html.a11y--contrast .site-header * { color: #fff !important; background-color: #001f5c !important; }
+html.a11y--contrast .product-card, html.a11y--contrast .filters-panel-inner, html.a11y--contrast .modal-card { border: 2px solid #000 !important; }
+html.a11y--contrast :is(.whatsapp-btn, .details-btn, .order-btn) { background: #000 !important; color: #fff !important; border: 2px solid #000 !important; }
+html.a11y--gray body > :not(#a11y-root, .a11y-maskbar, .a11y-statement) { filter: grayscale(1); }
+html.a11y--noimg body img:not(#a11y-root *) { visibility: hidden; }
+html.a11y--still *, html.a11y--still *::before, html.a11y--still *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+html.a11y--links body :is(a, button):not(#a11y-root *) { text-decoration: underline !important; outline: 2px dashed #c00 !important; outline-offset: 2px; }
+html.a11y--focus *:focus { outline: 4px solid #ffbf00 !important; outline-offset: 2px !important; box-shadow: 0 0 0 7px #000 !important; }
+html.a11y--cursor, html.a11y--cursor * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath d='M3 2l7 19 2.6-7.4L20 11z' fill='%23000' stroke='%23fff' stroke-width='1.4'/%3E%3C/svg%3E") 3 2, auto !important; }
 @media (max-width: 520px) { #a11y-root { bottom: 14px; left: 14px; } .a11y-toggle { width: 50px; height: 50px; } }
 .a11y-opt-state { position: static; display: block; margin-top: 4px; font-size: 0.72rem; font-weight: 700; color: #1d3fd8; min-height: 1em; }
 .a11y-opt { display: flex; flex-direction: column; align-items: center; justify-content: center; }
