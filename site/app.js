@@ -708,6 +708,9 @@ function setupMobileFilters() {
 
 async function init() {
   await loadData();
+  // קישור ישיר לתחום (למשל מהדיוור): ?cat=webcams
+  const cat = new URLSearchParams(location.search).get("cat");
+  if (cat && CATEGORY_ORDER.includes(cat)) state.selectedCategories = new Set([cat]);
   renderFilters();
   renderProducts();
   setupSearch();
