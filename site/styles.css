@@ -721,7 +721,7 @@ body {
 /* חיפוש באותה שורה עם כפתורי הקטגוריות, משמאל ל"מטענים" */
 .tabs-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; max-width: 1280px; margin: 20px auto 0; padding: 0 16px; }
 .tabs-row .category-tabs { margin: 0; padding: 0 0 4px; max-width: 100%; flex: 0 0 auto; min-width: 0; }
-.tabs-row .search-box { flex: 1 1 240px; min-width: 220px; max-width: 420px; }
+.tabs-row .search-box { flex: 1 1 200px; min-width: 190px; max-width: 360px; }
 @media (max-width: 900px) {
   .tabs-row { flex-wrap: wrap; }
   .tabs-row .category-tabs { flex-basis: 100%; }
