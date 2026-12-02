@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>אביזרי וציוד Dell לעובדים</title>
-  <link rel="stylesheet" href="styles.css?v=20261202x" />
+  <link rel="stylesheet" href="styles.css?v=20261202y" />
   <link rel="stylesheet" href="a11y.css?v=20261202e" />
 </head>
 <body>
@@ -26,7 +26,14 @@
     </div>
   </header>
 
+  <div class="tabs-row">
   <nav id="categoryTabs" class="category-tabs" hidden></nav>
+      <div class="search-box">
+        <label for="searchInput" class="visually-hidden">חיפוש לפי שם, דגם או מק"ט</label>
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" placeholder="חיפוש לפי שם, דגם או מק&quot;ט" />
+      </div>
+  </div>
 
   <div class="layout">
     <aside id="filtersPanel" class="filters-panel">
@@ -45,11 +52,6 @@
 
     <main class="results">
       <div class="results-bar">
-        <div class="search-box">
-          <label for="searchInput" class="visually-hidden">חיפוש לפי שם, דגם או מק"ט</label>
-          <span class="search-icon" aria-hidden="true">🔍</span>
-          <input type="search" id="searchInput" placeholder="חיפוש לפי שם, דגם או מק&quot;ט (למשל MS3220, 580-ADHZ)" />
-        </div>
         <span id="resultsCount" class="results-count"></span>
       </div>
       <div id="productsGrid" class="products-grid"></div>
