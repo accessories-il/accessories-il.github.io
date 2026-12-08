@@ -50,13 +50,13 @@ for (const key of Object.keys(CATEGORY_CONFIG)) {
 const CATEGORY_ORDER = [
   "webcams",
   "headphones",
+  "chargers",
   "docking-stations",
   "keyboard-mouse-sets",
   "keyboards",
   "mice",
   "speakers",
   "bags",
-  "chargers",
 ];
 
 const state = {
