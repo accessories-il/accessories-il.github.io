@@ -62,7 +62,7 @@
     "category": "chargers",
     "url": "https://cms.co.il/product/dell-adapter-65w-4-5mm/",
     "image": "https://cms.co.il/wp-content/uploads/2024/12/L_15163.jpg",
-    "inStock": true,
+    "inStock": false,
     "incoming": false,
     "rawSpec": "1Year",
     "warranty_years": 1,
