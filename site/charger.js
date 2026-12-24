@@ -221,11 +221,17 @@ function createHeadsetGuide(products) {
 }
 
 function createDockGuide(products) {
-  return createPickGuide({
+  const g = createPickGuide({
     id: "dockGuideTitle",
     title: "איזו תחנה מתאימה לי?",
     picks: DOCK_PICKS,
     products: products.filter(isDock),
     note: "לא בטוחים? רשמו בהודעה את ה-Service Tag של המחשב, ונציג יאשר שהתחנה מתאימה.",
   });
+  // מדריך ההתאמה הרשמי של Dell: אילו מחשבים עובדים עם כל תחנה
+  const p = document.createElement("p");
+  p.className = "dg-note";
+  p.innerHTML = 'רוצים לבדוק בעצמכם? <a href="https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_docking_compatibility_guide.pdf.external" target="_blank" rel="noopener">מדריך ההתאמה הרשמי של Dell (PDF, באנגלית)</a>';
+  g.appendChild(p);
+  return g;
 }

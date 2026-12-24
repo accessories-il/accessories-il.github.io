@@ -735,3 +735,10 @@ body {
 .search-box input[type="search"]:focus { border-color: var(--brand); outline: none; box-shadow: 0 0 0 3px rgba(6, 114, 203, 0.15); }
 .search-icon { font-size: 0.85rem; opacity: 0.55; }
 .tabs-row .category-tabs { padding-bottom: 0; }
+
+/* קישורים רשמיים של Dell בחלון המוצר */
+.modal-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 0; }
+.modal-links[hidden] { display: none; }
+.modal-link { display: inline-block; padding: 6px 12px; border: 1px solid #0672cb; border-radius: 999px; color: #0672cb; background: #fff; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+.modal-link:hover, .modal-link:focus-visible { background: #0672cb; color: #fff; }
+.modal-links-note { font-size: 0.8rem; color: #666; }

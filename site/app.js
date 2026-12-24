@@ -63,6 +63,7 @@ const state = {
   products: [],
   recommendedSkus: new Set(),
   extras: {}, // מידע ותמונות נוספים לפי מק"ט (data/product-extras.json)
+  links: {}, // קישורים רשמיים של Dell לפי מק"ט: דף מוצר, תלת-ממד, סרטון (data/product-links.json)
   prices: {}, // מק"ט -> מחיר ללקוח (data/prices.json)
   selectedCategories: new Set(), // ריק = כל הקטגוריות
   activeFilters: {}, // key -> Set of selected values
@@ -137,11 +138,12 @@ function whatsappLabel() {
 }
 
 async function loadData() {
-  const [productsRes, recommendedRes, pricesRes, extrasRes] = await Promise.all([
+  const [productsRes, recommendedRes, pricesRes, extrasRes, linksRes] = await Promise.all([
     fetch("data/products.json", { cache: "no-cache" }),
     fetch("data/recommended-skus.json", { cache: "no-cache" }),
     fetch("data/prices.json", { cache: "no-cache" }).catch(() => null),
     fetch("data/product-extras.json", { cache: "no-cache" }).catch(() => null),
+    fetch("data/product-links.json", { cache: "no-cache" }).catch(() => null),
   ]);
   const products = (await productsRes.json()).filter((p) => !HIDDEN_SKUS.has(String(p.sku)));
   let recommended = [];
@@ -160,6 +162,11 @@ async function loadData() {
     if (extrasRes && extrasRes.ok) state.extras = await extrasRes.json();
   } catch {
     state.extras = {};
+  }
+  try {
+    if (linksRes && linksRes.ok) state.links = await linksRes.json();
+  } catch {
+    state.links = {};
   }
   state.prices = prices;
   // סדר המוצרים: לפי CATEGORY_ORDER, ובתוך כל מחלקה קודם במלאי ואז מלאי בדרך, לפי מחיר עולה
@@ -573,6 +580,37 @@ function fillExtras(p, extras) {
   }
 }
 
+// קישורים לחומרים הרשמיים של Dell (באנגלית). מוצר בלי קישורים - השורה מוסתרת.
+const LINK_LABELS = [
+  ["datasheet", "דף מוצר רשמי (PDF)"],
+  ["guide", "מדריך מוצר (PDF)"],
+  ["model3d", "צפו במוצר בתלת-ממד"],
+  ["video", "סרטון מוצר"],
+];
+
+function fillLinks(p) {
+  const box = document.getElementById("modalLinks");
+  const links = state.links[String(p.sku || "").trim().toUpperCase()] || {};
+  box.innerHTML = "";
+  for (const [key, label] of LINK_LABELS) {
+    if (!links[key]) continue;
+    const a = document.createElement("a");
+    a.className = "modal-link modal-link--" + key;
+    a.href = links[key];
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = label;
+    box.appendChild(a);
+  }
+  if (box.children.length) {
+    const note = document.createElement("span");
+    note.className = "modal-links-note";
+    note.textContent = "מאתר Dell, באנגלית";
+    box.appendChild(note);
+  }
+  box.hidden = !box.children.length;
+}
+
 function openProductModal(p) {
   document.getElementById("modalImage").src = p.image;
   document.getElementById("modalImage").alt = p.name;
@@ -593,6 +631,7 @@ function openProductModal(p) {
   const tagSlot = document.getElementById("modalServiceTag");
   tagSlot.replaceChildren(...(needsFitCheck(p) ? [createServiceTagField("modal")] : []));
   waBtn.textContent = whatsappLabel();
+  fillLinks(p);
 
   const specsTable = document.getElementById("modalSpecsTable");
   specsTable.innerHTML = "";

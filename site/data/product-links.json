@@ -1,0 +1,106 @@
+{
+  "470-BFBN": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-pro-4-in-1-usb-c-travel-hub-da225-spec-sheet.pdf.external"
+  },
+  "520-AASI": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-slim-soundbar-sb521a-data-sheet.pdf",
+    "video": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6215627982001"
+  },
+  "520-AAVQ": {
+    "guide": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-speakerphone-sp3022-product-guide.pdf.external",
+    "model3d": "https://content.hmxmedia.com/dell-1488-speakerphone/index.html",
+    "video": "https://players.brightcove.net/6057277731001/default_default/index.html?videoId=6289935597001"
+  },
+  "460-BFFV": {
+    "datasheet": "https://www.delltechnologies.com/assetlink/doc/en-us/dell-pro-14-16-plus-ecoloop-backpack-cp5626-datasheet-en-dl1m1cj-original.pdf"
+  },
+  "520-BBGM": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-pro-wireless-anc-headset-wl5024-datasheet.pdf"
+  },
+  "722-BBBV": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-webcam-wb3023-product-guide.pdf",
+    "model3d": "https://content.hmxmedia.com/dell-webcam-wb3023-2K-QHD/index.html",
+    "video": "https://players.brightcove.net/6057277731001/default_default/index.html?videoId=6317339083112"
+  },
+  "722-BBBU": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-pro-webcam-wb5023-product-guide.pdf.external",
+    "video": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6309660103112"
+  },
+  "722-BBBI": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-ultrasharp-webcam-wb7022-data-sheet.pdf.external",
+    "model3d": "https://content.hmxmedia.com/dell-webcam-wb7022/mobile/index.html",
+    "video": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=1702602927778949387"
+  },
+  "570-AAIS": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-optical-mouse-ms116-data-sheet.pdf.external"
+  },
+  "570-AAMH": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-wireless-mouse-wm126-data-sheet.pdf.external"
+  },
+  "570-ABPY": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-mobile-wireless-mouse-ms3320w-datasheet.pdf.external"
+  },
+  "570-ABOC": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-full-size-wireless-mouse-ms300-datasheet.pdf.external"
+  },
+  "570-ABHN": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_laser_wired_mouse_ms3220_data_sheet.pdf.external"
+  },
+  "570-ABHK": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-mobile-wireless-mouse-ms3320w-datasheet.pdf.external"
+  },
+  "570-ABHL": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_mobile_pro_wireless_mouse_ms5120w_data_sheet.pdf.external"
+  },
+  "570-ABHI": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_multi_device_wireless_mouse_ms5320w_data_sheet.pdf.external"
+  },
+  "570-BBFX": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-bluetooth-travel-mouse-ms700-product-guide-datasheet.pdf.external",
+    "model3d": "https://content.hmxmedia.com/dell-bluetooth-travel-mouse-MS700/index.html",
+    "video": "https://players.brightcove.net/6057277731001/default_default/index.html?videoId=6312553763112"
+  },
+  "570-ABQN": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-bluetooth-travel-mouse-ms700-product-guide-datasheet.pdf.external",
+    "model3d": "https://content.hmxmedia.com/dell-bluetooth-travel-mouse-MS700/index.html",
+    "video": "https://players.brightcove.net/6057277731001/default_default/index.html?videoId=6312553763112"
+  },
+  "570-ABLO": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-premier-rechargeable-wireless-mouse-ms7421w-data-sheet.pdf.external"
+  },
+  "570-BBCB": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-premier-rechargeable-mouse-ms900-data-sheet.pdf.external",
+    "model3d": "https://content.hmxmedia.com/dell-ms900-mice/index.html"
+  },
+  "580-ADHK": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_multimedia_keyboard_kb216_data_sheet.pdf.external"
+  },
+  "580-ADHZ": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_multimedia_keyboard_kb216_data_sheet.pdf.external"
+  },
+  "580-17684": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_business_multimedia_keyboard_kb522_data_sheet.pdf"
+  },
+  "580-AKGD": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-wireless-keyboard-and-mouse-combo-km3322w-datasheet.pdf.external"
+  },
+  "580-AKFZ": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-wireless-keyboard-and-mouse-combo-km3322w-datasheet.pdf.external"
+  },
+  "210-BRFQ": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-pro-dock-wd25-datasheet.pdf.external"
+  },
+  "210-BTJB": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-pro-dock-wd25z-datasheet.pdf.external"
+  },
+  "210-BRFM": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-pro-smart-dock-sd25-datasheet.pdf.external",
+    "model3d": "https://content.hmxmedia.com/dell-pro-sd25-dock/index.html"
+  },
+  "210-BRFL": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-pro-thunderbolt-4-smart-dock-sd25tb4-datasheet.pdf.external"
+  },
+  "580-AKHJ": {
+    "datasheet": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-pro-wireless-keyboard-and-mouse-km5221w-data-sheet.pdf.external"
+  }
+}
