@@ -1,8 +1,9 @@
 // טופס הזמנה: לחיצה על "להזמנה" פותחת טופס, והשליחה פותחת הודעת וואטסאפ מוכנה עם כל הפרטים.
 // את ההודעה מדביקים בממשק ניהול ההזמנות. שמות השדות כאן חייבים להתאים למה שהממשק מזהה.
 (function () {
-  const ADMIN_URL = "https://claude.ai/artifact/K8iqXZtsABRN3PFTp3WVga"; // נפתח רק למי שמחובר לחשבון של בעל האתר
-  const ADMIN_CODE = "1234"; // מסך כניסה בלבד, לא אבטחה: הקוד גלוי בקובץ. ההגנה היא החיבור לחשבון
+  // מצב ניסיון: בכתובת עם ?direct=1 ההזמנה נשלחת ישר לממשק הניהול (שרת ההזמנות במחשב), בלי וואטסאפ
+  const DIRECT = new URLSearchParams(location.search).has("direct");
+  const ORDERS_API = "https://snowsuit-earmuff-linked.ngrok-free.dev/orders-api";
   const LINES = [
     ["orderFirst", "שם פרטי"], ["orderLast", "שם משפחה"], ["orderAddr", "רחוב"], ["orderCity", "עיר"],
     ["orderPhone", "טלפון"], ["orderMail", "אימייל"], ["orderInv", "חשבונית על שם"], ["orderNote", "הערות"],
@@ -22,22 +23,57 @@
     <label class="order-check"><input id="orderPromo" type="checkbox"><span>מעוניין לקבל עדכונים על מבצעים</span></label>
     <label class="order-check"><input id="orderTerms" type="checkbox"><span>קראתי ואני מסכים ל<a href="terms.html" target="_blank" rel="noopener">תקנון האתר</a> *</span></label>
     <p id="orderError" class="order-error" role="alert"></p>
-    <button type="submit" class="whatsapp-btn">המשך לשליחה בוואטסאפ</button>
-    <p class="order-hint">תיפתח הודעה מוכנה. ההזמנה נשלחת רק אחרי לחיצה על "שלח" בוואטסאפ.</p>
-    <button type="button" class="link-btn" data-close>ביטול</button>
-  </form></dialog>
-  <dialog id="adminDialog" class="order-dialog order-dialog--small" aria-labelledby="adminTitle"><form id="adminForm" novalidate>
-    <h2 id="adminTitle">כניסת מנהל</h2>
-    <label>סיסמה<input id="adminCode" type="password" inputmode="numeric" autocomplete="off"></label>
-    <p id="adminError" class="order-error" role="alert"></p>
-    <button type="submit" class="details-btn">כניסה</button>
+    <button type="submit" class="whatsapp-btn">לביצוע הזמנה</button>
+    <p class="order-hint" id="orderHint">תיפתח הודעה מוכנה. ההזמנה נשלחת רק אחרי לחיצה על "שלח" בוואטסאפ.</p>
     <button type="button" class="link-btn" data-close>ביטול</button>
   </form></dialog>`);
 
+  document.body.insertAdjacentHTML("beforeend", `
+  <dialog id="orderDone" class="order-dialog order-dialog--small" aria-labelledby="orderDoneTitle"><form method="dialog">
+    <h2 id="orderDoneTitle">ההזמנה התקבלה</h2>
+    <p>מספר הזמנה: <strong id="orderDoneId"></strong></p>
+    <p>ניצור קשר לביצוע התשלום לכל המאוחר עד יום עסקים.</p>
+    <button class="details-btn">סגירה</button>
+  </form></dialog>`);
   const $ = (id) => document.getElementById(id);
   const val = (id) => $(id).value.replace(/\s+/g, " ").trim();
   const TOTAL = /במחיר ₪([\d,.]+) \+ ₪([\d,.]+) משלוח, סה"כ ₪[\d,.]+/;
   let base = "";
+  let orderKey = "";
+  if (DIRECT) $("orderHint").remove();
+
+  async function sendDirect(phone) {
+    const btn = document.querySelector("#orderForm [type=submit]");
+    const m = base.match(/להזמין:\s*(.+?)\s*\(מק"ט\s*([^)]+)\)/) || [];
+    const tag = (base.match(/Service Tag של המחשב: ([A-Z0-9]{7})/i) || [])[1];
+    orderKey = orderKey || Date.now().toString(36) + Math.random().toString(36).slice(2);
+    btn.disabled = true;
+    btn.textContent = "שולח…";
+    try {
+      const r = await fetch(ORDERS_API + "/new", {
+        method: "POST",
+        headers: { "content-type": "application/json", "ngrok-skip-browser-warning": "1" },
+        body: JSON.stringify({
+          key: orderKey, prod: m[1] || "", sku: (m[2] || "").replace(/[\u200e\u200f]/g, "").trim(), qty: qty(),
+          name: val("orderFirst") + " " + val("orderLast"), addr: val("orderAddr"), city: val("orderCity"), phone, mail: val("orderMail"),
+          inv: val("orderInv"), note: [val("orderNote"), tag && "Service Tag: " + tag].filter(Boolean).join(" | "),
+          promo: $("orderPromo").checked, terms: true,
+        }),
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!r.ok) throw new Error(r.status);
+      $("orderDoneId").textContent = (await r.json()).id;
+      orderKey = "";
+      $("orderForm").reset();
+      $("orderDialog").close();
+      $("orderDone").showModal();
+    } catch {
+      $("orderError").textContent = "לא הצלחנו לקבל את ההזמנה. נסו שוב בעוד כמה דקות.";
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "לביצוע הזמנה";
+    }
+  }
 
   const qty = () => Math.min(99, Math.max(1, parseInt($("orderQty").value, 10) || 1));
   const num = (s) => Number(s.replace(/,/g, ""));
@@ -54,6 +90,7 @@
       if (!base) return;
       e.preventDefault();
       $("orderQty").value = 1;
+      orderKey = "";
       $("orderError").textContent = "";
       showProduct();
       $("orderDialog").showModal();
@@ -76,26 +113,12 @@
     ].find(([ok]) => !ok);
     $("orderError").textContent = bad ? bad[2] : "";
     if (bad) return $(bad[1]).focus();
+    if (DIRECT) return void sendDirect(phone);
     const lines = LINES.map(([id, label]) => [label, id === "orderPhone" ? phone : val(id)]).filter(([, v]) => v);
     lines.unshift(["כמות", qty()]);
     lines.push(["עדכונים על מבצעים", $("orderPromo").checked ? "כן" : "לא"], ["אישור תקנון", "כן"]);
     const text = message() + "\n\n" + lines.map(([l, v]) => `${l}: ${v}`).join("\n");
     window.open(buildWhatsappUrl(text), "_blank", "noopener");
     $("orderDialog").close();
-  });
-
-  $("adminLink").addEventListener("click", () => {
-    $("adminForm").reset();
-    $("adminError").textContent = "";
-    $("adminDialog").showModal();
-  });
-  $("adminForm").addEventListener("submit", (e) => {
-    e.preventDefault();
-    if (val("adminCode") !== ADMIN_CODE) {
-      $("adminError").textContent = "סיסמה שגויה";
-      return $("adminCode").select();
-    }
-    window.open(ADMIN_URL, "_blank", "noopener");
-    $("adminDialog").close();
   });
 })();

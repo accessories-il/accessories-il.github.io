@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ניהול הזמנות אביזרים</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#12161c);--sf:light-dark(#fff,#1b212a);--ink:light-dark(#1c2430,#edf0f4);--gray:light-dark(#5d6470,#a9b1bd);--line:light-dark(#e4e6ea,#303844);--field:light-dark(#f5f6f8,#232a35);
+--new:light-dark(#8a5f12,#e8b765);--work:light-dark(#1a6a7a,#6cc6d8);--sent:light-dark(#6a4bac,#b9a2ec);--done:light-dark(#217a4e,#6fd3a1);--off:light-dark(#b23326,#ff9a8d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Heebo,"Segoe UI",Arial,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+input,select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1px solid light-dark(#8d95a1,#66707f);border-radius:8px;background:var(--sf);font-size:16px}
+.b{min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--field);font-weight:700;cursor:pointer;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.b.k{background:var(--ink);color:var(--sf);border-color:var(--ink)}
+:focus-visible{outline:3px solid #2e6fa8;outline-offset:2px}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:var(--sf);border-bottom:1px solid var(--line);padding-block:18px}
+header .w{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+h1{margin:0;font-size:24px;font-weight:800;line-height:1.2}
+#st{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-block:18px 14px}
+#st button{background:var(--sf);border:1px solid var(--line);border-radius:10px;padding:12px 16px;text-align:start;cursor:pointer}
+#st [aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+#st b{display:block;font-size:26px;font-weight:800;line-height:1.2}#st span{font-size:14px;color:var(--gray);font-weight:600}
+#list{display:grid;gap:10px;padding-block:14px 60px}
+.c{background:var(--sf);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.s{width:100%;display:flex;gap:14px;align-items:center;padding:14px 18px;background:none;border:0;text-align:start;cursor:pointer}
+.av{width:40px;height:40px;border-radius:50%;background:var(--field);display:grid;place-items:center;font-weight:700;color:var(--gray);flex:none}
+.i{flex:1}.i b{display:block;font-size:16px}.i span{font-size:14px;color:var(--gray)}
+.p{font-weight:700;font-size:14px;padding:3px 12px;border-radius:99px;flex:none}
+.new{color:var(--new)}.work{color:var(--work)}.sent{color:var(--sent)}.done{color:var(--done)}.off{color:var(--off)}
+.p,select[class]{background:color-mix(in srgb,currentColor 13%,var(--sf))}
+.tt{font-weight:700;flex:none}
+.d{border-top:1px solid var(--line);background:var(--field);padding:18px;display:grid;gap:16px}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px}
+.g small,label{display:block;font-size:14px;color:var(--gray);font-weight:600}.g div{font-weight:600;overflow-wrap:anywhere}
+.r{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.del{color:var(--off)}
+.e{text-align:center;padding:56px 16px;color:var(--gray)}
+dialog{border:0;border-radius:14px;padding:0;width:min(520px,calc(100vw - 24px));max-height:92dvh;background:var(--sf);color:var(--ink)}dialog::backdrop{background:#0b1420b0}
+form{padding:22px;display:grid;gap:12px}h2{margin:0;font-size:20px}
+.t{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ck{display:flex;gap:10px;align-items:center;min-height:44px}.ck input{width:20px;height:20px;min-height:0}
+#msg{color:var(--off);font-weight:600;margin:0}
+@media(max-width:700px){#st{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#st button{padding:10px}.g{grid-template-columns:repeat(2,minmax(0,1fr))}.s{flex-wrap:wrap}.i{flex:1 1 60%}}
+.locked>header,.locked>main{display:none}body:not(.locked)>#login{display:none}#login{max-width:380px;margin:12vh auto;background:var(--sf);border:1px solid var(--line);border-radius:14px}#lm{margin:0;color:var(--off);font-weight:600}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body class="locked">
+<form id="login"><h1>ניהול הזמנות</h1><label>סיסמה<input id="pw" type="password" autocomplete="current-password"></label><p id="lm" role="alert"></p><button class="b k">כניסה</button></form>
+<header><div class="w"><h1>ניהול הזמנות</h1><div class="r"><button class="b k" id="add" type="button">הזמנה חדשה</button><button class="b" id="out" type="button">יציאה</button></div></div></header>
+<main class="w">
+  <div id="st"></div>
+  <input id="q" type="search" placeholder="חיפוש לפי שם, טלפון, מוצר או מספר הזמנה" aria-label="חיפוש">
+  <div id="list"><p class="e">טוען הזמנות…</p></div>
+</main>
+<dialog id="dlg" aria-labelledby="h"><form id="f" novalidate>
+  <h2 id="h">הזמנה חדשה</h2>
+  <label>מוצר *<input id="prod" list="pl" autocomplete="off" dir="auto"></label><datalist id="pl"></datalist>
+  <div class="t"><label>מק"ט<input id="sku" dir="ltr"></label><label>כמות *<input id="qty" type="number" min="1" value="1"></label></div>
+  <div class="t"><label>מחיר ליחידה *<input id="price" type="number" min="0"></label><label>משלוח<input id="ship" type="number" min="0" value="30"></label></div>
+  <div class="t"><label>שם פרטי *<input id="first"></label><label>שם משפחה *<input id="last"></label></div>
+  <div class="t"><label>רחוב ומספר בית<input id="addr"></label><label>עיר<input id="city"></label></div>
+  <div class="t"><label>טלפון *<input id="phone" type="tel" dir="ltr"></label><label>אימייל<input id="mail" type="email" dir="ltr"></label></div>
+  <label>חשבונית על שם<input id="inv"></label>
+  <label>הערות להזמנה<textarea id="note" rows="2"></textarea></label>
+  <label class="ck"><input id="promo" type="checkbox">מעוניין לקבל עדכונים על מבצעים</label>
+  <p id="msg" role="alert"></p>
+  <div class="r"><button class="b k" type="submit" id="save">שמירה</button><button class="b" type="button" id="x">ביטול</button></div>
+</form></dialog>
+<script>
+{
+let P=[];
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const nis=n=>'\u20aa'+(+n||0).toLocaleString('he-IL'),tot=o=>(+o.price||0)*(+o.qty||1)+(+o.ship||0);
+const S={new:'חדשה',work:'בטיפול',sent:'נשלחה',done:'הושלמה',off:'בוטלה'},T={all:'סה"כ',new:'חדשות',work:'בטיפול',sent:'נשלחו',done:'הושלמו',off:'בוטלו'};
+let O=[],tab='all',open=null,db=null,drafts={},arm=null,state='load';
+const st=o=>S[o.st]?o.st:'new';
+const wa=p=>{let d=String(p||'').replace(/\D/g,'');if(d[0]==='0')d='972'+d.slice(1);return 'https://wa.me/'+d};
+const day=t=>new Date(t).toLocaleString('he-IL',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});
+function draw(){
+ $('st').innerHTML=Object.keys(T).map(k=>`<button type="button" data-tab="${k}" aria-pressed="${tab===k}"><b class="${k}">${k==='all'?O.length:O.filter(o=>st(o)===k).length}</b><span>${T[k]}</span></button>`).join('');
+ const q=$('q').value.trim().toLowerCase(),L=O.filter(o=>(tab==='all'||st(o)===tab)&&(!q||[o.id,o.name,o.phone,String(o.phone).replace(/\D/g,''),o.prod,o.sku,o.city,o.mail].join(' ').toLowerCase().includes(q)));
+ $('list').innerHTML=state!=='ok'?`<p class="e">${state==='load'?'טוען הזמנות…':'אין קשר למחשב שמקבל את ההזמנות. ודאו שהוא דלוק ומחובר לאינטרנט.'}</p>`:L.length?L.map(o=>`<div class="c"><button type="button" class="s" data-open="${esc(o.id)}" aria-expanded="${open===o.id}"><span class="av">${esc(String(o.name||'?')[0])}</span><span class="i"><b>${esc(o.name)}</b><span>${esc(o.id)} · ${day(o.at)} · <bdi>${esc(o.prod)}</bdi></span></span><span class="tt">${nis(tot(o))}</span><span class="p ${st(o)}">${S[st(o)]}</span></button>${open===o.id?det(o):''}</div>`).join(''):'<p class="e">אין הזמנות להצגה.</p>';
+}
+const fl=(l,v,ltr)=>`<div><small>${l}</small>${ltr?`<bdi dir="ltr">${esc(v)||'–'}</bdi>`:esc(v)||'–'}</div>`;
+const det=o=>`<div class="d"><div class="g">${fl('מוצר',o.prod)}${fl('מק"ט',o.sku,1)}${fl('כמות ומחיר',`${o.qty} × ${nis(o.price)} + ${nis(o.ship)} משלוח`)}${fl('טלפון',o.phone,1)}${fl('אימייל',o.mail,1)}${fl('כתובת',[o.addr,o.city].filter(Boolean).join(', '))}${fl('חשבונית על שם',o.inv||o.name)}${fl('עדכונים על מבצעים',o.promo?'כן':'לא')}${fl('הערת הלקוח',o.note)}</div>
+<label>סטטוס<select id="sel" class="${st(o)}" data-st="${esc(o.id)}">${Object.keys(S).map(k=>`<option value="${k}"${k===st(o)?' selected':''}>${S[k]}</option>`).join('')}</select></label>
+<label>הערה פנימית<textarea id="memo" rows="2" data-memo="${esc(o.id)}">${esc(drafts[o.id]??o.memo)}</textarea></label>
+<div class="r"><button type="button" class="b k" data-save="${esc(o.id)}">שמירת הערה</button><a class="b" href="${esc(wa(o.phone))}" target="_blank" rel="noopener">וואטסאפ ללקוח</a><button type="button" class="b del" data-del="${esc(o.id)}">${arm===o.id?'ללחוץ שוב למחיקה':'מחיקה'}</button><span id="ok" role="status"></span></div></div>`;
+const say=t=>{const e=$('ok');if(e)e.textContent=t};
+const put=async(id,v)=>{try{await db.update(id,v);say('נשמר');return true}catch{say('השמירה נכשלה, נסו שוב')}};
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.tab){tab=d.tab;draw()}
+ else if(d.open){open=open===d.open?null:d.open;arm=null;draw()}
+ else if(d.save){if(await put(d.save,{memo:$('memo').value}))delete drafts[d.save]}
+ else if(d.del){if(arm!==d.del){arm=d.del;draw()}else{arm=null;try{await db.del(d.del)}catch{say('המחיקה נכשלה')}}}});
+document.addEventListener('change',e=>{if(e.target.dataset?.st)put(e.target.dataset.st,{st:e.target.value})});
+document.addEventListener('input',e=>{if(e.target.dataset?.memo)drafts[e.target.dataset.memo]=e.target.value});
+$('q').oninput=draw;
+Promise.all(['products','prices'].map(n=>fetch('data/'+n+'.json').then(r=>r.json()))).then(([a,b])=>{P=a.filter(p=>b[p.sku.toUpperCase()]).map(p=>[p.sku,p.name,b[p.sku.toUpperCase()]]);$('pl').innerHTML=P.map(p=>`<option value="${esc(p[1])}">`).join('')}).catch(()=>{});
+const pick=p=>{if(p){$('prod').value=p[1];$('sku').value=p[0];$('price').value=p[2]}};
+$('prod').onchange=()=>pick(P.find(p=>p[1]===$('prod').value));
+$('add').onclick=()=>{$('msg').textContent='';$('dlg').showModal()};$('x').onclick=()=>$('dlg').close();
+$('f').onsubmit=async e=>{e.preventDefault();const v=i=>$(i).value.trim();
+ const bad=[['prod','חסר מוצר'],['price','חסר מחיר'],['first','חסר שם פרטי'],['last','חסר שם משפחה'],['phone','חסר טלפון']].find(([i])=>!v(i));
+ if(bad){$('msg').textContent=bad[1];$(bad[0]).focus();return}
+ if(!db){$('msg').textContent='אין חיבור לשמירה. רעננו את הדף.';return}
+ $('save').disabled=true;
+ try{const id=await db.add({name:v('first')+' '+v('last'),prod:v('prod'),sku:v('sku'),qty:Math.max(1,+v('qty')||1),price:+v('price')||0,ship:+v('ship')||0,addr:v('addr'),city:v('city'),phone:v('phone'),mail:v('mail'),inv:v('inv'),note:v('note'),promo:$('promo').checked});
+  $('f').reset();$('dlg').close();tab='all';open=id;draw()}catch{$('msg').textContent='השמירה נכשלה, נסו שוב'}finally{$('save').disabled=false}};
+draw();
+const API="https://snowsuit-earmuff-linked.ngrok-free.dev/orders-api";
+let token='';try{token=localStorage.getItem('ordersToken')||''}catch{}
+const keep=t=>{token=t;try{t?localStorage.setItem('ordersToken',t):localStorage.removeItem('ordersToken')}catch{}};
+async function call(p,m='GET',b){const r=await fetch(API+p,{method:m,headers:{'content-type':'application/json','ngrok-skip-browser-warning':'1',...(token&&{authorization:'Bearer '+token})},body:b&&JSON.stringify(b),signal:AbortSignal.timeout(15000)});
+ if(r.status===401&&p!=='/login'){keep('');lock()}if(!r.ok)throw Object.assign(new Error('http'),{status:r.status});return r.json()}
+let timer,last='';
+const lock=()=>{clearTimeout(timer);O=[];last='';state='load';document.body.classList.add('locked')};
+async function sync(){clearTimeout(timer);const t=token;try{const v=await call('/orders');if(t!==token)return;const j=JSON.stringify(v),chg=j!==last||state!=='ok';state='ok';if(chg){last=j;O=v;const n=O.filter(o=>st(o)==='new').length;document.title=(n?'('+n+') ':'')+'ניהול הזמנות';if(!['memo','sel'].includes(document.activeElement?.id))draw();else last=''}}
+ catch{if(token&&state!=='err'){state='err';last='';draw()}}if(token)timer=setTimeout(sync,10000)}
+db={update:async(id,v)=>{await call('/orders/'+id,'PATCH',v);O=O.map(o=>o.id===id?{...o,...v}:o);if(v.st)draw()},del:async id=>{await call('/orders/'+id,'DELETE');O=O.filter(o=>o.id!==id);draw()},add:async o=>{const {id}=await call('/orders','POST',o);await sync();return id}};
+const enter=()=>{document.body.classList.remove('locked');draw();sync()};
+$('login').onsubmit=async e=>{e.preventDefault();$('lm').textContent='';try{const r=await call('/login','POST',{password:$('pw').value});$('pw').value='';keep(r.token);enter()}catch(x){$('lm').textContent=x.status===401?'סיסמה שגויה':x.status===429?'יותר מדי ניסיונות. נסו שוב בעוד רבע שעה.':x.status===409?'עוד לא נבחרה סיסמה במחשב.':'אין קשר למחשב שמקבל את ההזמנות. ודאו שהוא דלוק.'}};
+$('out').onclick=async()=>{try{await call('/logout','POST')}catch{}keep('');lock()};
+if(token)enter();
+}
+</script>
+</body>
+</html>
