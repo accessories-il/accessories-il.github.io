@@ -772,3 +772,27 @@ body {
 .results-bar.visually-hidden { margin: 0; }
 .layout { margin-top: 20px; }
 @media (min-width: 901px) { .filters-panel { margin-top: 0; } }
+
+/* טופס הזמנה וכניסת מנהל */
+.site-header { position: relative; }
+.admin-link { position: absolute; top: 4px; left: 12px; min-height: 32px; padding: 4px 8px; background: none; border: 0; color: #fff; font: inherit; font-size: 0.85rem; text-decoration: underline; cursor: pointer; }
+.admin-link:focus-visible { outline: 3px solid #ffbf00; }
+.order-dialog { width: min(500px, calc(100vw - 24px)); max-height: 92vh; padding: 0; border: 0; border-radius: var(--radius); background: var(--card-bg); color: var(--text); }
+.order-dialog--small { width: min(340px, calc(100vw - 24px)); }
+.order-dialog::backdrop { background: rgba(15, 20, 28, 0.55); }
+.order-dialog form { display: grid; gap: 12px; padding: 20px; }
+.order-dialog h2, .order-dialog p { margin: 0; }
+.order-dialog label { display: grid; gap: 4px; font-weight: 600; font-size: 0.92rem; }
+.order-dialog input { width: 100%; min-width: 0; min-height: 44px; padding: 8px 12px; border: 1px solid #8a94a3; border-radius: 8px; font: inherit; font-size: 16px; }
+.order-dialog input[dir="ltr"] { text-align: right; }
+.order-dialog .whatsapp-btn { width: 100%; min-height: 46px; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.order-dialog .details-btn { min-height: 44px; margin: 0; }
+.order-dialog .link-btn { min-height: 40px; }
+.order-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.order-product { padding: 10px 12px; background: var(--bg); border-radius: 8px; font-weight: 600; }
+.order-pay { font-size: 0.92rem; }
+.order-dialog .order-check { display: flex; align-items: center; gap: 10px; min-height: 36px; font-weight: 400; }
+.order-dialog .order-check input { width: 20px; min-height: 20px; height: 20px; flex: none; }
+.order-error { color: var(--danger-text); font-weight: 600; }
+.order-error:empty { display: none; }
+.order-hint { font-size: 0.85rem; color: var(--text-muted); text-align: center; }
