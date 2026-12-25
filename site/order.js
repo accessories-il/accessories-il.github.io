@@ -1,4 +1,4 @@
-// טופס הזמנה: לחיצה על "הזמינו בוואטסאפ" פותחת טופס, והשליחה פותחת הודעת וואטסאפ מוכנה עם כל הפרטים.
+// טופס הזמנה: לחיצה על "להזמנה" פותחת טופס, והשליחה פותחת הודעת וואטסאפ מוכנה עם כל הפרטים.
 // את ההודעה מדביקים בממשק ניהול ההזמנות. שמות השדות כאן חייבים להתאים למה שהממשק מזהה.
 (function () {
   const ADMIN_URL = "https://claude.ai/artifact/K8iqXZtsABRN3PFTp3WVga"; // נפתח רק למי שמחובר לחשבון של בעל האתר
@@ -44,7 +44,7 @@
   // ההודעה המקורית של המוצר, עם סה"כ מעודכן לפי הכמות
   const message = () => base.replace(TOTAL, (_, p, s) => `במחיר ₪${p} + ₪${s} משלוח, סה"כ ₪${(num(p) * qty() + num(s)).toLocaleString("he-IL")}`);
   const showProduct = () => {
-    $("orderProduct").textContent = message().split("\n")[0].replace(/^.*?להזמין:\s*/, "");
+    $("orderProduct").textContent = message().split("\n")[0].replace(/^.*?להזמין:\s*/, "").replace(/ (?=במחיר ₪)/, "\n"); // שם ומק"ט בשורה אחת, מחיר בשורה שנייה
   };
 
   document.addEventListener("click", (e) => {

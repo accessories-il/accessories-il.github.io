@@ -134,7 +134,7 @@ function fillPriceNote(el, p) {
 }
 
 function whatsappLabel() {
-  return "הזמינו בוואטסאפ";
+  return "להזמנה";
 }
 
 async function loadData() {
