@@ -764,3 +764,6 @@ body {
 .clause { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); }
 .clause .num { font-weight: 700; }
 @media (max-width: 520px) { .terms-card { padding: 18px 16px; } }
+
+/* מסך מחשב רחב: 3 מוצרים בשורה. במסכים צרים יותר ובנייד מספר העמודות נקבע לפי הרוחב */
+@media (min-width: 1180px) { .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
