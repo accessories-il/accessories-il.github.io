@@ -51,7 +51,7 @@ form{padding:22px;display:grid;gap:12px}h2{margin:0;font-size:20px}
 </style>
 </head>
 <body class="locked">
-<form id="login"><h1>ניהול הזמנות</h1><label>סיסמה<input id="pw" type="password" autocomplete="current-password"></label><p id="lm" role="alert"></p><button class="b k">כניסה</button></form>
+<form id="login"><h1>ניהול הזמנות</h1><label>סיסמה<input id="pw" type="password" autocomplete="new-password"></label><p id="lm" role="alert"></p><button class="b k">כניסה</button></form>
 <header><div class="w"><h1>ניהול הזמנות</h1><div class="r"><button class="b k" id="add" type="button">הזמנה חדשה</button><button class="b" id="out" type="button">יציאה</button></div></div></header>
 <main class="w">
   <div id="st"></div>
@@ -115,8 +115,8 @@ $('f').onsubmit=async e=>{e.preventDefault();const v=i=>$(i).value.trim();
   $('f').reset();$('dlg').close();tab='all';open=id;draw()}catch{$('msg').textContent='השמירה נכשלה, נסו שוב'}finally{$('save').disabled=false}};
 draw();
 const API="https://snowsuit-earmuff-linked.ngrok-free.dev/orders-api";
-let token='';try{token=localStorage.getItem('ordersToken')||''}catch{}
-const keep=t=>{token=t;try{t?localStorage.setItem('ordersToken',t):localStorage.removeItem('ordersToken')}catch{}};
+let token=''; // נשמר בזיכרון הדף בלבד: כל כניסה או רענון דורשים סיסמה
+const keep=t=>{token=t};
 async function call(p,m='GET',b){const r=await fetch(API+p,{method:m,headers:{'content-type':'application/json','ngrok-skip-browser-warning':'1',...(token&&{authorization:'Bearer '+token})},body:b&&JSON.stringify(b),signal:AbortSignal.timeout(15000)});
  if(r.status===401&&p!=='/login'){keep('');lock()}if(!r.ok)throw Object.assign(new Error('http'),{status:r.status});return r.json()}
 let timer,last='';
@@ -127,7 +127,10 @@ db={update:async(id,v)=>{await call('/orders/'+id,'PATCH',v);O=O.map(o=>o.id===i
 const enter=()=>{document.body.classList.remove('locked');draw();sync()};
 $('login').onsubmit=async e=>{e.preventDefault();$('lm').textContent='';try{const r=await call('/login','POST',{password:$('pw').value});$('pw').value='';keep(r.token);enter()}catch(x){$('lm').textContent=x.status===401?'סיסמה שגויה':x.status===429?'יותר מדי ניסיונות. נסו שוב בעוד רבע שעה.':x.status===409?'עוד לא נבחרה סיסמה במחשב.':'אין קשר למחשב שמקבל את ההזמנות. ודאו שהוא דלוק.'}};
 $('out').onclick=async()=>{try{await call('/logout','POST')}catch{}keep('');lock()};
-if(token)enter();
+// ביטול כניסות שנשמרו בדפדפן בגרסה קודמת
+try{const old=localStorage.getItem('ordersToken');if(old){localStorage.removeItem('ordersToken');fetch(API+'/logout',{method:'POST',headers:{authorization:'Bearer '+old,'ngrok-skip-browser-warning':'1'}}).catch(()=>{})}}catch{}
+addEventListener('pageshow',e=>{if(e.persisted){keep('');lock()}});
+addEventListener('pagehide',()=>{if(token)fetch(API+'/logout',{method:'POST',keepalive:true,headers:{authorization:'Bearer '+token,'ngrok-skip-browser-warning':'1'}}).catch(()=>{})});
 }
 </script>
 </body>
