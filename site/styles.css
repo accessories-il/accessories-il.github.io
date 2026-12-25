@@ -767,3 +767,8 @@ body {
 
 /* מסך מחשב רחב: 3 מוצרים בשורה. במסכים צרים יותר ובנייד מספר העמודות נקבע לפי הרוחב */
 @media (min-width: 1180px) { .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* מספר המוצרים לא מוצג (נשאר לקוראי מסך בלבד), ולכן אין צורך ברווח ששמר לו מקום */
+.results-bar.visually-hidden { margin: 0; }
+.layout { margin-top: 20px; }
+@media (min-width: 901px) { .filters-panel { margin-top: 0; } }
