@@ -1,13 +1,6 @@
-// טופס הזמנה: לחיצה על "להזמנה" פותחת טופס, והשליחה פותחת הודעת וואטסאפ מוכנה עם כל הפרטים.
-// את ההודעה מדביקים בממשק ניהול ההזמנות. שמות השדות כאן חייבים להתאים למה שהממשק מזהה.
+// טופס הזמנה: לחיצה על "להזמנה" פותחת טופס, וההזמנה נשלחת ישר לממשק הניהול (admin.html) דרך שרת ההזמנות.
 (function () {
-  // מצב ניסיון: בכתובת עם ?direct=1 ההזמנה נשלחת ישר לממשק הניהול (שרת ההזמנות במחשב), בלי וואטסאפ
-  const DIRECT = new URLSearchParams(location.search).has("direct");
   const ORDERS_API = "https://snowsuit-earmuff-linked.ngrok-free.dev/orders-api";
-  const LINES = [
-    ["orderFirst", "שם פרטי"], ["orderLast", "שם משפחה"], ["orderAddr", "רחוב"], ["orderCity", "עיר"],
-    ["orderPhone", "טלפון"], ["orderMail", "אימייל"], ["orderInv", "חשבונית על שם"], ["orderNote", "הערות"],
-  ];
   document.body.insertAdjacentHTML("beforeend", `
   <dialog id="orderDialog" class="order-dialog" aria-labelledby="orderTitle"><form id="orderForm" novalidate>
     <h2 id="orderTitle">פרטי ההזמנה</h2>
@@ -24,7 +17,6 @@
     <label class="order-check"><input id="orderTerms" type="checkbox"><span>קראתי ואני מסכים ל<a href="terms.html" target="_blank" rel="noopener">תקנון האתר</a> *</span></label>
     <p id="orderError" class="order-error" role="alert"></p>
     <button type="submit" class="whatsapp-btn">לביצוע הזמנה</button>
-    <p class="order-hint" id="orderHint">תיפתח הודעה מוכנה. ההזמנה נשלחת רק אחרי לחיצה על "שלח" בוואטסאפ.</p>
     <button type="button" class="link-btn" data-close>ביטול</button>
   </form></dialog>`);
 
@@ -40,7 +32,6 @@
   const TOTAL = /במחיר ₪([\d,.]+) \+ ₪([\d,.]+) משלוח, סה"כ ₪[\d,.]+/;
   let base = "";
   let orderKey = "";
-  if (DIRECT) $("orderHint").remove();
 
   async function sendDirect(phone) {
     const btn = document.querySelector("#orderForm [type=submit]");
@@ -68,7 +59,7 @@
       $("orderDialog").close();
       $("orderDone").showModal();
     } catch {
-      $("orderError").textContent = "לא הצלחנו לקבל את ההזמנה. נסו שוב בעוד כמה דקות.";
+      $("orderError").textContent = "לא הצלחנו לקבל את ההזמנה כרגע. הפרטים נשמרו בטופס, נסו שוב בעוד כמה דקות.";
     } finally {
       btn.disabled = false;
       btn.textContent = "לביצוע הזמנה";
@@ -113,12 +104,6 @@
     ].find(([ok]) => !ok);
     $("orderError").textContent = bad ? bad[2] : "";
     if (bad) return $(bad[1]).focus();
-    if (DIRECT) return void sendDirect(phone);
-    const lines = LINES.map(([id, label]) => [label, id === "orderPhone" ? phone : val(id)]).filter(([, v]) => v);
-    lines.unshift(["כמות", qty()]);
-    lines.push(["עדכונים על מבצעים", $("orderPromo").checked ? "כן" : "לא"], ["אישור תקנון", "כן"]);
-    const text = message() + "\n\n" + lines.map(([l, v]) => `${l}: ${v}`).join("\n");
-    window.open(buildWhatsappUrl(text), "_blank", "noopener");
-    $("orderDialog").close();
+    sendDirect(phone);
   });
 })();
