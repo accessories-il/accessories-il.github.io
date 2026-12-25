@@ -742,3 +742,25 @@ body {
 .modal-link { display: inline-block; padding: 6px 12px; border: 1px solid #0672cb; border-radius: 999px; color: #0672cb; background: #fff; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
 .modal-link:hover, .modal-link:focus-visible { background: #0672cb; color: #fff; }
 .modal-links-note { font-size: 0.8rem; color: #666; }
+
+/* כפתור וואטסאפ צף: ריבוע ירוק בצד שמאל, מעל כפתור הנגישות, כמו באתרי המחשבים */
+.wa-float { position: fixed; bottom: 88px; left: 19px; z-index: 20; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 6px; background: #32b006; color: #fff; text-decoration: none; }
+.wa-float:hover { background: #2d8f00; }
+.wa-float:focus-visible { outline: 3px solid #ffbf00; outline-offset: 2px; }
+@media (max-width: 520px) { .wa-float { bottom: 76px; left: 13px; width: 52px; height: 52px; } .site-footer { padding-inline: 76px; } }
+
+/* תחתית האתר ועמוד התקנון. הריווח התחתון משאיר מקום לכפתורים הצפים */
+.layout { padding-bottom: 24px; }
+.site-footer { border-top: 1px solid var(--border); padding: 20px 16px 96px; text-align: center; font-size: 0.9rem; color: #4b5563; }
+.site-footer p { margin: 0 0 6px; }
+.site-footer a { display: inline-block; padding: 6px; color: var(--brand-dark); font-weight: 700; }
+.terms-page { max-width: 820px; margin: 0 auto; padding: 20px 16px 96px; }
+.terms-back { display: inline-block; margin-bottom: 12px; padding: 6px 0; color: var(--brand-dark); font-weight: 600; }
+.terms-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; line-height: 1.7; overflow-wrap: anywhere; }
+.terms-card h1 { margin: 0 0 12px; font-size: 1.6rem; }
+.terms-card h2 { margin: 24px 0 8px; font-size: 1.2rem; }
+.terms-card p { margin: 0 0 10px; }
+.terms-card a { color: var(--brand-dark); }
+.clause { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); }
+.clause .num { font-weight: 700; }
+@media (max-width: 520px) { .terms-card { padding: 18px 16px; } }
