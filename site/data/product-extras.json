@@ -1306,5 +1306,710 @@
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp5626/media-gallery/backpack-dell-pro-cp5626-c-gallery-4.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600",
       "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cp5626/media-gallery/backpack-dell-pro-cp5626-c-gallery-5.psd?fmt=jpg&bgc=ffffff&fit=constrain&wid=800&hei=600"
     ]
+  },
+  "722-BBCT": {
+    "source": "https://cdn.iceshop.nl/objects/mmo_148400043_1783011703_1193_3731819.pdf",
+    "intro": "מצלמת 2K לפגישות עבודה, עם כניסה למחשב בזיהוי פנים.",
+    "highlights": [
+      "רזולוציית 2K עם HDR ופוקוס אוטומטי",
+      "מסגור אוטומטי שעוקב אחריכם",
+      "כניסה בזיהוי פנים עם Windows Hello",
+      "תריס פרטיות מובנה",
+      "מאושרת ל-Teams ול-Zoom"
+    ],
+    "specs": [
+      {
+        "label": "רזולוציה",
+        "value": "2560×1440, עד 30 פריימים לשנייה"
+      },
+      {
+        "label": "זווית צילום",
+        "value": "65° או 78°"
+      },
+      {
+        "label": "זום",
+        "value": "דיגיטלי ×2"
+      },
+      {
+        "label": "מיקרופון",
+        "value": "מובנה, עד 2 מטר"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB-C, כולל מתאם ל-USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "1.5 מטר"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows 11, macOS 14 ומעלה"
+      }
+    ],
+    "images": []
+  },
+  "470-BFBN": {
+    "source": "https://www.iptrading.com.au/cdn/shop/files/dell-pro-4-in-1-usb-c-travel-hub-da225-spec-sheet.pdf",
+    "intro": "מפצל קטן לתיק: מסך ושלושה חיבורי USB מיציאת USB-C אחת.",
+    "highlights": [
+      "חיבור מסך עד 4K ב-60Hz",
+      "שלוש יציאות USB מהירות",
+      "שוקל 47 גרם בלבד"
+    ],
+    "specs": [
+      {
+        "label": "HDMI",
+        "value": "1, גרסה 2.0b"
+      },
+      {
+        "label": "USB-C",
+        "value": "2, עד 10Gbps, לנתונים בלבד"
+      },
+      {
+        "label": "USB-A",
+        "value": "1"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "27 ס\"מ"
+      },
+      {
+        "label": "מידות",
+        "value": "60 × 57 × 15.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "47 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "460-BDST": {
+    "source": "https://www.delltechnologies.com/asset/en-uk/products/electronics-and-accessories/technical-support/dell-ecoloop-essential-briefcase-14-16-cc3624-datasheet.pdf",
+    "intro": "תיק צד קל ודק למחשב ולמסמכים, מחומרים ממוחזרים.",
+    "highlights": [
+      "מתאים למחשבים 14–16 אינץ'",
+      "שוקל 300 גרם בלבד",
+      "ידית ורצועת כתף מתכווננת"
+    ],
+    "specs": [
+      {
+        "label": "גודל מסך",
+        "value": "14–16 אינץ'"
+      },
+      {
+        "label": "נפח",
+        "value": "7 ליטר"
+      },
+      {
+        "label": "מידות",
+        "value": "38 × 27.5 × 5 ס\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "300 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "460-BDXV": {
+    "source": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-ecoloop-premier-slim-backpack-14-16-cp7625s-datasheet.pdf",
+    "intro": "תרמיל דק ואיכותי לעבודה, עם הגנה למחשב ונוחות לכל היום.",
+    "highlights": [
+      "מתאים למחשבים עד 16 אינץ'",
+      "נפח 18 ליטר בפרופיל דק",
+      "גב ורצועות כתף מרופדים",
+      "בד חיצוני מפלסטיק ממוחזר"
+    ],
+    "specs": [
+      {
+        "label": "גודל מסך",
+        "value": "14–16 אינץ'"
+      },
+      {
+        "label": "מידות מחשב מרביות",
+        "value": "36 × 26 × 2 ס\"מ"
+      },
+      {
+        "label": "נפח",
+        "value": "18 ליטר"
+      },
+      {
+        "label": "מידות",
+        "value": "45 × 30 × 14 ס\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "920 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "520-BBNM": {
+    "source": "https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/0b2662deb911402cac01da6c052ad766/dell-pro-plus-eb525-earbuds-ficha-tecnica-1",
+    "intro": "אוזניות אלחוטיות קטנות לשיחות עבודה ולמוזיקה, עם סינון רעשים.",
+    "highlights": [
+      "סינון רעשים אקטיבי שמתאים את עצמו לסביבה",
+      "מצב שקיפות לשמיעת הסביבה",
+      "עד 8 שעות עבודה",
+      "מאושרות ל-Teams ול-Zoom",
+      "כולל מקלט USB-C למחשב"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.3 או מקלט USB-C"
+      },
+      {
+        "label": "סוללה",
+        "value": "עד 8 שעות"
+      },
+      {
+        "label": "טעינה",
+        "value": "קייס טעינה, USB-C"
+      },
+      {
+        "label": "תאימות",
+        "value": "Windows, macOS, Android, iOS"
+      }
+    ],
+    "images": []
+  },
+  "570-BBMJ": {
+    "source": "https://www.dell.com/en-in/shop/dell-mouse-wm118/apd/570-abcc/pc-accessories",
+    "intro": "עכבר אלחוטי פשוט ואמין לשימוש יומיומי.",
+    "highlights": [
+      "עד 18 חודשי סוללה, לפי Dell",
+      "מחברים מקלט USB ומתחילים לעבוד",
+      "מתאים ליד ימין ולשמאל"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "אלחוטי 2.4GHz, מקלט USB-A"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1000 DPI"
+      },
+      {
+        "label": "לחצנים",
+        "value": "3"
+      },
+      {
+        "label": "סוללה",
+        "value": "AA אחת"
+      },
+      {
+        "label": "משקל",
+        "value": "82 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "570-ABPY": {
+    "source": "https://www.delltechnologies.com/asset/en-hk/products/electronics-and-accessories/technical-support/dell-mobile-wireless-mouse-ms3320w-datasheet.pdf",
+    "intro": "עכבר אלחוטי קומפקטי, לבית, למשרד ולדרך.",
+    "highlights": [
+      "עד 3 שנות סוללה, לפי Dell",
+      "חיבור Bluetooth או מקלט USB",
+      "מתאים לרוב מערכות ההפעלה"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.0 / 2.4GHz"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1600 DPI, ניתן לכוונון עד 4000"
+      },
+      {
+        "label": "לחצנים",
+        "value": "3"
+      },
+      {
+        "label": "סוללה",
+        "value": "AA אחת"
+      },
+      {
+        "label": "מידות",
+        "value": "104 × 61 × 38 מ\"מ"
+      },
+      {
+        "label": "צבע",
+        "value": "ורוד"
+      }
+    ],
+    "images": []
+  },
+  "570-ABHK": {
+    "source": "https://www.delltechnologies.com/asset/en-hk/products/electronics-and-accessories/technical-support/dell-mobile-wireless-mouse-ms3320w-datasheet.pdf",
+    "intro": "עכבר אלחוטי קומפקטי, לבית, למשרד ולדרך.",
+    "highlights": [
+      "עד 3 שנות סוללה, לפי Dell",
+      "חיבור Bluetooth או מקלט USB",
+      "מתאים לרוב מערכות ההפעלה"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.0 / 2.4GHz"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1600 DPI, ניתן לכוונון עד 4000"
+      },
+      {
+        "label": "לחצנים",
+        "value": "3"
+      },
+      {
+        "label": "סוללה",
+        "value": "AA אחת"
+      },
+      {
+        "label": "מידות",
+        "value": "104 × 61 × 38 מ\"מ"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "570-BBMG": {
+    "source": "https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/8b6a84f0fa2e4cc8aab7328246622bc4/dell-pro-km7467-keyboard-mouse-set-data-sheet-1",
+    "intro": "עכבר שקט ונטען, בלי להחליף סוללות.",
+    "highlights": [
+      "5 שניות טעינה ליום עבודה, לפי Dell",
+      "לחיצות וגלילה שקטות",
+      "עד חודש וחצי בטעינה מלאה, לפי Dell",
+      "לחצנים הניתנים לתכנות"
+    ],
+    "specs": [
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 6.0 / 2.4GHz"
+      },
+      {
+        "label": "רזולוציה",
+        "value": "עד 6000 DPI"
+      },
+      {
+        "label": "לחצנים",
+        "value": "5"
+      },
+      {
+        "label": "טעינה",
+        "value": "USB-C"
+      },
+      {
+        "label": "משקל",
+        "value": "79 גרם"
+      }
+    ],
+    "images": []
+  },
+  "580-ADHK": {
+    "source": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_multimedia_keyboard_kb216_data_sheet.pdf",
+    "intro": "מקלדת חוטית מלאה ונוחה לבית ולמשרד.",
+    "highlights": [
+      "מקשי מולטימדיה ועוצמת קול",
+      "מקלדת מספרים מלאה",
+      "מחברים ל-USB ומתחילים לעבוד"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "אנגלית בלבד"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "1.8 מטר"
+      },
+      {
+        "label": "מידות",
+        "value": "441.7 × 127.3 × 24.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "400 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "580-ADHZ": {
+    "source": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_multimedia_keyboard_kb216_data_sheet.pdf",
+    "intro": "מקלדת חוטית מלאה ונוחה לבית ולמשרד.",
+    "highlights": [
+      "מקשי מולטימדיה ועוצמת קול",
+      "מקלדת מספרים מלאה",
+      "מחברים ל-USB ומתחילים לעבוד"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "עברית ואנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "1.8 מטר"
+      },
+      {
+        "label": "מידות",
+        "value": "441.7 × 127.3 × 24.3 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "400 גרם"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "580-17684": {
+    "source": "https://i.dell.com/sites/csdocuments/Merchandizing_Docs/ja/jp/dell_business_multimedia_keyboard_kb522_data_sheet.pdf",
+    "intro": "מקלדת חוטית למשרד, עם משענת לכף היד ושני חיבורי USB.",
+    "highlights": [
+      "משענת כף יד כלולה",
+      "שתי יציאות USB במקלדת",
+      "מקשי מולטימדיה וקיצורי דרך"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "עברית ואנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB חוטי"
+      },
+      {
+        "label": "יציאות",
+        "value": "2 × USB 2.0"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "1.8 מטר"
+      },
+      {
+        "label": "מידות",
+        "value": "445.5 × 149.5 × 25.8 מ\"מ"
+      },
+      {
+        "label": "משקל",
+        "value": "590 גרם, 685 עם המשענת"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "580-BBTM": {
+    "source": "https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/c267e59e5e8141a2b0b6d195c3d2f60d/dell-kb525c-wired-keyboard-datablad-1",
+    "intro": "מקלדת חוטית שקטה עם מקשים מיוחדים לשיחות וידאו.",
+    "highlights": [
+      "מקשי השתקה ומצלמה ל-Teams ול-Zoom",
+      "תאורה שמראה מתי אתם מושתקים",
+      "מקש Copilot",
+      "65% פלסטיק ממוחזר"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "עברית ואנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "USB-C, כולל מתאם ל-USB-A"
+      },
+      {
+        "label": "אורך כבל",
+        "value": "1.8 מטר"
+      },
+      {
+        "label": "מידות",
+        "value": "43.3 × 12.2 × 2.6 ס\"מ"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "580-AKGD": {
+    "source": "https://www.dell.com/en-ca/shop/dell-wireless-keyboard-and-mouse-km3322w/apd/580-akcw/pc-accessories",
+    "intro": "מקלדת ועכבר אלחוטיים לשימוש יומיומי, במקלט USB אחד.",
+    "highlights": [
+      "עד 3 שנות סוללה במקלדת, לפי Dell",
+      "מקלדת מלאה עם מקלדת מספרים",
+      "מתאים ליד ימין ולשמאל"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "עברית ואנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "אלחוטי 2.4GHz, מקלט USB"
+      },
+      {
+        "label": "עכבר",
+        "value": "1000 DPI, 3 לחצנים"
+      },
+      {
+        "label": "חיי סוללה",
+        "value": "מקלדת 36 חודשים, עכבר 18"
+      },
+      {
+        "label": "סוללות",
+        "value": "2 × AAA למקלדת, AA לעכבר"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "580-AKFZ": {
+    "source": "https://www.dell.com/en-ca/shop/dell-wireless-keyboard-and-mouse-km3322w/apd/580-akcw/pc-accessories",
+    "intro": "מקלדת ועכבר אלחוטיים לשימוש יומיומי, במקלט USB אחד.",
+    "highlights": [
+      "עד 3 שנות סוללה במקלדת, לפי Dell",
+      "מקלדת מלאה עם מקלדת מספרים",
+      "מתאים ליד ימין ולשמאל"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "אנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "אלחוטי 2.4GHz, מקלט USB"
+      },
+      {
+        "label": "עכבר",
+        "value": "1000 DPI, 3 לחצנים"
+      },
+      {
+        "label": "חיי סוללה",
+        "value": "מקלדת 36 חודשים, עכבר 18"
+      },
+      {
+        "label": "סוללות",
+        "value": "2 × AAA למקלדת, AA לעכבר"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
+  },
+  "580-AKHJ": {
+    "source": "https://www.delltechnologies.com/asset/en-in/products/electronics-and-accessories/technical-support/dell-pro-wireless-keyboard-and-mouse-km5221w-data-sheet.pdf",
+    "intro": "סט אלחוטי מלא ונוח למשרד, בצבע לבן.",
+    "highlights": [
+      "עד 3 שנות סוללה, לפי Dell",
+      "מקשים הניתנים לתכנות",
+      "מקלדת עם הטיה מתכווננת"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "עברית ואנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "אלחוטי 2.4GHz, מקלט USB"
+      },
+      {
+        "label": "עכבר",
+        "value": "1600 DPI, ניתן לכוונון עד 4000"
+      },
+      {
+        "label": "סוללות",
+        "value": "2 × AAA למקלדת, AA לעכבר"
+      },
+      {
+        "label": "מידות מקלדת",
+        "value": "433 × 123 × 34 מ\"מ"
+      },
+      {
+        "label": "צבע",
+        "value": "לבן"
+      }
+    ],
+    "images": []
+  },
+  "580-BBWB": {
+    "source": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-silent-keyboard-and-mouse-km555-datasheet.pdf",
+    "intro": "מקלדת ועכבר שקטים וקומפקטיים, לחלל עבודה משותף.",
+    "highlights": [
+      "הקלדה, לחיצות וגלילה שקטות",
+      "עד 3 שנות סוללה, לפי Dell",
+      "חיבור Bluetooth או מקלט USB",
+      "מקש Copilot"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "עברית ואנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 5.1 / 2.4GHz"
+      },
+      {
+        "label": "עכבר",
+        "value": "עד 4020 DPI, 3 לחצנים"
+      },
+      {
+        "label": "סוללות",
+        "value": "2 × AAA למקלדת, AA לעכבר"
+      },
+      {
+        "label": "משקל",
+        "value": "מקלדת 406 גרם, עכבר 67 גרם"
+      }
+    ],
+    "images": []
+  },
+  "580-BDHR": {
+    "source": "https://www.provantage.com/~7DELLJE0.htm",
+    "intro": "סט דק ושקט בגודל מלא, עם חיי סוללה ארוכים במיוחד.",
+    "highlights": [
+      "עד 4 שנות סוללה במקלדת, לפי Dell",
+      "הקלדה ולחיצות שקטות",
+      "מקשים הניתנים לתכנות",
+      "מקש Copilot"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "עברית ואנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 6.0 / 2.4GHz"
+      },
+      {
+        "label": "עכבר",
+        "value": "עד 6000 DPI"
+      },
+      {
+        "label": "חיי סוללה",
+        "value": "מקלדת 48 חודשים, עכבר 36"
+      },
+      {
+        "label": "סוללות",
+        "value": "2 × AAA למקלדת, AA לעכבר"
+      },
+      {
+        "label": "מידות מקלדת",
+        "value": "43.2 × 12.7 × 2.5 ס\"מ"
+      }
+    ],
+    "images": []
+  },
+  "580-BDRP": {
+    "source": "https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/8b6a84f0fa2e4cc8aab7328246622bc4/dell-pro-km7467-keyboard-mouse-set-data-sheet-1",
+    "intro": "סט קומפקטי ונטען, בלי להחליף סוללות.",
+    "highlights": [
+      "5 שניות טעינה ליום עבודה, לפי Dell",
+      "מקלדת שקטה ועכבר שקט",
+      "קומפקטי, כולל מקלדת מספרים"
+    ],
+    "specs": [
+      {
+        "label": "שפה",
+        "value": "עברית ואנגלית"
+      },
+      {
+        "label": "חיבור",
+        "value": "Bluetooth 6.0 / 2.4GHz"
+      },
+      {
+        "label": "עכבר",
+        "value": "עד 6000 DPI, 5 לחצנים"
+      },
+      {
+        "label": "בטעינה מלאה",
+        "value": "מקלדת עד 3 חודשים, עכבר עד חודש וחצי"
+      },
+      {
+        "label": "טעינה",
+        "value": "USB-C"
+      }
+    ],
+    "images": []
+  },
+  "470-BCFV": {
+    "source": "https://www.dell.com/en-uk/shop/dell-usb-c-to-25gbps-ethernet-adapter/apd/470-bcfv/wifi-and-networking",
+    "intro": "מתאם קטן שמוסיף חיבור רשת חוטי מהיר למחשב.",
+    "highlights": [
+      "מהירות רשת עד 2.5Gbps",
+      "מחברים ומתחילים לעבוד",
+      "קטן וקל לנשיאה"
+    ],
+    "specs": [
+      {
+        "label": "חיבור למחשב",
+        "value": "USB-C"
+      },
+      {
+        "label": "יציאה",
+        "value": "רשת (Ethernet)"
+      },
+      {
+        "label": "מהירות",
+        "value": "עד 2.5Gbps"
+      },
+      {
+        "label": "צבע",
+        "value": "שחור"
+      }
+    ],
+    "images": []
   }
 }

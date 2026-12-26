@@ -560,7 +560,7 @@ function fillExtras(p, extras) {
   main.onerror = null;
   if (!extras) return;
 
-  const urls = extras.images;
+  const urls = extras.images && extras.images.length ? extras.images : [p.image]; // אין תמונות Dell - תמונת הספק
   main.onerror = () => {
     main.onerror = null;
     main.src = p.image; // אם תמונת Dell לא זמינה - תמונת הספק
@@ -649,6 +649,11 @@ function openProductModal(p) {
     th.textContent = label;
     const td = document.createElement("td");
     td.textContent = value;
+    // ערך שמשלב עברית ואנגלית נקרא תמיד מימין לשמאל, גם כשהוא מתחיל באנגלית
+    if (/[\u0590-\u05FF]/.test(value)) {
+      td.dir = "rtl";
+      td.style.unicodeBidi = "isolate";
+    }
     row.appendChild(th);
     row.appendChild(td);
     specsTable.appendChild(row);
