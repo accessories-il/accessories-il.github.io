@@ -149,8 +149,7 @@ async function addSecondSupplier(products, res) {
     const p = shown.get(model);
     if (!p || p.inStock) continue;
     p.firstSku = p.sku;
-    // האחריות שרשומה היא של הספק הראשון, לכן לא מציגים אותה
-    Object.assign(p, { sku, inStock: true, incoming: false, warranty_years: null, fullSpecs: (p.fullSpecs || []).filter((x) => x.label !== "Warranty") });
+    Object.assign(p, { sku, inStock: true, incoming: false });
   }
 }
 

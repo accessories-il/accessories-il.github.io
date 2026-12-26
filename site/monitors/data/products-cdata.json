@@ -17,7 +17,7 @@
    "size": 38,
    "resolution": "Ultrawide QHD+ (3840×1600)",
    "hz": 60,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -108,6 +108,10 @@
     {
      "label": "Depth",
      "value": "25.1 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -121,7 +125,7 @@
    "size": 27,
    "resolution": "QHD (2560×1440)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -207,6 +211,10 @@
     {
      "label": "Depth",
      "value": "19.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -220,7 +228,7 @@
    "size": 34,
    "resolution": "Ultrawide QHD (3440×1440)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -306,6 +314,10 @@
     {
      "label": "Depth",
      "value": "22.9 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -319,7 +331,7 @@
    "size": 27,
    "resolution": "4K (3840×2160)",
    "hz": 180,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort"
@@ -406,6 +418,10 @@
     {
      "label": "Depth",
      "value": "24.4 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -419,7 +435,7 @@
    "size": 40,
    "resolution": "5K2K (5120×2160)",
    "hz": 120,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -511,6 +527,10 @@
     {
      "label": "Depth",
      "value": "25.3 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -524,7 +544,7 @@
    "size": 34,
    "resolution": "Ultrawide QHD (3440×1440)",
    "hz": 120,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -616,6 +636,10 @@
     {
      "label": "Depth",
      "value": "24.1 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -629,7 +653,7 @@
    "size": 49,
    "resolution": "Dual QHD (5120×1440)",
    "hz": 60,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -720,6 +744,10 @@
     {
      "label": "Depth",
      "value": "26.9 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -733,7 +761,7 @@
    "size": 34,
    "resolution": "Ultrawide QHD (3440×1440)",
    "hz": 120,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "USB-C"
@@ -821,6 +849,10 @@
     {
      "label": "Depth",
      "value": "22.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -834,7 +866,7 @@
    "size": 24,
    "resolution": "QHD (2560×1440)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -920,6 +952,10 @@
     {
      "label": "Depth",
      "value": "18.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -933,7 +969,7 @@
    "size": 32,
    "resolution": "QHD (2560×1440)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -1019,6 +1055,10 @@
     {
      "label": "Depth",
      "value": "21.5 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1032,7 +1072,7 @@
    "size": 24,
    "resolution": "Full HD (1920×1080)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -1121,6 +1161,10 @@
     {
      "label": "Depth",
      "value": "21.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1134,7 +1178,7 @@
    "size": 34,
    "resolution": "Ultrawide QHD (3440×1440)",
    "hz": 240,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort"
@@ -1217,6 +1261,10 @@
     {
      "label": "Depth",
      "value": "23.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1230,7 +1278,7 @@
    "size": 32,
    "resolution": "QHD (2560×1440)",
    "hz": 180,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort"
@@ -1313,6 +1361,10 @@
     {
      "label": "Depth",
      "value": "23.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1326,7 +1378,7 @@
    "size": 27,
    "resolution": "QHD (2560×1440)",
    "hz": 180,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort"
@@ -1409,6 +1461,10 @@
     {
      "label": "Depth",
      "value": "20.6 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1422,7 +1478,7 @@
    "size": 24,
    "resolution": "WUXGA (1920×1200)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -1510,6 +1566,10 @@
     {
      "label": "Depth",
      "value": "18.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1523,7 +1583,7 @@
    "size": 24,
    "resolution": "Full HD (1920×1080)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -1611,6 +1671,10 @@
     {
      "label": "Depth",
      "value": "18.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1624,7 +1688,7 @@
    "size": 24,
    "resolution": "Full HD (1920×1080)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -1714,6 +1778,10 @@
     {
      "label": "Depth",
      "value": "18.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1727,7 +1795,7 @@
    "size": 27,
    "resolution": "Full HD (1920×1080)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -1815,6 +1883,10 @@
     {
      "label": "Depth",
      "value": "19.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1828,7 +1900,7 @@
    "size": 27,
    "resolution": "Full HD (1920×1080)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -1918,6 +1990,10 @@
     {
      "label": "Depth",
      "value": "19.2 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -1931,7 +2007,7 @@
    "size": 24,
    "resolution": "Full HD (1920×1080)",
    "hz": 60,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -2023,6 +2099,10 @@
     {
      "label": "Depth",
      "value": "18.5 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -2036,7 +2116,7 @@
    "size": 27,
    "resolution": "QHD (2560×1440)",
    "hz": 60,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort",
@@ -2128,6 +2208,10 @@
     {
      "label": "Depth",
      "value": "23.0 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -2141,7 +2225,7 @@
    "size": 24,
    "resolution": "Full HD (1920×1080)",
    "hz": 100,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI"
    ],
@@ -2226,6 +2310,10 @@
     {
      "label": "Depth",
      "value": "16.3 ס\"מ"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -2239,7 +2327,7 @@
    "size": 27,
    "resolution": "Full HD (1920×1080)",
    "hz": 360,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort"
@@ -2314,6 +2402,10 @@
     {
      "label": "VESA Mount",
      "value": "100×100"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -2327,7 +2419,7 @@
    "size": 24,
    "resolution": "Full HD (1920×1080)",
    "hz": 165,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort"
@@ -2397,6 +2489,10 @@
     {
      "label": "VESA Mount",
      "value": "100×100"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -2410,7 +2506,7 @@
    "size": 27,
    "resolution": "Full HD (1920×1080)",
    "hz": 165,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort"
@@ -2480,6 +2576,10 @@
     {
      "label": "VESA Mount",
      "value": "100×100"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   },
@@ -2493,7 +2593,7 @@
    "size": 25,
    "resolution": "Full HD (1920×1080)",
    "hz": 240,
-   "warranty_years": null,
+   "warranty_years": 3,
    "ports": [
     "HDMI",
     "DisplayPort"
@@ -2564,6 +2664,10 @@
     {
      "label": "VESA Mount",
      "value": "100×100"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 שנים באתר הלקוח"
     }
    ]
   }
