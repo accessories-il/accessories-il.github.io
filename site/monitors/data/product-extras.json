@@ -615,7 +615,8 @@
   "ports": [
    "HDMI",
    "DisplayPort"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-13987": {
   "model": "P1917S",
@@ -758,7 +759,8 @@
   "ports": [
    "HDMI",
    "DisplayPort"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-16918": {
   "model": "P2426HE",
@@ -800,7 +802,8 @@
    "DisplayPort",
    "USB-C",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-16916": {
   "model": "P2426E",
@@ -842,7 +845,8 @@
    "DisplayPort",
    "USB-C",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-15942": {
   "model": "P2725D",
@@ -915,7 +919,8 @@
    "DisplayPort",
    "USB-C",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-15881": {
   "model": "P1425",
@@ -1053,7 +1058,8 @@
    "DisplayPort",
    "USB-C",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-16810": {
   "model": "P2426HEV",
@@ -1099,7 +1105,8 @@
    "DisplayPort",
    "USB-C",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-16813": {
   "model": "P2426HEB",
@@ -1145,7 +1152,8 @@
    "DisplayPort",
    "USB-C",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-17235": {
   "model": "AW3226DM",
@@ -1194,11 +1202,16 @@
    "מסך מגע: עבודה ישירות על המסך באצבעות",
    "רזולוציה Full HD (1920×1080)",
    "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
    "רמקול מובנה (3W)",
    "צבעים עשירים: 99% sRGB",
    "מעמד מתכוונן לגובה, להטיה ולצדדים"
   ],
   "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
    {
     "label": "מצלמה",
     "value": "לא"
@@ -1290,7 +1303,8 @@
   "ports": [
    "HDMI",
    "DisplayPort"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-16007": {
   "model": "S3225QS",
@@ -1368,7 +1382,8 @@
    "DisplayPort",
    "USB-C",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "AL-RD09-17168": {
   "model": "AW3426DWM",
@@ -1454,7 +1469,8 @@
    "DisplayPort",
    "USB-C",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-16922": {
   "model": "AW2726DM",
@@ -1573,7 +1589,8 @@
    "USB-C",
    "Thunderbolt",
    "רשת"
-  ]
+  ],
+  "daisy": true
  },
  "OP-RD09-14829": {
   "model": "AW2524HF",
@@ -1814,7 +1831,8 @@
    "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6368241793112",
    "poster": "images/dell/u2725qe-video.webp",
    "length": "33 שניות"
-  }
+  },
+  "daisy": true
  },
  "OP-RD09-16124": {
   "model": "S3225QC",
@@ -1974,7 +1992,8 @@
    "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6368240613112",
    "poster": "images/dell/u3225qe-video.webp",
    "length": "33 שניות"
-  }
+  },
+  "daisy": true
  },
  "OP-RD09-14658": {
   "model": "U4323QE",
