@@ -166,7 +166,11 @@ async function loadData() {
     return i < 0 ? CATEGORY_ORDER.length : i; // מחלקה לא מוכרת - בסוף
   };
   const cost = (p) => priceFor(p) ?? Number.MAX_SAFE_INTEGER;
-  state.products = products.sort((x, y) => rank(x) - rank(y) || y.inStock - x.inStock || cost(x) - cost(y) || x.size - y.size || x.hz - y.hz);
+  // הגדלים המבוקשים קודם; מסכים קטנים (14, 19 אינץ') תמיד בסוף, גם כשהם הכי זולים
+  const SIZE_ORDER = [24, 25, 27, 32, 34, 22, 43, 52];
+  const sizeRank = (p) => (SIZE_ORDER.includes(p.size) ? SIZE_ORDER.indexOf(p.size) : SIZE_ORDER.length);
+  const small = (p) => Number(p.size < 21);
+  state.products = products.sort((x, y) => rank(x) - rank(y) || y.inStock - x.inStock || small(x) - small(y) || cost(x) - cost(y) || sizeRank(x) - sizeRank(y) || x.hz - y.hz);
   state.recommendedSkus = new Set(recommended);
 }
 

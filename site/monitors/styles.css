@@ -343,7 +343,7 @@ body {
   justify-content: center;
   overflow: hidden;
   border-radius: 8px;
-  background: #f0f1f4;
+  background: #fff;
   margin: 6px 0 10px;
 }
 
@@ -552,7 +552,7 @@ body {
   justify-content: center;
   overflow: hidden;
   border-radius: 8px;
-  background: #f0f1f4;
+  background: #fff;
   margin-bottom: 14px;
 }
 
