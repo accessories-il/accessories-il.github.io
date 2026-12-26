@@ -817,6 +817,7 @@ body {
 .hero h1 span { display: block; white-space: nowrap; }
 .hero-l1 { font-size: 0.6em; font-weight: 500; color: #dcedff; margin-bottom: 0.12em; }
 .hero-l3 { font-size: 0.74em; margin-top: 0.1em; }
+.hero-l3 img { height: 0.8em; width: auto; vertical-align: -0.07em; margin-right: 0.08em; }
 
 .hero-art { position: absolute; left: max(16%, 128px); bottom: 14px; width: auto; height: calc(100% - 34px); max-width: 43%; object-fit: contain; object-position: bottom; }
 .hero-logo { position: absolute; left: 16px; top: 16px; width: clamp(96px, 11vw, 150px); height: auto; z-index: 1; }
