@@ -1,38 +1,2158 @@
 {
-  "OP-RD09-16921": {
-    "source": "https://www.delltechnologies.com/asset/pt-pt/products/electronics-and-accessories/technical-support/dell-ultrasharp-32-4k-qd-oled-monitor-u3226q-datasheet.pdf.external",
-    "intro": "מסך מקצועי לעריכת תמונות ווידאו, עם צבעים מדויקים וכיול מובנה.",
-    "highlights": [
-      "פאנל QD-OLED עם שחור עמוק וניגודיות של 1,500,000:1",
-      "צבעים מדויקים: 99% DCI-P3, סטיית צבע ממוצעת קטנה מ-1",
-      "מד צבע מובנה שמכייל את המסך",
-      "כבל Thunderbolt אחד לתמונה, לנתונים ולטעינת המחשב, עד 140W",
-      "ציפוי שמפחית סינוור והשתקפויות"
-    ],
-    "specs": [
-      {
-        "label": "HDR",
-        "value": "DisplayHDR True Black 500, Dolby Vision"
-      },
-      {
-        "label": "Thunderbolt 4",
-        "value": "טעינת מחשב עד 140W"
-      },
-      {
-        "label": "מקלדת ועכבר לכמה מחשבים",
-        "value": "כן (KVM)"
-      }
-    ],
-    "images": [
-      "images/dell/u3226q-1.webp",
-      "images/dell/u3226q-2.webp",
-      "images/dell/u3226q-3.webp",
-      "images/dell/u3226q-4.webp"
-    ],
-    "video": {
-      "src": "https://players.brightcove.net/694940018001/default_default/index.html?videoId=6387350439112",
-      "poster": "images/dell/u3226q-video.webp",
-      "length": "46 שניות"
-    }
+ "OP-RD09-16921": {
+  "source": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-ultrasharp-32-4k-qd-oled-monitor-u3226q-datasheet.pdf.external",
+  "intro": "מסך מקצועי לעריכת תמונות ווידאו, עם צבעים מדויקים וכיול מובנה.",
+  "highlights": [
+   "פאנל QD-OLED עם שחור עמוק וניגודיות של 1,500,000:1",
+   "צבעים מדויקים: 99% DCI-P3, סטיית צבע ממוצעת קטנה מ-1",
+   "מד צבע מובנה שמכייל את המסך",
+   "כבל Thunderbolt אחד לתמונה, לנתונים ולטעינת המחשב, עד 140W",
+   "ציפוי שמפחית סינוור והשתקפויות"
+  ],
+  "specs": [
+   {
+    "label": "HDR",
+    "value": "DisplayHDR True Black 500, Dolby Vision"
+   },
+   {
+    "label": "Thunderbolt 4",
+    "value": "טעינת מחשב עד 140W"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   }
+  ],
+  "images": [
+   "images/dell/u3226q-1.webp",
+   "images/dell/u3226q-2.webp",
+   "images/dell/u3226q-3.webp",
+   "images/dell/u3226q-4.webp"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/694940018001/default_default/index.html?videoId=6387350439112",
+   "poster": "images/dell/u3226q-video.webp",
+   "length": "46 שניות"
   }
+ },
+ "OP-RD09-16000": {
+  "model": "SE2225HM",
+  "intro": "מסך לבית בגודל 22 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 100Hz, לתנועה חלקה",
+   "ניגודיות גבוהה של 3,000:1, לשחור עמוק"
+  ],
+  "specs": [],
+  "images": [
+   "images/dell/se2225hm-1.jpg",
+   "images/dell/se2225hm-2.jpg",
+   "images/dell/se2225hm-3.jpg",
+   "images/dell/se2225hm-4.jpg"
+  ]
+ },
+ "OP-RD09-17256": {
+  "model": "E2226H",
+  "intro": "מסך עבודה בגודל 22 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כולל גם חיבור VGA, למחשבים ישנים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/e2226h-1.jpg",
+   "images/dell/e2226h-2.jpg",
+   "images/dell/e2226h-3.jpg",
+   "images/dell/e2226h-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ]
+ },
+ "OP-RD09-16881": {
+  "model": "SE2426H",
+  "intro": "מסך לבית בגודל 24 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 144Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד"
+  ],
+  "specs": [
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/se2426h-1.jpg",
+   "images/dell/se2426h-2.jpg",
+   "images/dell/se2426h-3.jpg",
+   "images/dell/se2426h-4.jpg"
+  ],
+  "ports": [
+   "HDMI"
+  ]
+ },
+ "OP-RD09-17257": {
+  "model": "E2226HS",
+  "intro": "מסך עבודה בגודל 22 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "רמקולים מובנים",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "כולל גם חיבור VGA, למחשבים ישנים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/e2226hs-1.jpg",
+   "images/dell/e2226hs-2.jpg",
+   "images/dell/e2226hs-3.jpg",
+   "images/dell/e2226hs-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ]
+ },
+ "OP-RD09-17260": {
+  "model": "E2426H",
+  "intro": "מסך עבודה בגודל 24 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כולל גם חיבור VGA, למחשבים ישנים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/e2426h-1.jpg",
+   "images/dell/e2426h-2.jpg",
+   "images/dell/e2426h-3.jpg",
+   "images/dell/e2426h-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ]
+ },
+ "OP-RD09-16739": {
+  "model": "SE2426HG",
+  "intro": "מסך גיימינג בגודל 24 אינץ׳, עם קצב רענון של 240Hz.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 240Hz, לתנועה חלקה",
+   "פאנל IPS מהיר עם זמן תגובה של עד 0.5ms",
+   "צבעים עשירים: 99% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/se2426hg-1.jpg",
+   "images/dell/se2426hg-2.jpg",
+   "images/dell/se2426hg-3.jpg",
+   "images/dell/se2426hg-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16832": {
+  "model": "SE2726H",
+  "intro": "מסך לבית בגודל 27 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 144Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד"
+  ],
+  "specs": [
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/se2726h-1.jpg",
+   "images/dell/se2726h-2.jpg",
+   "images/dell/se2726h-3.jpg",
+   "images/dell/se2726h-4.jpg"
+  ],
+  "ports": [
+   "HDMI"
+  ]
+ },
+ "OP-RD09-17259": {
+  "model": "E2426HS",
+  "intro": "מסך עבודה בגודל 24 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "רמקולים מובנים",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "כולל גם חיבור VGA, למחשבים ישנים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/e2426hs-1.jpg",
+   "images/dell/e2426hs-2.jpg",
+   "images/dell/e2426hs-3.jpg",
+   "images/dell/e2426hs-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ]
+ },
+ "OP-RD09-17258": {
+  "model": "E2726H",
+  "intro": "מסך עבודה בגודל 27 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כולל גם חיבור VGA, למחשבים ישנים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/e2726h-1.jpg",
+   "images/dell/e2726h-2.jpg",
+   "images/dell/e2726h-3.jpg",
+   "images/dell/e2726h-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ]
+ },
+ "OP-RD09-16738": {
+  "model": "SE2726HG",
+  "intro": "מסך גיימינג בגודל 27 אינץ׳, עם קצב רענון של 240Hz.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 240Hz, לתנועה חלקה",
+   "פאנל IPS מהיר עם זמן תגובה של עד 0.5ms",
+   "צבעים עשירים: 99% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/se2726hg-1.jpg",
+   "images/dell/se2726hg-2.jpg",
+   "images/dell/se2726hg-3.jpg",
+   "images/dell/se2726hg-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16718": {
+  "model": "E2726HS",
+  "intro": "מסך עבודה בגודל 27 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "רמקולים מובנים",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "כולל גם חיבור VGA, למחשבים ישנים"
+  ],
+  "specs": [
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/e2726hs-1.jpg",
+   "images/dell/e2726hs-2.jpg",
+   "images/dell/e2726hs-3.jpg",
+   "images/dell/e2726hs-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ]
+ },
+ "OP-RD09-17006": {
+  "model": "P2226H",
+  "intro": "מסך עבודה בגודל 22 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2226h-1.jpg",
+   "images/dell/p2226h-2.jpg",
+   "images/dell/p2226h-3.jpg",
+   "images/dell/p2226h-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-17304": {
+  "model": "S2426HS",
+  "intro": "מסך לבית בגודל 24 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 165Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "רמקולים מובנים",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/s2426hs-1.jpg",
+   "images/dell/s2426hs-2.jpg",
+   "images/dell/s2426hs-3.jpg",
+   "images/dell/s2426hs-4.jpg"
+  ],
+  "ports": [
+   "HDMI"
+  ]
+ },
+ "OP-RD09-16867": {
+  "model": "SE2726D",
+  "intro": "מסך לבית בגודל 27 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 144Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "צבעים עשירים: 99% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/se2726d-1.jpg",
+   "images/dell/se2726d-2.jpg",
+   "images/dell/se2726d-3.jpg",
+   "images/dell/se2726d-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16917": {
+  "model": "P2426H",
+  "intro": "מסך עבודה בגודל 24 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2426h-1.jpg",
+   "images/dell/p2426h-2.jpg",
+   "images/dell/p2426h-3.jpg",
+   "images/dell/p2426h-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-17303": {
+  "model": "S2726HS",
+  "intro": "מסך לבית בגודל 27 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 165Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "רמקולים מובנים",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/s2726hs-1.jpg",
+   "images/dell/s2726hs-2.jpg",
+   "images/dell/s2726hs-3.jpg",
+   "images/dell/s2726hs-4.jpg"
+  ],
+  "ports": [
+   "HDMI"
+  ]
+ },
+ "OP-RD09-16915": {
+  "model": "P2426",
+  "intro": "מסך עבודה בגודל 24 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD+ (1920×1200) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2426-1.jpg",
+   "images/dell/p2426-2.jpg",
+   "images/dell/p2426-3.jpg",
+   "images/dell/p2426-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16919": {
+  "model": "P2726H",
+  "intro": "מסך עבודה בגודל 27 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2726h-1.jpg",
+   "images/dell/p2726h-2.jpg",
+   "images/dell/p2726h-3.jpg",
+   "images/dell/p2726h-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16719": {
+  "model": "E2726DS",
+  "intro": "מסך עבודה בגודל 27 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "רמקולים מובנים",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/e2726ds-1.jpg",
+   "images/dell/e2726ds-2.jpg",
+   "images/dell/e2726ds-3.jpg",
+   "images/dell/e2726ds-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "AL-RD09-17167": {
+  "model": "AW2726DL",
+  "intro": "מסך גיימינג בגודל 27 אינץ׳, עם קצב רענון של 280Hz.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 280Hz, לתנועה חלקה",
+   "פאנל IPS מהיר עם זמן תגובה של עד 1ms",
+   "צבעים עשירים: 93% DCI-P3",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/aw2726dl-1.jpg",
+   "images/dell/aw2726dl-2.jpg",
+   "images/dell/aw2726dl-3.jpg",
+   "images/dell/aw2726dl-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-17005": {
+  "model": "E2426HB",
+  "intro": "מסך לשיחות וידאו בגודל 24 אינץ׳, עם מצלמה ורמקולים מובנים.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "אפשר לחבר מסך נוסף דרך המסך (DisplayPort Out)",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "כן"
+   }
+  ],
+  "images": [
+   "images/dell/e2426hb-1.jpg",
+   "images/dell/e2426hb-2.jpg",
+   "images/dell/e2426hb-3.jpg",
+   "images/dell/e2426hb-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-13987": {
+  "model": "P1917S",
+  "intro": "מסך בגודל 19 אינץ׳ בפורמט 5:4, לעמדות עבודה עם מקום מוגבל.",
+  "highlights": [
+   "רזולוציה 1280×1024",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "כולל גם חיבור VGA, למחשבים ישנים"
+  ],
+  "specs": [],
+  "images": [
+   "images/dell/p1917s-1.jpg",
+   "images/dell/p1917s-2.jpg",
+   "images/dell/p1917s-3.jpg",
+   "images/dell/p1917s-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ]
+ },
+ "OP-RD09-15940": {
+  "model": "P2425D",
+  "intro": "מסך עבודה בגודל 24 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2425d-1.jpg",
+   "images/dell/p2425d-2.jpg",
+   "images/dell/p2425d-3.jpg",
+   "images/dell/p2425d-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16319": {
+  "model": "AW2525HM",
+  "intro": "מסך גיימינג בגודל 25 אינץ׳, עם קצב רענון של 320Hz.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 320Hz, לתנועה חלקה",
+   "פאנל IPS מהיר עם זמן תגובה של עד 0.5ms",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [],
+  "images": [
+   "images/dell/aw2525hm-1.jpg",
+   "images/dell/aw2525hm-2.jpg",
+   "images/dell/aw2525hm-3.jpg",
+   "images/dell/aw2525hm-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6373512227112",
+   "poster": "images/dell/aw2525hm-video.webp",
+   "length": "31 שניות"
+  }
+ },
+ "OP-RD09-16468": {
+  "model": "S2725DSM",
+  "intro": "מסך לבית בגודל 27 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 144Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "רמקולים מובנים",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/s2725dsm-1.jpg",
+   "images/dell/s2725dsm-2.jpg",
+   "images/dell/s2725dsm-3.jpg",
+   "images/dell/s2725dsm-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-14746": {
+  "model": "U2424H",
+  "intro": "מסך מקצועי מסדרת UltraSharp בגודל 24 אינץ׳, לעבודה ממושכת.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "צבעים עשירים: 100% sRGB",
+   "אפשר לחבר מסך נוסף דרך המסך (DisplayPort Out)",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/u2424h-1.jpg",
+   "images/dell/u2424h-2.jpg",
+   "images/dell/u2424h-3.jpg",
+   "images/dell/u2424h-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16918": {
+  "model": "P2426HE",
+  "intro": "מסך עבודה בגודל 24 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 100W",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB",
+   "אפשר לחבר מסך נוסף דרך המסך (DisplayPort Out)"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 100W בכבל USB-C"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2426he-1.jpg",
+   "images/dell/p2426he-2.jpg",
+   "images/dell/p2426he-3.jpg",
+   "images/dell/p2426he-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-16916": {
+  "model": "P2426E",
+  "intro": "מסך עבודה בגודל 24 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD+ (1920×1200) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 100W",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB",
+   "אפשר לחבר מסך נוסף דרך המסך (DisplayPort Out)"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 100W בכבל USB-C"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2426e-1.jpg",
+   "images/dell/p2426e-2.jpg",
+   "images/dell/p2426e-3.jpg",
+   "images/dell/p2426e-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-15942": {
+  "model": "P2725D",
+  "intro": "מסך עבודה בגודל 27 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2725d-1.jpg",
+   "images/dell/p2725d-2.jpg",
+   "images/dell/p2725d-3.jpg",
+   "images/dell/p2725d-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16920": {
+  "model": "P2726HE",
+  "intro": "מסך עבודה בגודל 27 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 100W",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB",
+   "אפשר לחבר מסך נוסף דרך המסך (DisplayPort Out)"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 100W בכבל USB-C"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2726he-1.jpg",
+   "images/dell/p2726he-2.jpg",
+   "images/dell/p2726he-3.jpg",
+   "images/dell/p2726he-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-15881": {
+  "model": "P1425",
+  "intro": "מסך נייד בגודל 14 אינץ׳, למי שעובד מחוץ למשרד ורוצה מסך שני ליד המחשב הנייד.",
+  "highlights": [
+   "רזולוציה Full HD+ (1920×1200)",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "מתחבר בכבל USB-C, עם העברת טעינה של עד 65W",
+   "צבעים עשירים: 100% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   }
+  ],
+  "images": [
+   "images/dell/p1425-1.jpg",
+   "images/dell/p1425-2.jpg",
+   "images/dell/p1425-3.jpg",
+   "images/dell/p1425-4.jpg"
+  ],
+  "ports": [
+   "USB-C"
+  ]
+ },
+ "OP-RD09-16469": {
+  "model": "S2725DC",
+  "intro": "מסך לבית בגודל 27 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 144Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 65W",
+   "רמקולים מובנים",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 65W בכבל USB-C"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/s2725dc-1.jpg",
+   "images/dell/s2725dc-2.jpg",
+   "images/dell/s2725dc-3.jpg",
+   "images/dell/s2725dc-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C"
+  ]
+ },
+ "OP-RD09-17302": {
+  "model": "SE3426DW",
+  "intro": "מסך קעור לבית בגודל 34 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה WQHD רחבה (3440×1440) וקצב רענון 165Hz, לתנועה חלקה",
+   "ניגודיות גבוהה של 3,000:1, לשחור עמוק",
+   "מסך קעור (1500R)",
+   "צבעים עשירים: 99% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "קימור",
+    "value": "1500R"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/se3426dw-1.jpg",
+   "images/dell/se3426dw-2.jpg",
+   "images/dell/se3426dw-3.jpg",
+   "images/dell/se3426dw-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-14747": {
+  "model": "U2424HE",
+  "intro": "מסך מקצועי מסדרת UltraSharp בגודל 24 אינץ׳, לעבודה ממושכת.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "חיבור לרשת קווית דרך המסך (2.5Gb)",
+   "צבעים עשירים: 100% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 2.5Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/u2424he-1.jpg",
+   "images/dell/u2424he-2.jpg",
+   "images/dell/u2424he-3.jpg",
+   "images/dell/u2424he-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-16810": {
+  "model": "P2426HEV",
+  "intro": "מסך לשיחות וידאו בגודל 24 אינץ׳, עם מצלמה מובנית.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "כן"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2426hev-1.jpg",
+   "images/dell/p2426hev-2.jpg",
+   "images/dell/p2426hev-3.jpg",
+   "images/dell/p2426hev-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-16813": {
+  "model": "P2426HEB",
+  "intro": "מסך לשיחות וידאו בגודל 24 אינץ׳, עם מצלמה ורמקולים מובנים.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "כן"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2426heb-1.jpg",
+   "images/dell/p2426heb-2.jpg",
+   "images/dell/p2426heb-3.jpg",
+   "images/dell/p2426heb-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-17235": {
+  "model": "AW3226DM",
+  "intro": "מסך גיימינג קעור בגודל 32 אינץ׳, עם קצב רענון של 240Hz.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 240Hz, לתנועה חלקה",
+   "ניגודיות גבוהה של 3,000:1, לשחור עמוק, וזמן תגובה של 1ms",
+   "מסך קעור (1500R)",
+   "תמיכה ב-HDR: Dolby Vision, DisplayHDR 400",
+   "צבעים עשירים: 95% DCI-P3",
+   "מעמד מתכוונן לגובה ולהטיה"
+  ],
+  "specs": [
+   {
+    "label": "קימור",
+    "value": "1500R"
+   },
+   {
+    "label": "HDR",
+    "value": "Dolby Vision, VESA DisplayHDR 400"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "בהירות מרבית (HDR)",
+    "value": "450 cd/m²"
+   }
+  ],
+  "images": [
+   "images/dell/aw3226dm-1.jpg",
+   "images/dell/aw3226dm-2.jpg",
+   "images/dell/aw3226dm-3.jpg",
+   "images/dell/aw3226dm-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-14623": {
+  "model": "P2424HT",
+  "intro": "מסך מגע בגודל 24 אינץ׳, לעמדות שירות, להדרכה ולעבודה משרדית.",
+  "highlights": [
+   "מסך מגע: עבודה ישירות על המסך באצבעות",
+   "רזולוציה Full HD (1920×1080)",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "רמקול מובנה (3W)",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן לגובה, להטיה ולצדדים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "מסך מגע",
+    "value": "כן"
+   },
+   {
+    "label": "רמקולים מובנים",
+    "value": "כן, רמקול אחד 3W"
+   }
+  ],
+  "images": [
+   "images/dell/p2424ht-1.jpg",
+   "images/dell/p2424ht-2.jpg",
+   "images/dell/p2424ht-3.jpg",
+   "images/dell/p2424ht-4.jpg"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6332620652112",
+   "poster": "images/dell/p2424ht-video.webp",
+   "length": "דקה"
+  }
+ },
+ "OP-RD09-16003": {
+  "model": "S2725QC",
+  "intro": "מסך לבית בגודל 27 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 65W",
+   "רמקולים מובנים",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 65W בכבל USB-C"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/s2725qc-1.jpg",
+   "images/dell/s2725qc-2.jpg",
+   "images/dell/s2725qc-3.jpg",
+   "images/dell/s2725qc-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "USB-C"
+  ]
+ },
+ "OP-RD09-14748": {
+  "model": "U2724D",
+  "intro": "מסך מקצועי מסדרת UltraSharp בגודל 27 אינץ׳, לעבודה ממושכת.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS Black עם ניגודיות של 2,000:1, לשחור עמוק יותר",
+   "צבעים עשירים: 98% DCI-P3",
+   "אפשר לחבר מסך נוסף דרך המסך (DisplayPort Out)",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך",
+   "דירוג נוחות לעיניים: 5 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "5 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/u2724d-1.jpg",
+   "images/dell/u2724d-2.jpg",
+   "images/dell/u2724d-3.jpg",
+   "images/dell/u2724d-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16007": {
+  "model": "S3225QS",
+  "intro": "מסך לבית בגודל 32 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 120Hz, לתנועה חלקה",
+   "ניגודיות גבוהה של 3,000:1, לשחור עמוק",
+   "רמקולים מובנים",
+   "צבעים עשירים: 95% DCI-P3",
+   "מעמד מתכוונן לגובה ולהטיה",
+   "דירוג נוחות לעיניים: 4 כוכבים"
+  ],
+  "specs": [
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/s3225qs-1.jpg",
+   "images/dell/s3225qs-2.jpg",
+   "images/dell/s3225qs-3.jpg",
+   "images/dell/s3225qs-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16811": {
+  "model": "P2726DEV",
+  "intro": "מסך לשיחות וידאו בגודל 27 אינץ׳, עם מצלמה מובנית.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "כן"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2726dev-1.jpg",
+   "images/dell/p2726dev-2.jpg",
+   "images/dell/p2726dev-3.jpg",
+   "images/dell/p2726dev-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "AL-RD09-17168": {
+  "model": "AW3426DWM",
+  "intro": "מסך גיימינג קעור בגודל 34 אינץ׳, עם קצב רענון של 240Hz.",
+  "highlights": [
+   "רזולוציה WQHD רחבה (3440×1440) וקצב רענון 240Hz, לתנועה חלקה",
+   "ניגודיות גבוהה של 3,000:1, לשחור עמוק, וזמן תגובה של 1ms",
+   "מסך קעור (1500R)",
+   "תמיכה ב-HDR: Dolby Vision, DisplayHDR 400",
+   "צבעים עשירים: 95% DCI-P3",
+   "מעמד מתכוונן לגובה ולהטיה, עם סיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "קימור",
+    "value": "1500R"
+   },
+   {
+    "label": "HDR",
+    "value": "Dolby Vision, VESA DisplayHDR 400"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "בהירות מרבית (HDR)",
+    "value": "450 cd/m²"
+   }
+  ],
+  "images": [
+   "images/dell/aw3426dwm-1.jpg",
+   "images/dell/aw3426dwm-2.jpg",
+   "images/dell/aw3426dwm-3.jpg",
+   "images/dell/aw3426dwm-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16814": {
+  "model": "P2726DEB",
+  "intro": "מסך לשיחות וידאו בגודל 27 אינץ׳, עם מצלמה ורמקולים מובנים.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "כן"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2726deb-1.jpg",
+   "images/dell/p2726deb-2.jpg",
+   "images/dell/p2726deb-3.jpg",
+   "images/dell/p2726deb-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-16922": {
+  "model": "AW2726DM",
+  "intro": "מסך גיימינג בגודל 27 אינץ׳, עם קצב רענון של 240Hz.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 240Hz, לתנועה חלקה",
+   "פאנל QD-OLED עם שחור עמוק וזמן תגובה של 0.03ms",
+   "צבעים עשירים: 99% DCI-P3",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "בהירות מרבית (HDR)",
+    "value": "400 cd/m²"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/aw2726dm-1.jpg",
+   "images/dell/aw2726dm-2.jpg",
+   "images/dell/aw2726dm-3.jpg",
+   "images/dell/aw2726dm-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-15944": {
+  "model": "P2725QE",
+  "intro": "מסך עבודה בגודל 27 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p2725qe-1.jpg",
+   "images/dell/p2725qe-2.jpg",
+   "images/dell/p2725qe-3.jpg",
+   "images/dell/p2725qe-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-14749": {
+  "model": "U2724DE",
+  "intro": "מסך מקצועי מסדרת UltraSharp בגודל 27 אינץ׳, לעבודה ממושכת.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS Black עם ניגודיות של 2,000:1, לשחור עמוק יותר",
+   "כבל Thunderbolt אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "חיבור לרשת קווית דרך המסך (2.5Gb)",
+   "צבעים עשירים: 98% DCI-P3"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל Thunderbolt 4"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 2.5Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "5 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/u2724de-1.jpg",
+   "images/dell/u2724de-2.jpg",
+   "images/dell/u2724de-3.jpg",
+   "images/dell/u2724de-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "Thunderbolt",
+   "רשת"
+  ]
+ },
+ "OP-RD09-14829": {
+  "model": "AW2524HF",
+  "intro": "מסך גיימינג בגודל 25 אינץ׳, עם קצב רענון של 500Hz.",
+  "highlights": [
+   "רזולוציה Full HD (1920×1080) וקצב רענון 500Hz, לתנועה חלקה",
+   "פאנל IPS מהיר עם זמן תגובה של עד 0.5ms",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [],
+  "images": [
+   "images/dell/aw2524hf-1.jpg",
+   "images/dell/aw2524hf-2.jpg",
+   "images/dell/aw2524hf-3.jpg",
+   "images/dell/aw2524hf-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-16010": {
+  "model": "P3225QE",
+  "intro": "מסך עבודה בגודל 32 אינץ׳ למשרד ולבית.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p3225qe-1.jpg",
+   "images/dell/p3225qe-2.jpg",
+   "images/dell/p3225qe-3.jpg",
+   "images/dell/p3225qe-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-16812": {
+  "model": "P3426WEV",
+  "intro": "מסך קעור לשיחות וידאו בגודל 34 אינץ׳, עם מצלמה מובנית.",
+  "highlights": [
+   "רזולוציה WQHD רחבה (3440×1440) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "מסך קעור (3800R)",
+   "חיבור לרשת קווית דרך המסך (1Gb)"
+  ],
+  "specs": [
+   {
+    "label": "קימור",
+    "value": "3800R"
+   },
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "כן"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p3426wev-1.jpg",
+   "images/dell/p3426wev-2.jpg",
+   "images/dell/p3426wev-3.jpg",
+   "images/dell/p3426wev-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-16815": {
+  "model": "P3426WEB",
+  "intro": "מסך קעור לשיחות וידאו בגודל 34 אינץ׳, עם מצלמה ורמקולים מובנים.",
+  "highlights": [
+   "רזולוציה WQHD רחבה (3440×1440) וקצב רענון 100Hz, לתנועה חלקה",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "מסך קעור (3800R)",
+   "חיבור לרשת קווית דרך המסך (1Gb)"
+  ],
+  "specs": [
+   {
+    "label": "קימור",
+    "value": "3800R"
+   },
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "כן"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "4 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p3426web-1.jpg",
+   "images/dell/p3426web-2.jpg",
+   "images/dell/p3426web-3.jpg",
+   "images/dell/p3426web-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-15396": {
+  "model": "AW2725DF",
+  "intro": "מסך גיימינג בגודל 27 אינץ׳, עם קצב רענון של 360Hz.",
+  "highlights": [
+   "רזולוציה QHD (2560×1440) וקצב רענון 360Hz, לתנועה חלקה",
+   "פאנל QD-OLED עם שחור עמוק וזמן תגובה של 0.03ms",
+   "צבעים עשירים: 99.3% DCI-P3",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "בהירות מרבית (HDR)",
+    "value": "1,000 cd/m²"
+   }
+  ],
+  "images": [
+   "images/dell/aw2725df-1.jpg",
+   "images/dell/aw2725df-2.jpg",
+   "images/dell/aw2725df-3.jpg",
+   "images/dell/aw2725df-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-15893": {
+  "model": "U2725QE",
+  "intro": "מסך מקצועי מסדרת UltraSharp בגודל 27 אינץ׳, לעבודה ממושכת.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS Black עם ניגודיות של 3,000:1, לשחור עמוק יותר",
+   "כבל Thunderbolt אחד לתמונה, לנתונים ולטעינת המחשב, עד 140W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "חיבור לרשת קווית דרך המסך (2.5Gb)",
+   "צבעים עשירים: 99% DCI-P3"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 140W בכבל Thunderbolt 4"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 2.5Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "בהירות מרבית",
+    "value": "600 cd/m²"
+   }
+  ],
+  "images": [
+   "images/dell/u2725qe-1.jpg",
+   "images/dell/u2725qe-2.jpg",
+   "images/dell/u2725qe-3.jpg",
+   "images/dell/u2725qe-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "Thunderbolt",
+   "רשת"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6368241793112",
+   "poster": "images/dell/u2725qe-video.webp",
+   "length": "33 שניות"
+  }
+ },
+ "OP-RD09-16124": {
+  "model": "S3225QC",
+  "intro": "מסך לבית בגודל 32 אינץ׳, לעבודה, ללימודים ולבידור.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל QD-OLED עם שחור עמוק וזמן תגובה של 0.03ms",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "רמקולים מובנים",
+   "צבעים עשירים: 99% DCI-P3",
+   "מעמד מתכוונן לגובה, להטיה ולצדדים"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "בהירות מרבית (HDR)",
+    "value": "1,000 cd/m²"
+   }
+  ],
+  "images": [
+   "images/dell/s3225qc-1.jpg",
+   "images/dell/s3225qc-2.jpg",
+   "images/dell/s3225qc-3.jpg",
+   "images/dell/s3225qc-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "USB-C"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6367992185112",
+   "poster": "images/dell/s3225qc-video.webp",
+   "length": "34 שניות"
+  }
+ },
+ "OP-RD09-16044": {
+  "model": "AW2725Q",
+  "intro": "מסך גיימינג בגודל 27 אינץ׳, עם קצב רענון של 240Hz.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 240Hz, לתנועה חלקה",
+   "פאנל QD-OLED עם שחור עמוק וזמן תגובה של 0.03ms",
+   "צבעים עשירים: 99% DCI-P3",
+   "מעמד מתכוונן: גובה, הטיה, סיבוב לצדדים וסיבוב לאורך"
+  ],
+  "specs": [
+   {
+    "label": "בהירות מרבית (HDR)",
+    "value": "1,000 cd/m²"
+   }
+  ],
+  "images": [
+   "images/dell/aw2725q-1.jpg",
+   "images/dell/aw2725q-2.jpg",
+   "images/dell/aw2725q-3.jpg",
+   "images/dell/aw2725q-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6369716961112",
+   "poster": "images/dell/aw2725q-video.webp",
+   "length": "39 שניות"
+  }
+ },
+ "OP-RD09-17109": {
+  "model": "AW3426DW",
+  "intro": "מסך גיימינג קעור בגודל 34 אינץ׳, עם קצב רענון של 280Hz.",
+  "highlights": [
+   "רזולוציה WQHD רחבה (3440×1440) וקצב רענון 280Hz, לתנועה חלקה",
+   "פאנל QD-OLED עם שחור עמוק וזמן תגובה של 0.03ms",
+   "מסך קעור (1800R)",
+   "תמיכה ב-HDR: Dolby Vision",
+   "צבעים עשירים: 99% DCI-P3",
+   "מעמד מתכוונן לגובה, להטיה ולצדדים"
+  ],
+  "specs": [
+   {
+    "label": "קימור",
+    "value": "1800R"
+   },
+   {
+    "label": "HDR",
+    "value": "Dolby Vision"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "בהירות מרבית (HDR)",
+    "value": "1,300 cd/m²"
+   }
+  ],
+  "images": [
+   "images/dell/aw3426dw-1.jpg",
+   "images/dell/aw3426dw-2.jpg",
+   "images/dell/aw3426dw-3.jpg",
+   "images/dell/aw3426dw-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ]
+ },
+ "OP-RD09-15894": {
+  "model": "U3225QE",
+  "intro": "מסך מקצועי מסדרת UltraSharp בגודל 32 אינץ׳, לעבודה ממושכת.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS Black עם ניגודיות של 3,000:1, לשחור עמוק יותר",
+   "כבל Thunderbolt אחד לתמונה, לנתונים ולטעינת המחשב, עד 140W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "חיבור לרשת קווית דרך המסך (2.5Gb)",
+   "צבעים עשירים: 99% DCI-P3"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 140W בכבל Thunderbolt 4"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 2.5Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   }
+  ],
+  "images": [
+   "images/dell/u3225qe-1.jpg",
+   "images/dell/u3225qe-2.jpg",
+   "images/dell/u3225qe-3.jpg",
+   "images/dell/u3225qe-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "Thunderbolt",
+   "רשת"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6368240613112",
+   "poster": "images/dell/u3225qe-video.webp",
+   "length": "33 שניות"
+  }
+ },
+ "OP-RD09-14658": {
+  "model": "U4323QE",
+  "intro": "מסך מקצועי מסדרת UltraSharp בגודל 43 אינץ׳, לעבודה ממושכת.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160)",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 90W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "רמקולים מובנים",
+   "חיבור לרשת קווית דרך המסך (1Gb)"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 90W בכבל USB-C"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "בהירות",
+    "value": "350 cd/m²"
+   }
+  ],
+  "images": [
+   "images/dell/u4323qe-1.jpg",
+   "images/dell/u4323qe-2.jpg",
+   "images/dell/u4323qe-3.jpg",
+   "images/dell/u4323qe-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6311678001112",
+   "poster": "images/dell/u4323qe-video.webp",
+   "length": "דקה"
+  }
+ },
+ "OP-RD09-15070": {
+  "model": "AW3225QF",
+  "intro": "מסך גיימינג קעור בגודל 32 אינץ׳, עם קצב רענון של 240Hz.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160) וקצב רענון 240Hz, לתנועה חלקה",
+   "פאנל QD-OLED עם שחור עמוק וזמן תגובה של 0.03ms",
+   "מסך קעור (1700R)",
+   "צבעים עשירים: 99% DCI-P3",
+   "מעמד מתכוונן לגובה, להטיה ולצדדים"
+  ],
+  "specs": [
+   {
+    "label": "קימור",
+    "value": "1700R"
+   }
+  ],
+  "images": [
+   "images/dell/aw3225qf-1.jpg",
+   "images/dell/aw3225qf-2.jpg",
+   "images/dell/aw3225qf-3.jpg",
+   "images/dell/aw3225qf-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/6057277732001/default_default/index.html?videoId=6342962018112",
+   "poster": "images/dell/aw3225qf-video.webp",
+   "length": "48 שניות"
+  }
+ },
+ "OP-RD09-17255": {
+  "model": "P4326QEB",
+  "intro": "מסך לחדרי ישיבות קטנים בגודל 43 אינץ׳, עם מצלמה ורמקולים מובנים.",
+  "highlights": [
+   "רזולוציה 4K (3840×2160)",
+   "פאנל IPS: הצבעים נשמרים גם בצפייה מהצד",
+   "כבל USB-C אחד לתמונה, לנתונים ולטעינת המחשב, עד 100W",
+   "חיבור לרשת קווית דרך המסך (1Gb)",
+   "צבעים עשירים: 99% sRGB",
+   "מעמד מתכוונן לגובה, להטיה ולצדדים"
+  ],
+  "specs": [
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 100W בכבל USB-C"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 1Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "כן"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "3 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/p4326qeb-1.jpg",
+   "images/dell/p4326qeb-2.jpg",
+   "images/dell/p4326qeb-3.jpg",
+   "images/dell/p4326qeb-4.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "USB-C",
+   "רשת"
+  ]
+ },
+ "OP-RD09-16720": {
+  "model": "U5226KW",
+  "intro": "מסך מקצועי קעור מסדרת UltraSharp בגודל 52 אינץ׳, לעבודה ממושכת.",
+  "highlights": [
+   "רזולוציה 6K (6144×2560) וקצב רענון 120Hz, לתנועה חלקה",
+   "פאנל IPS Black עם ניגודיות של 2,000:1, לשחור עמוק יותר",
+   "כבל Thunderbolt אחד לתמונה, לנתונים ולטעינת המחשב, עד 140W",
+   "מקלדת ועכבר אחד לכמה מחשבים (KVM)",
+   "רמקולים מובנים",
+   "מסך קעור (4200R)"
+  ],
+  "specs": [
+   {
+    "label": "קימור",
+    "value": "4200R"
+   },
+   {
+    "label": "טעינת מחשב נייד",
+    "value": "עד 140W בכבל Thunderbolt 4"
+   },
+   {
+    "label": "מקלדת ועכבר לכמה מחשבים",
+    "value": "כן (KVM)"
+   },
+   {
+    "label": "רשת",
+    "value": "RJ45, עד 2.5Gb"
+   },
+   {
+    "label": "מצלמה",
+    "value": "לא"
+   },
+   {
+    "label": "דירוג נוחות לעיניים",
+    "value": "5 כוכבים"
+   }
+  ],
+  "images": [
+   "images/dell/u5226kw-1.jpg",
+   "images/dell/u5226kw-2.jpg",
+   "images/dell/u5226kw-3.jpg"
+  ],
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "Thunderbolt",
+   "רשת"
+  ],
+  "video": {
+   "src": "https://players.brightcove.net/694940018001/default_default/index.html?videoId=6385597233112",
+   "poster": "images/dell/u5226kw-video.webp",
+   "length": "45 שניות"
+  }
+ }
 }

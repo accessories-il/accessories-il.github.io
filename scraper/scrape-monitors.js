@@ -38,7 +38,8 @@ function derive(p, cls) {
   const r = raw.match(/(\d{4})\s*x\s*(\d{4})/i), key = r ? `${r[1]}x${r[2]}` : "";
   const hz = [...raw.matchAll(/(\d{2,3})\s*hz/gi)].map((m) => +m[1]);
   const all = raw + " | " + p.name;
-  p.size = +(raw.match(/^(\d{2})/) || [])[1] || null;
+  const inch = Math.round(parseFloat(spec("size inche"))); // הגודל המדויק מטבלת המפרט; השורה הקצרה לפעמים מעוגלת לא נכון
+  p.size = inch >= 10 && inch <= 60 ? inch : +(raw.match(/^(\d{2})/) || [])[1] || null;
   p.resolution = key ? `${RESOLUTIONS[key] || ""} (${key.replace("x", "×")})`.trim() : null;
   p.hz = hz.length ? Math.max(...hz) : null;
   p.warranty_years = +(raw.match(/(\d)\s*year/i) || [])[1] || null;

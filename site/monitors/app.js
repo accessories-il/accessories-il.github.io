@@ -155,6 +155,11 @@ async function loadData() {
   state.extras = await (extrasRes?.ok ? extrasRes.json() : Promise.resolve({})).catch(() => ({}));
   state.links = await (linksRes?.ok ? linksRes.json() : Promise.resolve({})).catch(() => ({}));
   state.prices = prices;
+  // רשימת החיבורים שאומתה מול Dell מחליפה את זו של הספק (USB-C = חיבור שמעביר גם תמונה)
+  for (const p of products) {
+    const ports = state.extras[String(p.sku || "").trim().toUpperCase()]?.ports;
+    if (ports) p.ports = ports;
+  }
   // סדר המוצרים: לפי CATEGORY_ORDER, ובתוך כל מחלקה קודם במלאי ואז מלאי בדרך, לפי מחיר עולה
   const rank = (p) => {
     const i = CATEGORY_ORDER.indexOf(p.category);
@@ -667,7 +672,11 @@ function openProductModal(p) {
   const extras = state.extras[String(p.sku || "").trim().toUpperCase()];
   fillExtras(p, extras);
   let fullSpecs = hebrewSpecs(p);
-  if (extras) fullSpecs = [...(extras.specs || []), ...fullSpecs];
+  if (extras) {
+    // נתון שאומת מול Dell מחליף את השורה המקבילה של הספק
+    const checked = new Set((extras.specs || []).map((s) => s.label));
+    fullSpecs = [...(extras.specs || []), ...fullSpecs.filter((s) => !checked.has(s.label))];
+  }
   const showFullSpecs = fullSpecs.length > 0;
   specsTitle.hidden = !showFullSpecs;
   specsTable.hidden = !showFullSpecs;
