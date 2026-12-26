@@ -14,8 +14,9 @@ function Save-Jpeg([byte[]]$Bytes, [string]$Path) {
   $ms = New-Object IO.MemoryStream(, $Bytes)
   $src = [Drawing.Image]::FromStream($ms)
   try {
-    $k = [Math]::Min(1, 900 / $src.Width)
+    $k = [Math]::Min([double]1, [double](900 / $src.Width))
     $w = [int][Math]::Max(1, [Math]::Round($src.Width * $k)); $h = [int][Math]::Max(1, [Math]::Round($src.Height * $k))
+    if ($w -lt 50 -or $h -lt 50) { throw "bad size ${w}x${h}" }
     $bmp = New-Object Drawing.Bitmap($w, $h, [Drawing.Imaging.PixelFormat]::Format24bppRgb)
     $g = [Drawing.Graphics]::FromImage($bmp)
     try {
@@ -32,6 +33,9 @@ function Save-Jpeg([byte[]]$Bytes, [string]$Path) {
   Move-Item -Force -LiteralPath "$Path.tmp" -Destination $Path
 }
 
+# a file under 1.5 KB is an empty picture, download it again
+function Test-Good([string]$Path) { (Test-Path -LiteralPath $Path) -and ((Get-Item -LiteralPath $Path).Length -gt 1500) }
+
 $client = New-Object Net.Http.HttpClient
 $client.Timeout = [TimeSpan]::FromSeconds(40)
 $client.DefaultRequestHeaders.Add('User-Agent', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Safari/537.36')
@@ -39,7 +43,7 @@ $client.DefaultRequestHeaders.Add('Accept', 'image/png,image/*;q=0.8')
 $all = @(Get-Content -LiteralPath $List | Where-Object { $_.Trim() } | ForEach-Object { $p = $_.Trim() -split ' ', 2; [pscustomobject]@{ Path = (Join-Path $Out $p[0]); Name = $p[0]; Url = $p[1] } })
 $lastError = ''
 foreach ($round in 1..5) {
-  $todo = @($all | Where-Object { -not (Test-Path -LiteralPath $_.Path) })
+  $todo = @($all | Where-Object { -not (Test-Good $_.Path) })
   if (-not $todo.Count) { break }
   if ($round -gt 1) { Start-Sleep -Seconds 3 }
   for ($i = 0; $i -lt $todo.Count; $i += 6) {
@@ -50,7 +54,7 @@ foreach ($round in 1..5) {
     }
   }
 }
-$missing = @($all | Where-Object { -not (Test-Path -LiteralPath $_.Path) })
+$missing = @($all | Where-Object { -not (Test-Good $_.Path) })
 Write-Output "DELL IMAGES: $($all.Count - $missing.Count) of $($all.Count)"
 if ($missing.Count) { Write-Output "Missing: $(($missing | ForEach-Object { $_.Name }) -join ', ')"; Write-Output "Last error: $lastError" }
 exit 0
