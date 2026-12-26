@@ -690,6 +690,8 @@ body {
 .product-card .card-footer { align-self: end; }
 
 .stock-badge.incoming { background: var(--notice-bg); color: var(--notice-text); }
+#modalSpecsTable td { white-space: pre-line; } /* כל חיבור בשורה משלו */
+.stock-badge.check { background: #e9edf2; color: #3f4a57; }
 
 /* מדריך בחירת מטען ו-Service Tag */
 .charger-guide { grid-column: 1 / -1; margin: 4px 0 16px; padding: 16px 18px; background: #eef5fc; border: 1px solid #c6dcf3; border-radius: var(--radius); }

@@ -12,10 +12,10 @@
     const videoUsbC = p.ports.includes("USB-C") || p.ports.includes("Thunderbolt");
     const known = !!x?.model; // נתונים שאומתו מול Dell; אחרת - טבלת הספק
     return {
-      size: p.size, hz: p.hz || 60, inStock: !!p.inStock, category: p.category, ports: p.ports,
+      size: p.size, hz: p.hz || 60, inStock: !!p.inStock, onRequest: p.onRequest === true, category: p.category, ports: p.ports,
       width: +((p.resolution || "").match(/(\d{4})×/) || [])[1] || 1920,
       height: +((p.resolution || "").match(/×(\d{4})/) || [])[1] || 1080,
-      model: (p.name.match(/\b(?:SE|AW|E|P|S|U)\d{4}[A-Z]{0,4}\b/) || [""])[0],
+      model: (p.name.match(/\b(?:SE|AW|E|P|S|U|G)\d{4}[A-Z]{0,4}\b/) || [""])[0],
       watt: videoUsbC && !/מסך נייד/.test(text) ? watt : 0,
       portable: has("מסך נייד"), touch: has("מסך מגע"), curved: has("מסך קעור") || /קעור/.test(text),
       camera: has("מצלמה מובנית"), speakers: known ? /רמקול/.test(text) : has("רמקולים מובנים"),
@@ -94,11 +94,11 @@
     if (q.want.multi && (/במקום (?:שני|2|כמה|שלושה) מסכים/.test(t) || (/עובדים/.test(t) && !/לכל/.test(t)))) delete q.want.multi;
     for (const k of ["multi", "student", "gaming", "office", "code", "design", "home", "calls", "room", "windows"]) if (q.want[k]) q.use[k] = true;
 
-    const model = t.match(/\b(se|aw|e|p|s|u)[ -]?(\d{4}[a-z]{0,4})\b/i);
+    const model = t.match(/\b(se|aw|e|p|s|u|g)[ -]?(\d{4}[a-z]{0,4})\b/i);
     if (model) q.model = (model[1] + model[2]).toUpperCase();
 
     // מספרים: קודם מוציאים תקציב, קצב רענון, רזולוציה ודגם, ומה שנשאר הוא גודל
-    let s = t.replace(/\b(?:se|aw|e|p|s|u)[ -]?\d{4}[a-z]{0,4}\b/gi, " ");
+    let s = t.replace(/\b(?:se|aw|e|p|s|u|g)[ -]?\d{4}[a-z]{0,4}\b/gi, " ");
     const money = s.match(/(\d{1,3}(?:,\d{3})+|\d{3,6})\s*(?:ש"ח|שח|₪|שקל|nis)/) || s.match(/₪\s*(\d[\d,]*)/) || s.match(/(?:תקציב|מחיר)[^\d]{0,14}(\d[\d,]{2,})/);
     if (money) { q.money = +money[1].replace(/,/g, ""); s = s.replace(money[0], " "); }
     if (/\bמחיר|עולה|עלות/.test(s)) q.price = true;
@@ -157,13 +157,13 @@
     if (q.hz) add(`${q.hz}Hz`, (f) => f.hz >= q.hz, (f) => `קצב רענון ${f.hz}Hz`, (f) => `קצב הרענון ${f.hz}Hz`);
     if (q.want.eyes) add("נוחות לעיניים", (f) => f.eyes >= 4, (f) => `דירוג נוחות לעיניים: ${f.eyes} כוכבים`, () => "בלי דירוג גבוה לנוחות לעיניים");
     if (q.use.gaming && !q.want.console) add("משחקים", (f) => f.hz >= 144 || f.category === "gaming", (f) => `קצב רענון ${f.hz}Hz${q.want.esports ? ", חשוב במשחקים מהירים" : " למשחקים"}`, (f) => `קצב הרענון ${f.hz}Hz`);
-    if (q.want.now) add("זמין עכשיו", (f) => f.inStock, () => "", () => "מלאי בדרך");
+    if (q.want.now) add("זמין עכשיו", (f) => f.inStock, () => "", (f) => f.onRequest ? "זמינות בבדיקה" : "מלאי בדרך");
     return c;
   }
 
   // העדפות רכות: מה מתאים יותר לשימוש, כשהלקוח לא ביקש במפורש
   function taste(q, f) {
-    let s = f.inStock ? 14 : 0;
+    let s = f.inStock ? 14 : f.onRequest ? -12 : 0;
     const why = [], u = q.use, px = f.width * f.height, say = (n, t) => { s += n; if (t) why.push(t); };
     const qhd = f.height >= 1440, uhd = f.width >= 3840;
     const sharpFor = f.size <= 25 ? f.width >= 1920 : f.size <= 28 ? qhd : uhd || f.width / f.height > 2;
@@ -220,7 +220,7 @@
   }
 
   function recommend(products, extras, q) {
-    const list = products.filter((p) => p.inStock || p.incoming === true).map((p) => ({ p, f: facts(p, extras[String(p.sku || "").trim().toUpperCase()]) }));
+    const list = products.filter((p) => p.inStock || p.incoming === true || p.onRequest === true).map((p) => ({ p, f: facts(p, extras[String(p.sku || "").trim().toUpperCase()]) }));
     if (q.model) {
       const exact = list.filter((i) => i.f.model === q.model), like = exact.length ? exact : list.filter((i) => i.f.model.startsWith(q.model));
       if (like.length) return { picks: like.slice(0, 3).map((i) => ({ p: i.p, why: [], miss: [], stock: i.f.inStock })), crit: [{ label: `דגם ${q.model}` }], exact: true };

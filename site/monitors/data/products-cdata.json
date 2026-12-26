@@ -1,0 +1,2588 @@
+[
+ {
+  "sku": "DLMOU4025QW",
+  "name": "Dell UltraSharp 40 Curved Thunderbolt Hub Monitor - U4025QW",
+  "image": "images/dell/u4025qw-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 40,
+  "resolution": "5K2K (5120×2160)",
+  "hz": 120,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "Thunderbolt",
+   "רשת"
+  ],
+  "panel": "IPS Black",
+  "features": [
+   "גובה מתכוונן",
+   "רמקולים מובנים",
+   "תחנת עגינה מובנית",
+   "מסך קעור"
+  ],
+  "category": "ultrasharp",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "39.7\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "5120×2160 ב-120Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "21:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS Black"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "450 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "2,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% DCI-P3, 100% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Thunderbolt 4 (עד 140W)\nיציאת Thunderbolt 4 למסך נוסף\nHDMI 2.1\nDisplayPort 1.4\nרשת 2.5Gb\nחמישה חיבורי USB-A\nשני חיבורי USB-C (15W)\nיציאת שמע"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "47.2-62.2 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "94.7 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "25.3 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOU3425WE",
+  "name": "Dell UltraSharp 34 Curved Thunderbolt Hub Monitor - U3425WE",
+  "image": "images/dell/u3425we-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 34,
+  "resolution": "Ultrawide QHD (3440×1440)",
+  "hz": 120,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "Thunderbolt",
+   "רשת"
+  ],
+  "panel": "IPS Black",
+  "features": [
+   "גובה מתכוונן",
+   "רמקולים מובנים",
+   "תחנת עגינה מובנית",
+   "מסך קעור"
+  ],
+  "category": "ultrasharp",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "34.1\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "3440×1440 ב-120Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "21:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS Black"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "300 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "2,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "98% DCI-P3, 100% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Thunderbolt 4 (עד 90W)\nיציאת Thunderbolt 4 למסך נוסף\nHDMI 2.1\nDisplayPort 1.4\nרשת 2.5Gb\nחמישה חיבורי USB-A\nשני חיבורי USB-C (15W)\nיציאת שמע"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "39.3-54.3 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "81.4 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "24.1 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOU3824DW",
+  "name": "Dell UltraSharp 38 Curved USB-C Hub Monitor - U3824DW",
+  "image": "images/dell/u3824dw-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 38,
+  "resolution": "Ultrawide QHD+ (3840×1600)",
+  "hz": 60,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS Black",
+  "features": [
+   "גובה מתכוונן",
+   "רמקולים מובנים",
+   "תחנת עגינה מובנית",
+   "מסך קעור"
+  ],
+  "category": "ultrasharp",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "37.5\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "3840×1600 ב-60Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "21:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS Black"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "300 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "2,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "98% DCI-P3, 100% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nשני חיבורי HDMI\nDisplayPort 1.4\nרשת 2.5Gb\nחמישה חיבורי USB-A\nשני חיבורי USB-C (15W)\nיציאת שמע"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "44.5-56.4 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "89.4 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "25.1 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOU4924DW",
+  "name": "Dell UltraSharp 49 Curved USB-C Hub Monitor - U4924DW",
+  "image": "images/dell/u4924dw-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 49,
+  "resolution": "Dual QHD (5120×1440)",
+  "hz": 60,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS Black",
+  "features": [
+   "גובה מתכוונן",
+   "רמקולים מובנים",
+   "תחנת עגינה מובנית",
+   "מסך קעור"
+  ],
+  "category": "ultrasharp",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "49\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "5120×1440 ב-60Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "32:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS Black"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "2,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "98% DCI-P3, 100% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI 2.1\nDisplayPort 1.4\nרשת 2.5Gb\nחמישה חיבורי USB-A\nשני חיבורי USB-C (15W)\nיציאת שמע"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "200×100, 100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "40.1-52.0 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "121.5 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "26.9 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOS3425DW",
+  "name": "Dell 34 Plus USB-C Curved Monitor - S3425DW",
+  "image": "images/dell/s3425dw-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 34,
+  "resolution": "Ultrawide QHD (3440×1440)",
+  "hz": 120,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "USB-C"
+  ],
+  "panel": "VA",
+  "features": [
+   "גובה מתכוונן",
+   "רמקולים מובנים",
+   "מסך קעור"
+  ],
+  "category": "home",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "34\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "3440×1440 ב-120Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "21:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "VA"
+   },
+   {
+    "label": "Response Time",
+    "value": "1ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "300 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "3,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "95% DCI-P3, 99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 65W)\nשני חיבורי HDMI 2.1\nשני חיבורי USB-A\nUSB-C (15W)"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "לא"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "38.7-51.7 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "80.7 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "22.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2425DE",
+  "name": "Dell Pro 24 Plus QHD USB-C Hub Monitor - P2425DE",
+  "image": "images/dell/p2425de-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 24,
+  "resolution": "QHD (2560×1440)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
+   "תחנת עגינה מובנית"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "23.8\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "2560×1440 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI\nDisplayPort 1.4\nיציאת DisplayPort\nרשת 1Gb\nשלושה חיבורי USB-A\nUSB-C"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "36.4-49.7 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "53.9 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "18.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2725DE",
+  "name": "Dell Pro 27 Plus QHD USB-C Hub Monitor - P2725DE",
+  "image": "images/dell/p2725de-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 27,
+  "resolution": "QHD (2560×1440)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
+   "תחנת עגינה מובנית"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "2560×1440 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI\nDisplayPort 1.4\nיציאת DisplayPort\nרשת 1Gb\nשלושה חיבורי USB-A\nUSB-C"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "38.6-53.6 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "61.2 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "19.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP3225DE",
+  "name": "Dell Pro 32 Plus QHD USB-C Hub Monitor - P3225DE",
+  "image": "images/dell/p3225de-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 32,
+  "resolution": "QHD (2560×1440)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
+   "תחנת עגינה מובנית"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "31.5\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "2560×1440 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI\nDisplayPort 1.4\nיציאת DisplayPort\nרשת 1Gb\nשלושה חיבורי USB-A\nUSB-C (15W)"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "46.9-61.9 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "71.3 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "21.5 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP3425WE",
+  "name": "Dell Pro 34 Plus USB-C Hub Curved Monitor - P3425WE",
+  "image": "images/dell/p3425we-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 34,
+  "resolution": "Ultrawide QHD (3440×1440)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "תחנת עגינה מובנית",
+   "מסך קעור"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "34.1\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "3440×1440 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "21:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI\nDisplayPort 1.4\nרשת 1Gb\nשלושה חיבורי USB-A\nUSB-C (15W)\nUSB-B"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "39.1-54.1 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "81.6 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "22.9 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOE2425HSM",
+  "name": "Dell Pro 24 Adjustable Stand Monitor - E2425HSM",
+  "image": "images/dell/e2425hsm-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 24,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
+   "רמקולים מובנים"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "23.8\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "250 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "72% NTSC"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "HDMI 1.4\nDisplayPort 1.2\nVGA"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "35.6-48.6 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "53.9 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "21.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOAW3425DW",
+  "name": "Alienware 34 240Hz QD-OLED Gaming Curved Monitor - AW3425DW",
+  "image": "images/dell/aw3425dw-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 34,
+  "resolution": "Ultrawide QHD (3440×1440)",
+  "hz": 240,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "panel": "OLED",
+  "features": [
+   "גובה מתכוונן",
+   "מסך קעור"
+  ],
+  "category": "gaming",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "34.2\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "3440×1440 ב-240Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "21:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "QD-OLED"
+   },
+   {
+    "label": "Response Time",
+    "value": "0.03ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "250 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99.3% DCI-P3"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "שני חיבורי HDMI 2.1\nDisplayPort 1.4\nUSB-A\nUSB-C (15W)\nUSB-B"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "44.5-55.5 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "81.4 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "23.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOAW3225DM",
+  "name": "Alienware 32 Curved Gaming Monitor - AW3225DM",
+  "image": "images/dell/aw3225dm-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 32,
+  "resolution": "QHD (2560×1440)",
+  "hz": 180,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "panel": "VA",
+  "features": [
+   "גובה מתכוונן",
+   "מסך קעור"
+  ],
+  "category": "gaming",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "31.5\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "2560×1440 ב-180Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "VA"
+   },
+   {
+    "label": "Response Time",
+    "value": "1ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "400 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "3,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "95% DCI-P3"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "שני חיבורי HDMI 2.1\nDisplayPort 1.4\nשני חיבורי USB-A\nUSB-B"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "לא"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "47.4-58.3 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "70.7 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "23.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOAW2725DM",
+  "name": "Alienware 27 Gaming Monitor - AW2725DM",
+  "image": "images/dell/aw2725dm-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 27,
+  "resolution": "QHD (2560×1440)",
+  "hz": 180,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך"
+  ],
+  "category": "gaming",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "2560×1440 ב-180Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "1ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "400 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "95% DCI-P3"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "שני חיבורי HDMI 2.1\nDisplayPort 1.4\nשני חיבורי USB-A\nUSB-B"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "40.9-51.9 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "61.3 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "20.6 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOAW2725QF",
+  "name": "Alienware 27 4K Dual-Resolution Gaming Monitor - AW2725QF",
+  "image": "images/dell/aw2725qf-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 27,
+  "resolution": "4K (3840×2160)",
+  "hz": 180,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך"
+  ],
+  "category": "gaming",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "3840×2160 ב-180Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "0.5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "400 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "95% DCI-P3"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "שני חיבורי HDMI 2.1\nDisplayPort 1.4\nשלושה חיבורי USB-A\nUSB-C (15W)\nUSB-B"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "לא"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "40.9-51.9 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "61.1 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "24.4 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2425",
+  "name": "Dell Pro 24 Plus 16:10 Monitor - P2425",
+  "image": "images/dell/p2425-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 24,
+  "resolution": "WUXGA (1920×1200)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "24.1\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1200 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:10"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "300 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "HDMI 1.4\nDisplayPort 1.2\nVGA\nשלושה חיבורי USB-A\nUSB-C (15W, נתונים בלבד)\nUSB-B"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "לא"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "36.4-51.1 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "53.2 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "18.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2425H",
+  "name": "Dell Pro 24 Plus Monitor - P2425H",
+  "image": "images/dell/p2425h-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 24,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "23.8\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "250 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "HDMI 1.4\nDisplayPort 1.2\nVGA\nשלושה חיבורי USB-A\nUSB-C (15W, נתונים בלבד)\nUSB-B"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "לא"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "36.4-49.7 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "53.9 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "18.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2425HE",
+  "name": "Dell Pro 24 Plus USB-C Hub Monitor - P2425HE",
+  "image": "images/dell/p2425he-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 24,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
+   "תחנת עגינה מובנית"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "23.8\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "250 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI 1.4\nDisplayPort 1.4\nיציאת DisplayPort\nרשת 1Gb\nשלושה חיבורי USB-A\nUSB-C (15W, נתונים בלבד)"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "לא"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "36.4-49.7 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "53.9 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "18.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2725H",
+  "name": "Dell Pro 27 Plus Monitor - P2725H",
+  "image": "images/dell/p2725h-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 27,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "VGA"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "300 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "HDMI 1.4\nDisplayPort 1.2\nVGA\nשלושה חיבורי USB-A\nUSB-C (15W, נתונים בלבד)\nUSB-B"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "לא"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "38.5-53.5 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "61.1 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "19.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2725HE",
+  "name": "Dell Pro 27 Plus USB-C Hub Monitor - P2725HE",
+  "image": "images/dell/p2725he-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 27,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
+   "תחנת עגינה מובנית"
+  ],
+  "category": "business",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "300 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI 1.4\nDisplayPort 1.4\nיציאת DisplayPort\nרשת 1Gb\nשלושה חיבורי USB-A\nUSB-C (15W, נתונים בלבד)"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "לא"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "38.5-53.5 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "61.1 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "19.2 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2424HEB",
+  "name": "Dell Pro 24 Plus Video Conferencing Monitor - P2424HEB",
+  "image": "images/dell/p2424heb-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 24,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 60,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
+   "רמקולים מובנים",
+   "מצלמה מובנית",
+   "תחנת עגינה מובנית"
+  ],
+  "category": "video",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "23.8\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-60Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "250 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI\nDisplayPort 1.2\nיציאת DisplayPort\nרשת 1Gb\nשלושה חיבורי USB-A\nUSB-C (15W)\nUSB-B\nאוזניות ומיקרופון"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "40.2 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "53.8 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "18.5 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOP2724DEB",
+  "name": "Dell Pro 27 Plus Video Conferencing Monitor - P2724DEB",
+  "image": "images/dell/p2724deb-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 27,
+  "resolution": "QHD (2560×1440)",
+  "hz": 60,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort",
+   "USB-C",
+   "רשת"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
+   "רמקולים מובנים",
+   "מצלמה מובנית",
+   "תחנת עגינה מובנית"
+  ],
+  "category": "video",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "2560×1440 ב-60Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "USB-C (עד 90W)\nHDMI\nDisplayPort 1.4\nיציאת DisplayPort\nרשת 1Gb\nשלושה חיבורי USB-A\nUSB-C (15W)\nUSB-B\nאוזניות ומיקרופון"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "44.1 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "61.2 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "23.0 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "S2425H",
+  "name": "Dell 24 Monitor - S2425H",
+  "image": "images/dell/s2425h-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 24,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 100,
+  "warranty_years": null,
+  "ports": [
+   "HDMI"
+  ],
+  "panel": "IPS",
+  "features": [
+   "רמקולים מובנים"
+  ],
+  "category": "home",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "23.8\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-100Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "4ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "250 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,500:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "שני חיבורי HDMI"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "כן"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "לא"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "לא"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   },
+   {
+    "label": "Height with stand",
+    "value": "41.2 ס\"מ"
+   },
+   {
+    "label": "Width",
+    "value": "53.8 ס\"מ"
+   },
+   {
+    "label": "Depth",
+    "value": "16.3 ס\"מ"
+   }
+  ]
+ },
+ {
+  "sku": "DLMOAW2724HF",
+  "name": "Alienware 27 360Hz Gaming Monitor - AW2724HF",
+  "image": "images/dell/aw2724hf-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 27,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 360,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך"
+  ],
+  "category": "gaming",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-360Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "0.5ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "400 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "HDMI\nשני חיבורי DisplayPort 1.4\nארבעה חיבורי USB-A\nUSB-B"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "לא"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   }
+  ]
+ },
+ {
+  "sku": "G2422HS",
+  "name": "Dell 24 Gaming Monitor - G2422HS",
+  "image": "images/dell/g2422hs-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 24,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 165,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן"
+  ],
+  "category": "gaming",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "23.8\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-165Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "1ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "שני חיבורי HDMI\nDisplayPort 1.2\nיציאת שמע"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "לא"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   }
+  ]
+ },
+ {
+  "sku": "G2722HS",
+  "name": "Dell 27 Gaming Monitor - G2722HS",
+  "image": "images/dell/g2722hs-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 27,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 165,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן"
+  ],
+  "category": "gaming",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-165Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "1ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "שני חיבורי HDMI\nDisplayPort 1.2\nאוזניות"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "לא"
+   },
+   {
+    "label": "Pivot",
+    "value": "לא"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   }
+  ]
+ },
+ {
+  "sku": "AW2521HFLA",
+  "name": "Alienware 25 240Hz Gaming Monitor - AW2521HFLA",
+  "image": "images/dell/aw2521hfla-1.jpg",
+  "inStock": false,
+  "incoming": false,
+  "onRequest": true,
+  "rawSpec": "",
+  "size": 25,
+  "resolution": "Full HD (1920×1080)",
+  "hz": 240,
+  "warranty_years": null,
+  "ports": [
+   "HDMI",
+   "DisplayPort"
+  ],
+  "panel": "IPS",
+  "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך"
+  ],
+  "category": "gaming",
+  "fullSpecs": [
+   {
+    "label": "Display Area",
+    "value": "24.5\""
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "1920×1080 ב-240Hz"
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Response Time",
+    "value": "1ms"
+   },
+   {
+    "label": "Brightness",
+    "value": "400 cd/m²"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1,000:1"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178°/178°"
+   },
+   {
+    "label": "Connectivity",
+    "value": "שני חיבורי HDMI\nDisplayPort 1.2\nארבעה חיבורי USB-A\nUSB-B\nיציאת שמע\nאוזניות"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "כן"
+   },
+   {
+    "label": "Tilt",
+    "value": "כן"
+   },
+   {
+    "label": "Swivel",
+    "value": "כן"
+   },
+   {
+    "label": "Pivot",
+    "value": "כן"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "100×100"
+   }
+  ]
+ }
+]

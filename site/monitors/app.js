@@ -87,14 +87,14 @@ function priceFor(p) {
   return typeof v === "number" && v > 0 ? v : null;
 }
 
-// מוצג באתר: מסך במלאי או במלאי בדרך, גם בלי מחיר
+// מוצג באתר: מסך במלאי, במלאי בדרך, או מספק שלא מפרסם מלאי (onRequest), גם בלי מחיר
 function isAvailable(p) {
-  return p.inStock || p.incoming === true;
+  return p.inStock || p.incoming === true || p.onRequest === true;
 }
 
 function fillStockBadge(badge, p) {
-  badge.className = `stock-badge ${p.inStock ? "in" : "incoming"}`;
-  badge.textContent = p.inStock ? "במלאי" : "מלאי בדרך";
+  badge.className = `stock-badge ${p.inStock ? "in" : p.onRequest ? "check" : "incoming"}`;
+  badge.textContent = p.inStock ? "במלאי" : p.onRequest ? "זמינות בבדיקה" : "מלאי בדרך";
 }
 
 function formatPrice(v) {
@@ -104,9 +104,9 @@ function formatPrice(v) {
 function singleProductMessage(p) {
   const price = priceFor(p);
   if (price) {
-    return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${p.inStock ? "" : " - מלאי בדרך"} במחיר ${formatPrice(price)} + ${formatPrice(SHIPPING_PRICE)} משלוח, סה"כ ${formatPrice(price + SHIPPING_PRICE)}`;
+    return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${p.inStock ? "" : p.onRequest ? " - לבדיקת זמינות" : " - מלאי בדרך"} במחיר ${formatPrice(price)} + ${formatPrice(SHIPPING_PRICE)} משלוח, סה"כ ${formatPrice(price + SHIPPING_PRICE)}`;
   }
-  return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${p.inStock ? "" : " - מלאי בדרך"}`;
+  return `שלום, אני מעוניין להזמין: ${p.name} (מק"ט ${ltr(p.sku)})${p.inStock ? "" : p.onRequest ? " - לבדיקת זמינות" : " - מלאי בדרך"}`;
 }
 
 function fillPriceNote(el, p) {
@@ -132,14 +132,20 @@ function whatsappLabel(p) {
 }
 
 async function loadData() {
-  const [productsRes, recommendedRes, pricesRes, extrasRes, linksRes] = await Promise.all([
+  const [productsRes, recommendedRes, pricesRes, extrasRes, linksRes, moreRes] = await Promise.all([
     fetch("data/products.json", { cache: "no-cache" }),
     fetch("data/recommended-skus.json", { cache: "no-cache" }),
     fetch("data/prices.json", { cache: "no-cache" }).catch(() => null),
     fetch("data/product-extras.json", { cache: "no-cache" }).catch(() => null),
     fetch("data/product-links.json", { cache: "no-cache" }).catch(() => null),
+    fetch("data/products-cdata.json", { cache: "no-cache" }).catch(() => null),
   ]);
   const products = (await productsRes.json());
+  // ספק שני (C-Data): נכנס רק דגם שאינו מוצג כבר מהספק הראשון, לפי שם הדגם המלא
+  const modelOf = (p) => (p.name.match(/\b(?:SE|AW|E|P|S|U|G)\d{4}[A-Z]{0,4}\b/) || [p.sku])[0];
+  const shown = new Set(products.filter(isAvailable).map(modelOf));
+  const more = await (moreRes?.ok ? moreRes.json() : Promise.resolve([])).catch(() => []);
+  products.push(...more.filter((p) => !shown.has(modelOf(p))));
   let recommended = [];
   try {
     recommended = await recommendedRes.json();
@@ -167,10 +173,10 @@ async function loadData() {
   };
   const cost = (p) => priceFor(p) ?? Number.MAX_SAFE_INTEGER;
   // הגדלים המבוקשים קודם; מסכים קטנים (14, 19 אינץ') תמיד בסוף, גם כשהם הכי זולים
-  const SIZE_ORDER = [24, 25, 27, 32, 34, 22, 43, 52];
+  const SIZE_ORDER = [24, 25, 27, 32, 34, 38, 40, 22, 43, 49, 52];
   const sizeRank = (p) => (SIZE_ORDER.includes(p.size) ? SIZE_ORDER.indexOf(p.size) : SIZE_ORDER.length);
   const small = (p) => Number(p.size < 21);
-  state.products = products.sort((x, y) => rank(x) - rank(y) || y.inStock - x.inStock || small(x) - small(y) || cost(x) - cost(y) || sizeRank(x) - sizeRank(y) || x.hz - y.hz);
+  state.products = products.sort((x, y) => rank(x) - rank(y) || y.inStock - x.inStock || !!x.onRequest - !!y.onRequest || small(x) - small(y) || cost(x) - cost(y) || sizeRank(x) - sizeRank(y) || x.hz - y.hz);
   state.recommendedSkus = new Set(recommended);
 }
 
@@ -503,7 +509,7 @@ function createProductCard(p) {
     more.type = "button";
     more.className = "details-btn";
     const x = state.extras[String(p.sku || "").trim().toUpperCase()];
-    more.textContent = !x ? "מפרט מלא" : `מפרט, ${x.images.length} תמונות${x.video ? " וסרטון" : ""}`;
+    more.textContent = !x ? "מפרט מלא" : `מפרט, ${x.images.length === 1 ? "תמונה" : `${x.images.length} תמונות`}${x.video ? " וסרטון" : ""}`;
     more.setAttribute("aria-label", `${more.textContent}: ${p.name}`);
     more.addEventListener("click", () => openProductModal(p));
     footer.appendChild(more);
@@ -575,7 +581,7 @@ function fillVideo(video, name) {
   img.loading = "lazy";
   const label = document.createElement("span");
   label.className = "video-label";
-  label.textContent = `▶ לצפייה בסרטון (${video.length})`;
+  label.textContent = `▶ לצפייה בסרטון${video.length ? ` (${video.length})` : ""}`;
   btn.append(img, label);
   btn.addEventListener("click", () => {
     const frame = document.createElement("iframe");
