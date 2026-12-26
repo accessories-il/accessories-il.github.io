@@ -1,0 +1,38 @@
+{
+  "OP-RD09-16921": {
+    "source": "https://www.delltechnologies.com/asset/pt-pt/products/electronics-and-accessories/technical-support/dell-ultrasharp-32-4k-qd-oled-monitor-u3226q-datasheet.pdf.external",
+    "intro": "מסך מקצועי לעריכת תמונות ווידאו, עם צבעים מדויקים וכיול מובנה.",
+    "highlights": [
+      "פאנל QD-OLED עם שחור עמוק וניגודיות של 1,500,000:1",
+      "צבעים מדויקים: 99% DCI-P3, סטיית צבע ממוצעת קטנה מ-1",
+      "מד צבע מובנה שמכייל את המסך",
+      "כבל Thunderbolt אחד לתמונה, לנתונים ולטעינת המחשב, עד 140W",
+      "ציפוי שמפחית סינוור והשתקפויות"
+    ],
+    "specs": [
+      {
+        "label": "HDR",
+        "value": "DisplayHDR True Black 500, Dolby Vision"
+      },
+      {
+        "label": "Thunderbolt 4",
+        "value": "טעינת מחשב עד 140W"
+      },
+      {
+        "label": "מקלדת ועכבר לכמה מחשבים",
+        "value": "כן (KVM)"
+      }
+    ],
+    "images": [
+      "images/dell/u3226q-1.webp",
+      "images/dell/u3226q-2.webp",
+      "images/dell/u3226q-3.webp",
+      "images/dell/u3226q-4.webp"
+    ],
+    "video": {
+      "src": "https://players.brightcove.net/694940018001/default_default/index.html?videoId=6387350439112",
+      "poster": "images/dell/u3226q-video.webp",
+      "length": "46 שניות"
+    }
+  }
+}

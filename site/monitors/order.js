@@ -4,7 +4,8 @@
   const ORDERS_API = "https://snowsuit-earmuff-linked.ngrok-free.dev/orders-api";
   document.body.insertAdjacentHTML("beforeend", `
   <dialog id="orderDialog" class="order-dialog" aria-labelledby="orderTitle"><form id="orderForm" novalidate>
-    <h2 id="orderTitle">פרטי ההזמנה</h2>
+    <button type="button" class="order-x" data-close aria-label="סגירה">&times;</button>
+    <h2 id="orderTitle" tabindex="-1" autofocus>פרטי ההזמנה</h2>
     <p id="orderProduct" class="order-product"></p>
     <label>כמות<input id="orderQty" type="number" min="1" max="99" value="1" inputmode="numeric"></label>
     <div class="order-two"><label>שם פרטי *<input id="orderFirst" autocomplete="given-name"></label><label>שם משפחה *<input id="orderLast" autocomplete="family-name"></label></div>
@@ -95,6 +96,12 @@
       $("orderDialog").showModal();
     }
     if (e.target.closest("[data-close]")) e.target.closest("dialog").close();
+  });
+  // לחיצה על הרקע מחוץ לטופס סוגרת אותו; מה שהוקלד נשמר
+  $("orderDialog").addEventListener("pointerdown", (e) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    if (e.target === e.currentTarget && outside) e.currentTarget.close();
   });
   $("orderQty").addEventListener("input", showProduct);
 

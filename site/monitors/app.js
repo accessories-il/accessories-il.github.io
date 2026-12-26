@@ -132,10 +132,12 @@ function whatsappLabel(p) {
 }
 
 async function loadData() {
-  const [productsRes, recommendedRes, pricesRes] = await Promise.all([
+  const [productsRes, recommendedRes, pricesRes, extrasRes, linksRes] = await Promise.all([
     fetch("data/products.json", { cache: "no-cache" }),
     fetch("data/recommended-skus.json", { cache: "no-cache" }),
     fetch("data/prices.json", { cache: "no-cache" }).catch(() => null),
+    fetch("data/product-extras.json", { cache: "no-cache" }).catch(() => null),
+    fetch("data/product-links.json", { cache: "no-cache" }).catch(() => null),
   ]);
   const products = (await productsRes.json());
   let recommended = [];
@@ -150,6 +152,8 @@ async function loadData() {
   } catch {
     prices = {};
   }
+  state.extras = await (extrasRes?.ok ? extrasRes.json() : Promise.resolve({})).catch(() => ({}));
+  state.links = await (linksRes?.ok ? linksRes.json() : Promise.resolve({})).catch(() => ({}));
   state.prices = prices;
   // סדר המוצרים: לפי CATEGORY_ORDER, ובתוך כל מחלקה קודם במלאי ואז מלאי בדרך, לפי מחיר עולה
   const rank = (p) => {
@@ -489,7 +493,8 @@ function createProductCard(p) {
     const more = document.createElement("button");
     more.type = "button";
     more.className = "details-btn";
-    more.textContent = "מפרט מלא";
+    const x = state.extras[String(p.sku || "").trim().toUpperCase()];
+    more.textContent = !x ? "מפרט מלא" : `מפרט, ${x.images.length} תמונות${x.video ? " וסרטון" : ""}`;
     more.setAttribute("aria-label", `${more.textContent}: ${p.name}`);
     more.addEventListener("click", () => openProductModal(p));
     footer.appendChild(more);
@@ -545,7 +550,38 @@ async function loadThumbs(gallery, main, urls, token) {
 }
 
 // גלריה, תיאור ויתרונות למוצרים שיש להם מידע נוסף. למוצר בלי מידע החלון נשאר כרגיל.
+// סרטון רשמי של Dell: נטען מהשרת שלהם רק אחרי לחיצה
+function fillVideo(video, name) {
+  const box = document.getElementById("modalVideo");
+  box.innerHTML = "";
+  box.hidden = !video;
+  if (!video) return;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "video-poster";
+  btn.setAttribute("aria-label", `הפעלת סרטון: ${name}`);
+  const img = document.createElement("img");
+  img.src = video.poster;
+  img.alt = "";
+  img.loading = "lazy";
+  const label = document.createElement("span");
+  label.className = "video-label";
+  label.textContent = `▶ לצפייה בסרטון (${video.length})`;
+  btn.append(img, label);
+  btn.addEventListener("click", () => {
+    const frame = document.createElement("iframe");
+    frame.src = `${video.src}&autoplay=true`;
+    frame.title = `סרטון: ${name}`;
+    frame.allow = "autoplay; fullscreen; encrypted-media";
+    frame.allowFullscreen = true;
+    box.replaceChildren(frame);
+    frame.focus();
+  });
+  box.append(btn);
+}
+
 function fillExtras(p, extras) {
+  fillVideo(extras?.video, p.name);
   const gallery = document.getElementById("modalGallery");
   const main = document.getElementById("modalImage");
   gallery.innerHTML = "";
@@ -657,6 +693,7 @@ function openProductModal(p) {
 
 function closeProductModal() {
   document.getElementById("productModal").hidden = true;
+  document.getElementById("modalVideo").innerHTML = ""; // עוצר את הסרטון
 }
 
 function setupModal() {

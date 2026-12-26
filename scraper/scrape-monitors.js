@@ -43,7 +43,7 @@ function derive(p, cls) {
   p.hz = hz.length ? Math.max(...hz) : null;
   p.warranty_years = +(raw.match(/(\d)\s*year/i) || [])[1] || null;
   p.ports = [["HDMI", /hdmi/i], ["DisplayPort", /display\s*port/i], ["USB-C", /usb-c/i], ["Thunderbolt", /thunderbolt/i], ["VGA", /\bvga\b/i], ["רשת", /rj-?45/i]]
-    .filter(([, re]) => re.test(all)).map(([n]) => n);
+    .filter(([n, re]) => re.test(n === "Thunderbolt" ? all + spec("connectivity") : all)).map(([n]) => n);
   p.panel = /oled/i.test(p.name + spec("panel type")) ? "OLED" : spec("panel type") || null;
   const camera = /webcam|conferencing/i.test(p.name) || !!spec("מצלמה קדמית");
   p.features = [
