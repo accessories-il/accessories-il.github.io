@@ -131,6 +131,29 @@ function whatsappLabel(p) {
   return priceFor(p) ? "להזמנה" : "לקבלת הצעת מחיר";
 }
 
+// ספק שני (C-Data): נכנס רק דגם שאינו מוצג כבר מהספק הראשון, לפי שם הדגם המלא.
+// המלאי שלו נרשם ידנית (האתר שלהם דורש כניסה), לכן אחרי 14 יום הוא מוצג כ"זמינות בבדיקה".
+const STOCK_VALID_DAYS = 14;
+async function addSecondSupplier(products, res) {
+  const more = await (res?.ok ? res.json() : Promise.resolve(null)).catch(() => null);
+  if (!more) return;
+  const modelOf = (p) => (p.name.match(/\b(?:SE|AW|E|P|S|U|G)\d{4}[A-Z]{0,4}\b/) || [p.sku])[0];
+  const fresh = Date.now() - new Date(more.checked).getTime() < STOCK_VALID_DAYS * 864e5;
+  const shown = new Map(products.filter(isAvailable).map((p) => [modelOf(p), p]));
+  for (const p of more.products) {
+    if (!isAvailable(p) || shown.has(modelOf(p))) continue;
+    products.push(fresh ? p : { ...p, inStock: false, incoming: false, onRequest: true });
+  }
+  // דגם שבדרך אצל הספק הראשון ונמצא במלאי אצל השני: מוצג במלאי, עם המק"ט של מי שיכול לספק
+  for (const [model, sku] of Object.entries(fresh ? more.inStockHere || {} : {})) {
+    const p = shown.get(model);
+    if (!p || p.inStock) continue;
+    p.firstSku = p.sku;
+    // האחריות שרשומה היא של הספק הראשון, לכן לא מציגים אותה
+    Object.assign(p, { sku, inStock: true, incoming: false, warranty_years: null, fullSpecs: (p.fullSpecs || []).filter((x) => x.label !== "Warranty") });
+  }
+}
+
 async function loadData() {
   const [productsRes, recommendedRes, pricesRes, extrasRes, linksRes, moreRes] = await Promise.all([
     fetch("data/products.json", { cache: "no-cache" }),
@@ -141,11 +164,7 @@ async function loadData() {
     fetch("data/products-cdata.json", { cache: "no-cache" }).catch(() => null),
   ]);
   const products = (await productsRes.json());
-  // ספק שני (C-Data): נכנס רק דגם שאינו מוצג כבר מהספק הראשון, לפי שם הדגם המלא
-  const modelOf = (p) => (p.name.match(/\b(?:SE|AW|E|P|S|U|G)\d{4}[A-Z]{0,4}\b/) || [p.sku])[0];
-  const shown = new Set(products.filter(isAvailable).map(modelOf));
-  const more = await (moreRes?.ok ? moreRes.json() : Promise.resolve([])).catch(() => []);
-  products.push(...more.filter((p) => !shown.has(modelOf(p))));
+  await addSecondSupplier(products, moreRes);
   let recommended = [];
   try {
     recommended = await recommendedRes.json();
@@ -161,6 +180,12 @@ async function loadData() {
   state.extras = await (extrasRes?.ok ? extrasRes.json() : Promise.resolve({})).catch(() => ({}));
   state.links = await (linksRes?.ok ? linksRes.json() : Promise.resolve({})).catch(() => ({}));
   state.prices = prices;
+  for (const p of products) {
+    if (!p.firstSku) continue;
+    const old = p.firstSku.toUpperCase();
+    if (state.extras[old]) state.extras[p.sku.toUpperCase()] = state.extras[old];
+    if (state.links[p.firstSku]) state.links[p.sku] = state.links[p.firstSku];
+  }
   // רשימת החיבורים שאומתה מול Dell מחליפה את זו של הספק (USB-C = חיבור שמעביר גם תמונה)
   for (const p of products) {
     const ports = state.extras[String(p.sku || "").trim().toUpperCase()]?.ports;

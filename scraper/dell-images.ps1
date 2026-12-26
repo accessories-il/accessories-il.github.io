@@ -37,16 +37,20 @@ function Save-Jpeg([byte[]]$Bytes, [string]$Path) {
 function Test-Good([string]$Path) { (Test-Path -LiteralPath $Path) -and ((Get-Item -LiteralPath $Path).Length -gt 1500) }
 
 $client = New-Object Net.Http.HttpClient
-$client.Timeout = [TimeSpan]::FromSeconds(40)
+$client.Timeout = [TimeSpan]::FromSeconds(20)
 $client.DefaultRequestHeaders.Add('User-Agent', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Safari/537.36')
 $client.DefaultRequestHeaders.Add('Accept', 'image/png,image/*;q=0.8')
 $all = @(Get-Content -LiteralPath $List | Where-Object { $_.Trim() } | ForEach-Object { $p = $_.Trim() -split ' ', 2; [pscustomobject]@{ Path = (Join-Path $Out $p[0]); Name = $p[0]; Url = $p[1] } })
 $lastError = ''
+# never hold the update for more than 3 minutes; what is missing is downloaded next time
+$clock = [Diagnostics.Stopwatch]::StartNew()
+$limit = 180
 foreach ($round in 1..5) {
   $todo = @($all | Where-Object { -not (Test-Good $_.Path) })
-  if (-not $todo.Count) { break }
+  if (-not $todo.Count -or $clock.Elapsed.TotalSeconds -gt $limit) { break }
   if ($round -gt 1) { Start-Sleep -Seconds 3 }
   for ($i = 0; $i -lt $todo.Count; $i += 6) {
+    if ($clock.Elapsed.TotalSeconds -gt $limit) { break }
     $part = @($todo[$i..([Math]::Min($i + 5, $todo.Count - 1))])
     $jobs = @($part | ForEach-Object { [pscustomobject]@{ Item = $_; Task = $client.GetByteArrayAsync($_.Url) } })
     foreach ($j in $jobs) {
