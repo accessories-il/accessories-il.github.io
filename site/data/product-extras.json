@@ -1347,7 +1347,9 @@
         "value": "Windows 11, macOS 14 ומעלה"
       }
     ],
-    "images": []
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/webcams/wb526-dell-pro-5-webcam/media-gallery/webcam-pro-wb526-black-gallery-1.psd?fmt=jpeg&fit=constrain&wid=800&hei=600&bfc=off"
+    ]
   },
   "470-BFBN": {
     "source": "https://www.iptrading.com.au/cdn/shop/files/dell-pro-4-in-1-usb-c-travel-hub-da225-spec-sheet.pdf",
@@ -1387,7 +1389,10 @@
         "value": "שחור"
       }
     ],
-    "images": []
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/adapters/da225/media-gallery/peripheral-dell-da225-adapter-gallery-1.psd?fmt=jpeg&fit=constrain&wid=800&hei=600&bfc=off"
+    ],
+    "hideSupplierSpecs": true
   },
   "460-BDST": {
     "source": "https://www.delltechnologies.com/asset/en-uk/products/electronics-and-accessories/technical-support/dell-ecoloop-essential-briefcase-14-16-cc3624-datasheet.pdf",
@@ -1419,7 +1424,9 @@
         "value": "שחור"
       }
     ],
-    "images": []
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/carrying-cases/cc3624/media-gallery/accessories-dell-ecoloop-briefcase-cc3624-bk-gallery-2.psd?fmt=jpeg&fit=constrain&wid=800&hei=600&bfc=off"
+    ]
   },
   "460-BDXV": {
     "source": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell-ecoloop-premier-slim-backpack-14-16-cp7625s-datasheet.pdf",
@@ -1486,7 +1493,9 @@
         "value": "Windows, macOS, Android, iOS"
       }
     ],
-    "images": []
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/headphones/eb525/media-gallery/earbuds-dell-eb525-gallery-1.psd?fmt=jpeg&fit=constrain&wid=800&hei=600&bfc=off"
+    ]
   },
   "570-BBMJ": {
     "source": "https://www.dell.com/en-in/shop/dell-mouse-wm118/apd/570-abcc/pc-accessories",
@@ -1627,7 +1636,9 @@
         "value": "79 גרם"
       }
     ],
-    "images": []
+    "images": [
+      "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/mouse/ms746/media-gallery/mouse-ms746-gray-gallery-1.psd?fmt=jpeg&fit=constrain&wid=800&hei=600&bfc=off"
+    ]
   },
   "580-ADHK": {
     "source": "https://www.delltechnologies.com/asset/en-us/products/electronics-and-accessories/technical-support/dell_multimedia_keyboard_kb216_data_sheet.pdf",

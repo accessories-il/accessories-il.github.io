@@ -444,9 +444,23 @@ function createProductCard(p) {
   imgWrap.setAttribute("tabindex", "0");
   imgWrap.setAttribute("aria-label", `פרטים נוספים על ${p.name}`);
   const img = document.createElement("img");
+  // תמונת הספק; אם היא חסומה - עוד ניסיון, אחר כך תמונת Dell, ובסוף כיתוב במקום סמל שבור
+  const dell = (state.extras[String(p.sku || "").trim().toUpperCase()]?.images || [])[0];
+  const backups = [p.image + (p.image.includes("?") ? "&" : "?") + "retry=1", dell].filter(Boolean);
+  img.onerror = () => {
+    const next = backups.shift();
+    if (next) {
+      img.src = next;
+      return;
+    }
+    const missing = document.createElement("span");
+    missing.className = "product-image-missing";
+    missing.textContent = "התמונה לא זמינה כרגע";
+    img.replaceWith(missing);
+  };
+  img.loading = "lazy";
   img.src = p.image;
   img.alt = p.name;
-  img.loading = "lazy";
   imgWrap.appendChild(img);
   imgWrap.addEventListener("click", () => openProductModal(p));
   imgWrap.addEventListener("keydown", (e) => {
@@ -639,6 +653,7 @@ function openProductModal(p) {
   const extras = state.extras[String(p.sku || "").trim().toUpperCase()];
   fillExtras(p, extras);
   let fullSpecs = Array.isArray(p.fullSpecs) ? p.fullSpecs : [];
+  if (extras && extras.hideSupplierSpecs) fullSpecs = []; // נתון שגוי אצל הספק
   if (extras) fullSpecs = [...(extras.specs || []), ...fullSpecs];
   const showFullSpecs = fullSpecs.length > 0;
   specsTitle.hidden = !showFullSpecs;
