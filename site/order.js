@@ -1,6 +1,6 @@
 // טופס הזמנה: לחיצה על "להזמנה" פותחת טופס, וההזמנה נשלחת ישר לממשק הניהול (admin.html) דרך שרת ההזמנות.
 (function () {
-  const ORDERS_API = "https://snowsuit-earmuff-linked.ngrok-free.dev/orders-api";
+  const ORDERS_API = "https://bizpro-orders.accessories-il.workers.dev/orders-api";
   document.body.insertAdjacentHTML("beforeend", `
   <dialog id="orderDialog" class="order-dialog" aria-labelledby="orderTitle"><form id="orderForm" novalidate>
     <button type="button" class="order-x" data-close aria-label="סגירה">&times;</button>
@@ -44,7 +44,7 @@
     try {
       const r = await fetch(ORDERS_API + "/new", {
         method: "POST",
-        headers: { "content-type": "application/json", "ngrok-skip-browser-warning": "1" },
+        headers: { "content-type": "application/json" },
         body: JSON.stringify({
           key: orderKey, prod: m[1] || "", sku: (m[2] || "").replace(/[\u200e\u200f]/g, "").trim(), qty: qty(),
           name: val("orderFirst") + " " + val("orderLast"), addr: val("orderAddr"), city: val("orderCity"), phone, mail: val("orderMail"),

@@ -51,7 +51,7 @@ form{padding:22px;display:grid;gap:12px}h2{margin:0;font-size:20px}
 </style>
 </head>
 <body class="locked">
-<form id="login"><h1>ניהול הזמנות</h1><label>סיסמה<input id="pw" type="password" autocomplete="new-password"></label><p id="lm" role="alert"></p><button class="b k">כניסה</button></form>
+<form id="login"><h1 id="lh">ניהול הזמנות</h1><label>סיסמה<input id="pw" type="password" autocomplete="new-password"></label><label id="pw2l" hidden>אותה סיסמה שוב<input id="pw2" type="password" autocomplete="new-password"></label><p id="lm" role="alert"></p><button class="b k" id="lb">כניסה</button></form>
 <header><div class="w"><h1>ניהול הזמנות</h1><div class="r"><button class="b k" id="add" type="button">הזמנה חדשה</button><button class="b" id="out" type="button">יציאה</button></div></div></header>
 <main class="w">
   <div id="st"></div>
@@ -85,7 +85,7 @@ const day=t=>new Date(t).toLocaleString('he-IL',{day:'numeric',month:'numeric',h
 function draw(){
  $('st').innerHTML=Object.keys(T).map(k=>`<button type="button" data-tab="${k}" aria-pressed="${tab===k}"><b class="${k}">${k==='all'?O.length:O.filter(o=>st(o)===k).length}</b><span>${T[k]}</span></button>`).join('');
  const q=$('q').value.trim().toLowerCase(),L=O.filter(o=>(tab==='all'||st(o)===tab)&&(!q||[o.id,o.name,o.phone,String(o.phone).replace(/\D/g,''),o.prod,o.sku,o.city,o.mail].join(' ').toLowerCase().includes(q)));
- $('list').innerHTML=state!=='ok'?`<p class="e">${state==='load'?'טוען הזמנות…':'אין קשר למחשב שמקבל את ההזמנות. ודאו שהוא דלוק ומחובר לאינטרנט.'}</p>`:L.length?L.map(o=>`<div class="c"><button type="button" class="s" data-open="${esc(o.id)}" aria-expanded="${open===o.id}"><span class="av">${esc(String(o.name||'?')[0])}</span><span class="i"><b>${esc(o.name)}</b><span>${esc(o.id)} · ${day(o.at)} · <bdi>${esc(o.prod)}</bdi></span></span><span class="tt">${nis(tot(o))}</span><span class="p ${st(o)}">${S[st(o)]}</span></button>${open===o.id?det(o):''}</div>`).join(''):'<p class="e">אין הזמנות להצגה.</p>';
+ $('list').innerHTML=state!=='ok'?`<p class="e">${state==='load'?'טוען הזמנות…':'אין קשר לשרת ההזמנות כרגע. בודק שוב כל 10 שניות.'}</p>`:L.length?L.map(o=>`<div class="c"><button type="button" class="s" data-open="${esc(o.id)}" aria-expanded="${open===o.id}"><span class="av">${esc(String(o.name||'?')[0])}</span><span class="i"><b>${esc(o.name)}</b><span>${esc(o.id)} · ${day(o.at)} · <bdi>${esc(o.prod)}</bdi></span></span><span class="tt">${nis(tot(o))}</span><span class="p ${st(o)}">${S[st(o)]}</span></button>${open===o.id?det(o):''}</div>`).join(''):'<p class="e">אין הזמנות להצגה.</p>';
 }
 const fl=(l,v,ltr)=>`<div><small>${l}</small>${ltr?`<bdi dir="ltr">${esc(v)||'–'}</bdi>`:esc(v)||'–'}</div>`;
 const det=o=>`<div class="d"><div class="g">${fl('מוצר',o.prod)}${fl('מק"ט',o.sku,1)}${fl('כמות ומחיר',`${o.qty} × ${nis(o.price)} + ${nis(o.ship)} משלוח`)}${fl('טלפון',o.phone,1)}${fl('אימייל',o.mail,1)}${fl('כתובת',[o.addr,o.city].filter(Boolean).join(', '))}${fl('חשבונית על שם',o.inv||o.name)}${fl('עדכונים על מבצעים',o.promo?'כן':'לא')}${fl('הערת הלקוח',o.note)}</div>
@@ -114,10 +114,10 @@ $('f').onsubmit=async e=>{e.preventDefault();const v=i=>$(i).value.trim();
  try{const id=await db.add({name:v('first')+' '+v('last'),prod:v('prod'),sku:v('sku'),qty:Math.max(1,+v('qty')||1),price:+v('price')||0,ship:+v('ship')||0,addr:v('addr'),city:v('city'),phone:v('phone'),mail:v('mail'),inv:v('inv'),note:v('note'),promo:$('promo').checked});
   $('f').reset();$('dlg').close();tab='all';open=id;draw()}catch{$('msg').textContent='השמירה נכשלה, נסו שוב'}finally{$('save').disabled=false}};
 draw();
-const API="https://snowsuit-earmuff-linked.ngrok-free.dev/orders-api";
+const API="https://bizpro-orders.accessories-il.workers.dev/orders-api";
 let token=''; // נשמר בזיכרון הדף בלבד: כל כניסה או רענון דורשים סיסמה
 const keep=t=>{token=t};
-async function call(p,m='GET',b){const r=await fetch(API+p,{method:m,headers:{'content-type':'application/json','ngrok-skip-browser-warning':'1',...(token&&{authorization:'Bearer '+token})},body:b&&JSON.stringify(b),signal:AbortSignal.timeout(15000)});
+async function call(p,m='GET',b){const r=await fetch(API+p,{method:m,headers:{'content-type':'application/json',...(token&&{authorization:'Bearer '+token})},body:b&&JSON.stringify(b),signal:AbortSignal.timeout(15000)});
  if(r.status===401&&p!=='/login'){keep('');lock()}if(!r.ok)throw Object.assign(new Error('http'),{status:r.status});return r.json()}
 let timer,last='';
 const lock=()=>{clearTimeout(timer);O=[];last='';state='load';document.body.classList.add('locked')};
@@ -125,12 +125,23 @@ async function sync(){clearTimeout(timer);const t=token;try{const v=await call('
  catch{if(token&&state!=='err'){state='err';last='';draw()}}if(token)timer=setTimeout(sync,10000)}
 db={update:async(id,v)=>{await call('/orders/'+id,'PATCH',v);O=O.map(o=>o.id===id?{...o,...v}:o);if(v.st)draw()},del:async id=>{await call('/orders/'+id,'DELETE');O=O.filter(o=>o.id!==id);draw()},add:async o=>{const {id}=await call('/orders','POST',o);await sync();return id}};
 const enter=()=>{document.body.classList.remove('locked');draw();sync()};
-$('login').onsubmit=async e=>{e.preventDefault();$('lm').textContent='';try{const r=await call('/login','POST',{password:$('pw').value});$('pw').value='';keep(r.token);enter()}catch(x){$('lm').textContent=x.status===401?'סיסמה שגויה':x.status===429?'יותר מדי ניסיונות. נסו שוב בעוד רבע שעה.':x.status===409?'עוד לא נבחרה סיסמה במחשב.':'אין קשר למחשב שמקבל את ההזמנות. ודאו שהוא דלוק.'}};
+// הסיסמה לא נשלחת לשרת: הדפדפן מעבד אותה (PBKDF2) ושולח רק את התוצאה
+const hx=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+async function proof(pw,salt){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);return hx(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode(salt),iterations:600000},k,256))}
+// בחירת סיסמה ראשונה, רק דרך הקישור שההתקנה פותחת (admin.html#setup=...)
+let setupKey=(location.hash.match(/^#setup=([0-9a-f]{32,})$/)||[])[1]||'';
+if(setupKey){history.replaceState(null,'',location.pathname);$('lh').textContent='בחירת סיסמה למנהל';$('pw2l').hidden=false;$('lb').textContent='שמירת הסיסמה'}
+async function choose(){const a=$('pw').value;if(a.length<8){$('lm').textContent='הסיסמה צריכה להיות באורך 8 תווים לפחות';return}if(a!==$('pw2').value){$('lm').textContent='שתי הסיסמאות לא זהות';return}
+ const salt=hx(crypto.getRandomValues(new Uint8Array(16)));
+ const r=await fetch(API+'/setup',{method:'POST',headers:{'content-type':'application/json','x-setup-key':setupKey},body:JSON.stringify({salt,proof:await proof(a,salt)}),signal:AbortSignal.timeout(15000)}).catch(()=>null);
+ if(!r?.ok){$('lm').textContent=r?.status===409?'הקישור הזה כבר שימש לבחירת סיסמה. רעננו את הדף והיכנסו.':r?.status===401?'הקישור לא תקין. הריצו שוב את קובץ ההתקנה.':'אין קשר לשרת ההזמנות. נסו שוב.';return}
+ setupKey='';$('pw').value=$('pw2').value='';$('pw2l').hidden=true;$('lh').textContent='ניהול הזמנות';$('lb').textContent='כניסה';$('lm').textContent='הסיסמה נשמרה. עכשיו היכנסו איתה.';$('pw').focus()}
+$('login').onsubmit=async e=>{e.preventDefault();$('lm').textContent='';if($('lb').disabled)return;$('lb').disabled=true;try{if(setupKey)return await choose();const {salt}=await call('/salt'),r=await call('/login','POST',{proof:await proof($('pw').value,salt)});$('pw').value='';keep(r.token);enter()}catch(x){$('lm').textContent=x.status===401?'סיסמה שגויה':x.status===429?'יותר מדי ניסיונות. נסו שוב בעוד רבע שעה.':x.status===409?'עוד לא נבחרה סיסמה.':'אין קשר לשרת ההזמנות. נסו שוב בעוד רגע.'}finally{$('lb').disabled=false}};
 $('out').onclick=async()=>{try{await call('/logout','POST')}catch{}keep('');lock()};
 // ביטול כניסות שנשמרו בדפדפן בגרסה קודמת
-try{const old=localStorage.getItem('ordersToken');if(old){localStorage.removeItem('ordersToken');fetch(API+'/logout',{method:'POST',headers:{authorization:'Bearer '+old,'ngrok-skip-browser-warning':'1'}}).catch(()=>{})}}catch{}
+try{const old=localStorage.getItem('ordersToken');if(old){localStorage.removeItem('ordersToken');fetch(API+'/logout',{method:'POST',headers:{authorization:'Bearer '+old}}).catch(()=>{})}}catch{}
 addEventListener('pageshow',e=>{if(e.persisted){keep('');lock()}});
-addEventListener('pagehide',()=>{if(token)fetch(API+'/logout',{method:'POST',keepalive:true,headers:{authorization:'Bearer '+token,'ngrok-skip-browser-warning':'1'}}).catch(()=>{})});
+addEventListener('pagehide',()=>{if(token)fetch(API+'/logout',{method:'POST',keepalive:true,headers:{authorization:'Bearer '+token}}).catch(()=>{})});
 }
 </script>
 </body>
