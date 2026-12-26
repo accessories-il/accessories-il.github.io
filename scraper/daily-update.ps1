@@ -40,6 +40,14 @@ if ($scrapeExitCode -ne 0) {
 
 git add site/data/products.json 2>&1 | ForEach-Object { Write-Log $_ }
 
+# The monitors site (site/monitors). A failure here does not stop the accessories update.
+npm run scrape:monitors 2>&1 | ForEach-Object { Write-Log $_ }
+if ($LASTEXITCODE -eq 0) {
+    git add site/monitors/data/products.json site/monitors/images/products 2>&1 | ForEach-Object { Write-Log $_ }
+} else {
+    Write-Log "Monitors scraper failed - keeping the previous monitors data"
+}
+
 git diff --cached --quiet
 $hasChanges = ($LASTEXITCODE -ne 0)
 
