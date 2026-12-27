@@ -347,7 +347,7 @@ function renderFilterFields() {
     list.className = "checkbox-list";
 
     for (const value of values) {
-      const id = `f-${field.key}-${String(value).replace(/\W+/g, "_")}`;
+      const id = `f-${field.key}-${values.indexOf(value)}`;
       const wrapper = document.createElement("label");
       wrapper.setAttribute("for", id);
 
@@ -455,6 +455,7 @@ function createProductCard(p) {
     }
     const missing = document.createElement("span");
     missing.className = "product-image-missing";
+    missing.setAttribute("aria-hidden", "true"); // השם המלא כבר נקרא מהכרטיס
     missing.textContent = "התמונה לא זמינה כרגע";
     img.replaceWith(missing);
   };
