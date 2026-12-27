@@ -9,8 +9,8 @@
     <p id="orderProduct" class="order-product"></p>
     <label>כמות<input id="orderQty" type="number" min="1" max="99" value="1" inputmode="numeric"></label>
     <div class="order-two"><label>שם פרטי *<input id="orderFirst" autocomplete="given-name"></label><label>שם משפחה *<input id="orderLast" autocomplete="family-name"></label></div>
-    <div class="order-two"><label>רחוב ומספר בית *<input id="orderAddr" autocomplete="street-address"></label><label>עיר *<input id="orderCity" autocomplete="address-level2"></label></div>
-    <label>טלפון *<input id="orderPhone" type="tel" autocomplete="tel" dir="ltr"></label>
+    <div class="order-two"><label>רחוב ומספר בית *<input id="orderAddr" autocomplete="address-line1"></label><label>מספר דירה (אם יש)<input id="orderApt" maxlength="8" autocomplete="address-line2"></label></div>
+    <div class="order-two"><label>עיר *<input id="orderCity" autocomplete="address-level2"></label><label>טלפון *<input id="orderPhone" type="tel" autocomplete="tel" dir="ltr"></label></div>
     <label>כתובת אימייל *<input id="orderMail" type="email" autocomplete="email" dir="ltr"></label>
     <label>הערות להזמנה<input id="orderNote" placeholder="לדוגמה, הערות למסירה"></label>
     <label>חשבונית על שם<input id="orderInv"></label>
@@ -32,6 +32,11 @@
   const $ = (id) => document.getElementById(id);
   const val = (id) => $(id).value.replace(/\s+/g, " ").trim();
   const TOTAL = /במחיר ₪([\d,.]+) \+ ₪([\d,.]+) משלוח, סה"כ ₪[\d,.]+/;
+  // "הרצל 1 דירה 34". גם מי שכתב "דירה 34" בשדה הדירה יקבל את המילה פעם אחת
+  const fullAddr = () => {
+    const apt = val("orderApt").replace(/^(מספר )?דירה\s*/, "");
+    return val("orderAddr") + (apt ? " דירה " + apt : "");
+  };
   let base = "";
   let orderKey = "";
 
@@ -48,7 +53,7 @@
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
           key: orderKey, prod: m[1] || "", sku: (m[2] || "").replace(/[\u200e\u200f]/g, "").trim(), qty: qty(),
-          name: val("orderFirst") + " " + val("orderLast"), addr: val("orderAddr"), city: val("orderCity"), phone, mail: val("orderMail"),
+          name: val("orderFirst") + " " + val("orderLast"), addr: fullAddr(), city: val("orderCity"), phone, mail: val("orderMail"),
           inv: val("orderInv"), note: ["אתר המסכים", !priced() && "בקשה להצעת מחיר", val("orderNote"), tag && "Service Tag: " + tag].filter(Boolean).join(" | "),
           promo: $("orderPromo").checked, terms: true,
         }),
