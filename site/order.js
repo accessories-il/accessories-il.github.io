@@ -110,7 +110,13 @@
       [$("orderTerms").checked, "orderTerms", "צריך לאשר את התקנון"],
     ].find(([ok]) => !ok);
     $("orderError").textContent = bad ? bad[2] : "";
-    if (bad) return $(bad[1]).focus();
+    document.querySelectorAll("#orderForm [aria-invalid]").forEach((x) => { x.removeAttribute("aria-invalid"); x.removeAttribute("aria-describedby"); });
+    if (bad) {
+      const field = $(bad[1]);
+      field.setAttribute("aria-invalid", "true");
+      field.setAttribute("aria-describedby", "orderError");
+      return field.focus();
+    }
     sendDirect(phone);
   });
 })();
