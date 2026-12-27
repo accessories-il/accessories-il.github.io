@@ -482,6 +482,7 @@ function createProductCard(p) {
     }
     const missing = document.createElement("span");
     missing.className = "product-image-missing";
+    missing.setAttribute("aria-hidden", "true"); // השם המלא כבר נקרא מהכרטיס
     missing.textContent = "התמונה לא זמינה כרגע";
     img.replaceWith(missing);
   };
