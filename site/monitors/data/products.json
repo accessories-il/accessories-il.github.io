@@ -6739,7 +6739,8 @@
   "warranty_years": 3,
   "ports": [
    "HDMI",
-   "DisplayPort"
+   "DisplayPort",
+   "Thunderbolt"
   ],
   "panel": "OLED",
   "features": [
@@ -9408,6 +9409,7 @@
    "HDMI",
    "DisplayPort",
    "USB-C",
+   "Thunderbolt",
    "רשת"
   ],
   "panel": "OLED",

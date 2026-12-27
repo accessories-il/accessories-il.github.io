@@ -808,7 +808,12 @@
     "warranty_years": 1,
     "color": "שחור",
     "connectivity": null,
-    "fullSpecs": []
+    "fullSpecs": [
+      {
+        "label": "סינון אחריות",
+        "value": "1Year"
+      }
+    ]
   },
   {
     "sku": "580-ADHZ",
