@@ -28,9 +28,30 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
+      # המסכים בכתובת הראשית והאביזרים תחת /accessories. התיקיות במאגר לא זזות,
+      # ולכן העדכון היומי ממשיך כרגיל. כתובות ישנות מופנות לחדשות.
+      - name: Arrange site
+        run: |
+          set -euo pipefail
+          mkdir -p _out/accessories _out/monitors
+          cp -r site/monitors/. _out/
+          cp -r site/. _out/accessories/
+          rm -rf _out/accessories/monitors
+          cp -r site/mail _out/mail
+          go() { printf '<!DOCTYPE html><html lang="he"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>מעבר לכתובת החדשה</title><script>location.replace("%s"+location.search+location.hash)</script></head><body><a href="%s">מעבר לכתובת החדשה</a></body></html>' "$1" "$1"; }
+          go /accessories/admin.html > _out/admin.html
+          go / > _out/monitors/index.html
+          go /terms.html > _out/monitors/terms.html
+          sed -i 's#href="\.\./admin\.html#href="accessories/admin.html#' _out/index.html
+          keys=$(jq -c '[.[] | .category, (.sku | tostring | ascii_upcase)] | unique' site/data/products.json)
+          printf '<script>(function(){var k=%s,c=new URLSearchParams(location.search).get("cat"),s=decodeURIComponent(location.hash.slice(1)).toUpperCase();if(k.includes(c)||k.includes(s))location.replace("/accessories/"+location.search+location.hash)})()</script>\n' "$keys" > _old.html
+          sed -i '/<meta charset/r _old.html' _out/index.html
+          grep -q 'location.replace("/accessories/"' _out/index.html
+          grep -q 'href="accessories/admin.html' _out/index.html
+
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: "./site"
+          path: "./_out"
 
   deploy:
     environment:
