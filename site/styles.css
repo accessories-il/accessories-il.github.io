@@ -853,3 +853,10 @@ body {
   .hero-bar.mobile-only { display: block; }
   .hero-bar .toggle-filters-btn { display: block; margin: 0; }
 }
+
+/* מעבר בין אתר המסכים לאתר האביזרים */
+.site-switch { display: flex; justify-content: center; gap: 8px; padding: 8px 16px; background: #fff; border-bottom: 1px solid var(--border); }
+.site-switch a { min-width: 120px; padding: 9px 22px; border-radius: 999px; text-align: center; font-weight: 700; line-height: 1.4; color: var(--brand-dark); text-decoration: none; }
+.site-switch a:hover { background: var(--bg); }
+.site-switch a[aria-current] { background: var(--brand-dark); color: #fff; }
+.site-switch a:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
