@@ -854,9 +854,16 @@ body {
   .hero-bar .toggle-filters-btn { display: block; margin: 0; }
 }
 
-/* מעבר בין אתר המסכים לאתר האביזרים */
-.site-switch { display: flex; justify-content: center; gap: 8px; padding: 8px 16px; background: #fff; border-bottom: 1px solid var(--border); }
-.site-switch a { min-width: 120px; padding: 9px 22px; border-radius: 999px; text-align: center; font-weight: 700; line-height: 1.4; color: var(--brand-dark); text-decoration: none; }
-.site-switch a:hover { background: var(--bg); }
-.site-switch a[aria-current] { background: var(--brand-dark); color: #fff; }
-.site-switch a:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+/* מעבר בין אתר המסכים לאתר האביזרים: בראש האזור הכחול של הבאנר, מעל הכותרת */
+.hero-text { flex-direction: column; align-items: flex-start; justify-content: flex-start; padding-top: 16px; }
+.hero h1 { margin-block: auto; }
+.site-switch { position: relative; z-index: 1; display: flex; gap: 8px; margin-bottom: 16px; }
+.site-switch a { padding: 7px clamp(13px, 1.4vw, 20px); border: 1.5px solid rgba(255, 255, 255, 0.85); border-radius: 999px; font-size: 0.95rem; font-weight: 700; line-height: 1.4; white-space: nowrap; color: #fff; background: rgba(3, 45, 90, 0.35); text-decoration: none; }
+.site-switch a:hover { background: rgba(3, 45, 90, 0.7); }
+.site-switch a[aria-current] { background: #fff; border-color: #fff; color: var(--brand-dark); }
+.site-switch a:focus-visible { outline: 3px solid #ffbf00; outline-offset: 2px; }
+@media (max-width: 900px) {
+  .hero-text { padding-top: 16px; }
+  .site-switch { margin-bottom: 20px; }
+  .site-switch a { padding: 9px 20px; font-size: 1rem; }
+}
