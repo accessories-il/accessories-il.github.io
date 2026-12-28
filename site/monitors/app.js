@@ -37,7 +37,6 @@ const CATEGORY_CONFIG = {
 const CATEGORY_ORDER = Object.keys(CATEGORY_CONFIG);
 
 // הכפתורים בשורה העליונה, לפי הסדר. cat = מחלקה אחת מהנתונים; test = שימוש שחוצה מחלקות
-const flat = (p) => !(p.features || []).includes("מסך קעור");
 const TABS = [
   // דגמים פשוטים (סדרות E, SE, S) בגודל 22–27 אינץ', בלי מסכי גיימינג
   { id: "student", label: "סטודנטים ותלמידים", test: (p) => ["home", "business"].includes(p.category) && /\b(?:SE|S|E)\d{4}/.test(p.name) && p.size >= 21 && p.size <= 27 },
@@ -45,8 +44,6 @@ const TABS = [
   { id: "gaming", label: "גיימינג", cat: "gaming" },
   { id: "video", label: "שיחות וידאו", cat: "video" },
   { id: "ultrasharp", label: "UltraSharp - עיצוב וגרפיקה", cat: "ultrasharp" },
-  // מסכים שנוח להעמיד זה ליד זה: שטוחים, 24–27 אינץ', עם גובה מתכוונן
-  { id: "multi", label: "כמה מסכים יחד", test: (p) => ["home", "business", "ultrasharp"].includes(p.category) && flat(p) && p.size >= 24 && p.size <= 27 && (p.features || []).includes("גובה מתכוונן") },
 ];
 
 // טבלת המפרט של הספק באנגלית: שם השורה בעברית, לפי סדר ההצגה. שורה שלא מופיעה כאן לא מוצגת.
@@ -85,7 +82,7 @@ const state = {
   links: {}, // קישורים רשמיים של Dell לפי מק"ט: דף מוצר, תלת-ממד, סרטון (data/product-links.json)
   prices: {}, // מק"ט -> מחיר ללקוח (data/prices.json)
   selectedCategories: new Set(), // ריק = כל הקטגוריות
-  tab: null, // כפתור עליון עם test (סטודנטים, כמה מסכים)
+  tab: null, // כפתור עליון עם test (סטודנטים)
   activeFilters: {}, // key -> Set of selected values
   searchText: "",
 };
