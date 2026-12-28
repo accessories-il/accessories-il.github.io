@@ -382,5 +382,4 @@
   }
 
   form.addEventListener("submit", (e) => { e.preventDefault(); run(); });
-  document.querySelectorAll("#advisor [data-example]").forEach((b) => b.addEventListener("click", () => { input.value = b.dataset.example; run(); }));
 })(typeof window === "undefined" ? globalThis : window);

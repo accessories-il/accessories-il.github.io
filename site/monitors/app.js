@@ -36,6 +36,16 @@ const CATEGORY_CONFIG = {
 };
 const CATEGORY_ORDER = Object.keys(CATEGORY_CONFIG);
 
+function isForGraphics(p) {
+  const [, w, h] = (p.resolution || "").match(/(\d{4})×(\d{4})/) || [0, 0, 0];
+  if (+h < 1440 || p.category === "gaming" || p.category === "video") return false;
+  if (p.category === "ultrasharp") return true;
+  const x = state.extras[String(p.sku || "").trim().toUpperCase()];
+  const text = x ? [x.intro, ...(x.highlights || []), ...(x.specs || []).map((s) => s.value)].join(" | ") : "";
+  const pct = (re) => Math.max(0, ...[...text.matchAll(re)].map((m) => +m[1]));
+  return pct(/([\d.]+)% DCI-P3/g) >= 93 || (+w >= 3840 && pct(/([\d.]+)% sRGB/g) >= 99);
+}
+
 // הכפתורים בשורה העליונה, לפי הסדר. cat = מחלקה אחת מהנתונים; test = שימוש שחוצה מחלקות
 const flat = (p) => !(p.features || []).includes("מסך קעור");
 const TABS = [
@@ -45,6 +55,8 @@ const TABS = [
   { id: "gaming", label: "גיימינג", cat: "gaming" },
   { id: "video", label: "שיחות וידאו", cat: "video" },
   { id: "ultrasharp", label: "UltraSharp", cat: "ultrasharp" },
+  // QHD ומעלה: סדרת UltraSharp, או צבע רחב (93% DCI-P3 ומעלה), או 4K עם 99% sRGB. בלי גיימינג ושיחות וידאו
+  { id: "graphics", label: "גרפיקה ועיבוד תמונות", test: isForGraphics },
   // מסכים שנוח להעמיד זה ליד זה: שטוחים, 24–27 אינץ', עם גובה מתכוונן
   { id: "multi", label: "כמה מסכים יחד", test: (p) => ["home", "business", "ultrasharp"].includes(p.category) && flat(p) && p.size >= 24 && p.size <= 27 && (p.features || []).includes("גובה מתכוונן") },
 ];
