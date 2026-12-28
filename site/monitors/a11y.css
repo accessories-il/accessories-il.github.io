@@ -35,6 +35,8 @@ html.a11y--font body, html.a11y--font body * { font-family: Arial, "Segoe UI", s
 html.a11y--contrast { --text: #000; --text-muted: #1a1a1a; --border: #000; --bg: #fff; --card-bg: #fff; --brand: #0039a6; --brand-dark: #001f5c; }
 html.a11y--contrast body :is(p, span, h1, h2, h3, li, label, dd, dt, td, th) { color: #000 !important; }
 html.a11y--contrast .site-header, html.a11y--contrast .site-header * { color: #fff !important; background-color: #001f5c !important; }
+html.a11y--contrast .hero h1, html.a11y--contrast .hero h1 span { color: #fff !important; }
+html.a11y--contrast .hero-wedge::after { background: #001f5c; }
 html.a11y--contrast .product-card, html.a11y--contrast .filters-panel-inner, html.a11y--contrast .modal-card { border: 2px solid #000 !important; }
 html.a11y--contrast :is(.whatsapp-btn, .details-btn, .order-btn) { background: #000 !important; color: #fff !important; border: 2px solid #000 !important; }
 /* פילטר אחד על כל הדף: קל לדפדפן, ולא יוצר שכבות כבדות */

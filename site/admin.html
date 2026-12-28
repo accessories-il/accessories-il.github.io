@@ -5,8 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ניהול הזמנות אביזרים</title>
 <meta name="robots" content="noindex">
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!-- הדף מריץ רק את הקוד שכאן. אחרי שינוי בסקריפט צריך לעדכן את ה-sha256 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kXamgMxaj69TeafNc3SJYMyIW4CiH7qYvHmGOU1u5yw='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://bizpro-orders.accessories-il.workers.dev; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <style>
+@font-face{font-family:Heebo;font-weight:400 600;font-display:swap;src:url(fonts/heebo-hebrew-500-normal.woff2) format("woff2");unicode-range:U+0590-05FF,U+200E-200F}
+@font-face{font-family:Heebo;font-weight:700 900;font-display:swap;src:url(fonts/heebo-hebrew-900-normal.woff2) format("woff2");unicode-range:U+0590-05FF,U+200E-200F}
 :root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#12161c);--sf:light-dark(#fff,#1b212a);--ink:light-dark(#1c2430,#edf0f4);--gray:light-dark(#5d6470,#a9b1bd);--line:light-dark(#e4e6ea,#303844);--field:light-dark(#f5f6f8,#232a35);
 --new:light-dark(#8a5f12,#e8b765);--work:light-dark(#1a6a7a,#6cc6d8);--sent:light-dark(#6a4bac,#b9a2ec);--done:light-dark(#217a4e,#6fd3a1);--off:light-dark(#b23326,#ff9a8d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -73,6 +77,8 @@ form{padding:22px;display:grid;gap:12px}h2{margin:0;font-size:20px}
   <div class="r"><button class="b k" type="submit" id="save">שמירה</button><button class="b" type="button" id="x">ביטול</button></div>
 </form></dialog>
 <script>
+// הממשק לא נפתח בתוך מסגרת של אתר אחר (הגנה מהתחזות)
+if(top!==self){document.body.textContent='';throw new Error('frame')}
 {
 let P=[];
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
