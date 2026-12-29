@@ -244,7 +244,31 @@
     return { picks, crit, exact: fewest === 0 };
   }
 
-  root.MonitorAdvisor = { parse, recommend, facts, criteria };
+  // ---------- חיפוש ישיר לפי מק"ט, דגם או שם ----------
+  // מחזיר null כשזו בקשה רגילה, ורשימה (אולי ריקה) כשהלקוח כתב מק"ט או שם של סדרה
+  const bare = (s) => String(s || "").toLowerCase().replace(/[\s\-–_.\/"'\u200e\u200f]/g, "");
+  function lookup(products, raw) {
+    const list = products.filter((p) => p.inStock || p.incoming === true || p.onRequest === true);
+    const text = String(raw || "").toLowerCase().replace(/[\u200e\u200f]/g, "").trim();
+    const skus = (p) => [p.sku, p.firstSku].filter(Boolean).map(bare);
+    // מק"ט מלא, גם בתוך משפט וגם בלי מקפים
+    const codes = [...text.matchAll(/\b(?:(?:op|al|in|lt)[ -]?rd ?\d{2}[ -]?\d{4,5}|dlmo[a-z0-9]{4,})\b/g)].map((m) => bare(m[0]));
+    if (codes.length) return list.filter((p) => skus(p).some((s) => codes.includes(s)));
+    const only = bare(text.replace(/מק"?ט|דגם|מספר/g, ""));
+    const same = list.filter((p) => skus(p).includes(only));
+    if (same.length) return same;
+    // רק הספרות האחרונות של המק"ט
+    if (/^\d{5}$/.test(only)) return list.filter((p) => skus(p).some((s) => s.endsWith(only)));
+    // שם סדרה: Alienware, UltraSharp 27
+    if (/alienware|ultra ?sharp/.test(text)) {
+      const words = text.replace(/ultra sharp/g, "ultrasharp").split(/\s+/);
+      const hit = list.filter((p) => words.every((w) => p.name.toLowerCase().includes(w)));
+      if (hit.length) return hit;
+    }
+    return null;
+  }
+
+  root.MonitorAdvisor = { parse, recommend, facts, criteria, lookup };
   if (typeof document === "undefined") return;
 
   // ---------- תצוגה ----------
@@ -301,10 +325,33 @@
     return c;
   }
 
+  function closeButton(label) {
+    const b = el("button", "link-btn", label); b.type = "button";
+    b.addEventListener("click", () => { out.hidden = true; out.replaceChildren(); input.value = ""; input.focus(); });
+    return b;
+  }
+
+  function showFound(found) {
+    if (!found.length) {
+      ask();
+      out.firstChild.textContent = "המק\"ט הזה לא נמצא באתר או לא זמין כרגע. שלוש שאלות קצרות ונמליץ על מסך אחר:";
+      return;
+    }
+    const lead = el("p", "adv-lead", found.length === 1 ? "המסך שחיפשתם:" : `נמצאו ${found.length} מסכים:`);
+    lead.tabIndex = -1;
+    const grid = el("div", "adv-grid");
+    found.forEach((p) => grid.append(card({ p, why: [], miss: [] })));
+    out.replaceChildren(lead, grid, closeButton("סגירת התוצאות"));
+    lead.focus({ preventScroll: true });
+    out.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+  }
+
   function run() {
     const q = parse(input.value);
     if (!q.text) { input.focus(); return; }
     out.hidden = false;
+    const found = lookup(state.products, input.value);
+    if (found) { showFound(found); return; }
     if (!q.understood && q.want.other) { out.replaceChildren(el("p", "adv-lead", "באתר הזה יש רק מסכים. כתבו לנו לאיזה שימוש המסך, ונמליץ.")); return; }
     if (!q.understood && !q.want.cheap && !q.money) { ask(); return; }
     const r = recommend(state.products, state.extras, q);
@@ -329,11 +376,10 @@
     if (q.want.print) notes.push("לעבודת דפוס מומלץ לכייל את המסך מדי פעם. ב-U3226Q יש מד צבע מובנה.");
     if (q.want.console) notes.push("קצב הרענון בקונסולה תלוי גם בקונסולה ובמשחק, ויכול להיות נמוך מהמרבי של המסך.");
     for (const n of notes) out.append(el("p", "adv-note", n));
-    const clear = el("button", "link-btn", "סגירת ההמלצות"); clear.type = "button"; clear.addEventListener("click", () => { out.hidden = true; out.replaceChildren(); input.value = ""; input.focus(); }); out.append(clear);
+    out.append(closeButton("סגירת ההמלצות"));
     lead.focus({ preventScroll: true });
     out.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
   }
 
   form.addEventListener("submit", (e) => { e.preventDefault(); run(); });
-  document.querySelectorAll("#advisor [data-example]").forEach((b) => b.addEventListener("click", () => { input.value = b.dataset.example; run(); }));
 })(typeof window === "undefined" ? globalThis : window);

@@ -36,6 +36,16 @@ const CATEGORY_CONFIG = {
 };
 const CATEGORY_ORDER = Object.keys(CATEGORY_CONFIG);
 
+// הכפתורים בשורה העליונה, לפי הסדר. cat = מחלקה אחת מהנתונים; test = שימוש שחוצה מחלקות
+const TABS = [
+  // דגמים פשוטים (סדרות E, SE, S) בגודל 22–27 אינץ', בלי מסכי גיימינג
+  { id: "student", label: "סטודנטים ותלמידים", test: (p) => ["home", "business"].includes(p.category) && /\b(?:SE|S|E)\d{4}/.test(p.name) && p.size >= 21 && p.size <= 27 },
+  { id: "business", label: "עבודה במשרד", cat: "business" },
+  { id: "gaming", label: "גיימינג", cat: "gaming" },
+  { id: "video", label: "שיחות וידאו", cat: "video" },
+  { id: "ultrasharp", label: "UltraSharp - עיצוב וגרפיקה", cat: "ultrasharp" },
+];
+
 // טבלת המפרט של הספק באנגלית: שם השורה בעברית, לפי סדר ההצגה. שורה שלא מופיעה כאן לא מוצגת.
 const SPEC_LABELS = [
   [["Display Area", "Size Inche"], "גודל תצוגה"], [["Maximum Resolution"], "רזולוציה מרבית"], [["Aspect Ratio"], "יחס תצוגה"], [["Panel Type"], "סוג פאנל"],
@@ -72,6 +82,7 @@ const state = {
   links: {}, // קישורים רשמיים של Dell לפי מק"ט: דף מוצר, תלת-ממד, סרטון (data/product-links.json)
   prices: {}, // מק"ט -> מחיר ללקוח (data/prices.json)
   selectedCategories: new Set(), // ריק = כל הקטגוריות
+  tab: null, // כפתור עליון עם test (סטודנטים)
   activeFilters: {}, // key -> Set of selected values
   searchText: "",
 };
@@ -207,10 +218,21 @@ async function loadData() {
 // מוצרים שאינם במלאי ואינם בדרך לא מוצגים באתר כלל - הלקוח לא אמור לראות ולבקש הצעת
 // מחיר על משהו שממילא לא זמין אצל הספק כרגע. אם לא נבחרה אף קטגוריה בסינון,
 // מוצגות כל הקטגוריות.
+function inTab(p) {
+  const tab = state.tab && TABS.find((t) => t.id === state.tab);
+  return !tab || tab.test(p);
+}
+
+function selectTab(tab) {
+  state.tab = tab?.test ? tab.id : null;
+  state.selectedCategories = new Set(tab?.cat ? [tab.cat] : []);
+}
+
 function visibleProducts() {
   return state.products.filter(
     (p) =>
       isAvailable(p) &&
+      inTab(p) &&
       (state.selectedCategories.size === 0 || state.selectedCategories.has(p.category || "business"))
   );
 }
@@ -250,53 +272,32 @@ function renderCategoryTabs() {
   const container = document.getElementById("categoryTabs");
   if (!container) return;
 
-  const counts = categoryCounts();
-  const presentCategories = CATEGORY_ORDER.filter((id) => counts[id] > 0);
+  const available = state.products.filter(isAvailable);
+  const tabs = TABS.filter((t) => available.some((p) => (t.test ? t.test(p) : (p.category || "business") === t.cat)));
 
   container.innerHTML = "";
-  if (presentCategories.length <= 1) {
-    container.hidden = true;
-    return;
-  }
-  container.hidden = false;
+  container.hidden = tabs.length === 0;
 
-  const isAllActive = state.selectedCategories.size === 0;
-
-  const allBtn = document.createElement("button");
-  allBtn.type = "button";
-  allBtn.className = "category-tab";
-  allBtn.classList.toggle("active", isAllActive);
-  allBtn.textContent = "הכל";
-  allBtn.addEventListener("click", () => {
-    if (isAllActive) return;
-    state.selectedCategories = new Set();
-    state.activeFilters = {};
-    state.searchText = "";
-    const searchInput = document.getElementById("searchInput");
-    if (searchInput) searchInput.value = "";
-    renderFilters();
-    renderProducts();
-  });
-  container.appendChild(allBtn);
-
-  for (const catId of presentCategories) {
-    const isActive = state.selectedCategories.size === 1 && state.selectedCategories.has(catId);
+  const add = (label, isActive, tab) => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "category-tab";
     btn.classList.toggle("active", isActive);
-    btn.textContent = CATEGORY_CONFIG[catId]?.label || catId;
+    btn.setAttribute("aria-pressed", String(isActive));
+    btn.textContent = label;
     btn.addEventListener("click", () => {
-      if (isActive) return;
-      state.selectedCategories = new Set([catId]);
+      selectTab(tab);
       state.activeFilters = {};
       state.searchText = "";
-      const searchInput = document.getElementById("searchInput");
-      if (searchInput) searchInput.value = "";
       renderFilters();
       renderProducts();
     });
     container.appendChild(btn);
+  };
+
+  add("הכל", !state.tab && state.selectedCategories.size === 0, null);
+  for (const t of tabs) {
+    add(t.label, t.test ? state.tab === t.id : !state.tab && state.selectedCategories.size === 1 && state.selectedCategories.has(t.cat), t);
   }
 }
 
@@ -334,6 +335,8 @@ function renderCategoryFilter() {
     checkbox.value = catId;
     checkbox.checked = state.selectedCategories.has(catId);
     checkbox.addEventListener("change", () => {
+      state.tab = null;
+      state.activeFilters = {};
       if (checkbox.checked) {
         state.selectedCategories.add(catId);
       } else {
@@ -416,7 +419,7 @@ function toggleFilterValue(key, value, checked) {
 }
 
 function matchesFilters(p) {
-  if (!isAvailable(p)) return false;
+  if (!isAvailable(p) || !inTab(p)) return false;
   if (state.selectedCategories.size > 0 && !state.selectedCategories.has(p.category || "business")) {
     return false;
   }
@@ -780,20 +783,11 @@ function renderProducts() {
   grid.hidden = filtered.length === 0;
 }
 
-function setupSearch() {
-  const input = document.getElementById("searchInput");
-  input.addEventListener("input", () => {
-    state.searchText = input.value.trim();
-    renderProducts();
-  });
-}
-
 function setupClearFilters() {
   document.getElementById("clearFiltersBtn").addEventListener("click", () => {
     state.activeFilters = {};
-    state.selectedCategories = new Set();
+    selectTab(null);
     state.searchText = "";
-    document.getElementById("searchInput").value = "";
     renderFilters();
     renderProducts();
   });
@@ -821,10 +815,11 @@ async function init() {
   await loadData();
   // קישור ישיר לתחום (למשל מהדיוור): ?cat=gaming
   const cat = new URLSearchParams(location.search).get("cat");
-  if (cat && CATEGORY_ORDER.includes(cat)) state.selectedCategories = new Set([cat]);
+  const tab = TABS.find((t) => t.id === cat);
+  if (tab) selectTab(tab);
+  else if (cat && CATEGORY_ORDER.includes(cat)) state.selectedCategories = new Set([cat]);
   renderFilters();
   renderProducts();
-  setupSearch();
   setupClearFilters();
   setupMobileFilters();
   setupModal();
