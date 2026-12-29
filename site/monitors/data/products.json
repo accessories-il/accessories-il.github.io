@@ -5480,10 +5480,127 @@
   "url": "https://cms.co.il/product/dell-pro-27-plus-qhd-2k-usb-c-hub-monitor-p2725de-27-0-hdmi-dp-rj45-height-pivot/",
   "source": "https://cms.co.il/wp-content/uploads/2024/04/P2725D.avif",
   "inStock": false,
-  "incoming": false,
+  "incoming": true,
   "rawSpec": "27' | QHD 2560 x 1440 at 100 Hz | Display Port, HDMI, USB-C | 3Year",
-  "fullSpecs": [],
-  "image": "https://cms.co.il/wp-content/uploads/2024/04/P2725D.avif",
+  "fullSpecs": [
+   {
+    "label": "Size Inche",
+    "value": "27\""
+   },
+   {
+    "label": "Display Area",
+    "value": "27\""
+   },
+   {
+    "label": "Aspect Ratio",
+    "value": "16:9"
+   },
+   {
+    "label": "Backlight Technology",
+    "value": "LED"
+   },
+   {
+    "label": "Antiglare",
+    "value": "YES"
+   },
+   {
+    "label": "Panel Type",
+    "value": "IPS"
+   },
+   {
+    "label": "Maximum Resolution",
+    "value": "QHD 2560 x 1440 at 100 Hz"
+   },
+   {
+    "label": "Viewing Angle",
+    "value": "178° vertical / 178° horizontal"
+   },
+   {
+    "label": "Contrast Ratio",
+    "value": "1500: 1 (typical)"
+   },
+   {
+    "label": "Pixel Size",
+    "value": "0.2331 mm"
+   },
+   {
+    "label": "Brightness",
+    "value": "350 cd/m² (typical)"
+   },
+   {
+    "label": "Response Time",
+    "value": "8 ms (normal); 5 ms (fast)"
+   },
+   {
+    "label": "Color Support",
+    "value": "99% sRGB (CIE 1931)"
+   },
+   {
+    "label": "Internal Speakers",
+    "value": "No"
+   },
+   {
+    "label": "Optional Soundbar",
+    "value": "Optional Soundbar – Slim Soundbar SB521A"
+   },
+   {
+    "label": "Connectivity",
+    "value": "1 HDMI QHD 2560 x 1440 100Hz 1 Display Port 1.4 2560 x 1440 100Hz) 1 DisplayPort (out) USB port 1 USB-C 5Gbps upstream port (DisplayPort 1.4 Alternate mode, Power Delivery up to 90W) 1 USB-C 5Gbp"
+   },
+   {
+    "label": "Security",
+    "value": "Security lock slot"
+   },
+   {
+    "label": "Height with stand",
+    "value": "525 mm"
+   },
+   {
+    "label": "Width",
+    "value": "612mm"
+   },
+   {
+    "label": "Depth",
+    "value": "185.0mm"
+   },
+   {
+    "label": "Height-adjustable",
+    "value": "YES"
+   },
+   {
+    "label": "Tilt",
+    "value": "YES"
+   },
+   {
+    "label": "Swivel",
+    "value": "YES"
+   },
+   {
+    "label": "Pivot",
+    "value": "YES"
+   },
+   {
+    "label": "VESA Mount",
+    "value": "VESA (100 mm x 100mm)"
+   },
+   {
+    "label": "Voltage Required",
+    "value": "100 VAC to 240 VAC / 50 Hz or 60 Hz ± 3 Hz / 1.5 A (typical)"
+   },
+   {
+    "label": "Power Consumption",
+    "value": "24 Watt"
+   },
+   {
+    "label": "Warranty",
+    "value": "3 שנים באתר הלקוח"
+   },
+   {
+    "label": "What's In the Box",
+    "value": "1 x DisplayPort to DisplayPort 1.4 cable – 1.80 m 1 x USB Type-A to Type-B 5Gbps cable – 1.80 m"
+   }
+  ],
+  "image": "images/products/OP-RD09-15943.avif",
   "size": 27,
   "resolution": "QHD (2560×1440)",
   "hz": 100,
@@ -5494,8 +5611,10 @@
    "USB-C",
    "רשת"
   ],
-  "panel": null,
+  "panel": "IPS",
   "features": [
+   "גובה מתכוונן",
+   "סיבוב לאורך",
    "תחנת עגינה מובנית"
   ],
   "category": "business"
