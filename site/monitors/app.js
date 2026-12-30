@@ -198,8 +198,10 @@ async function loadData() {
   }
   // רשימת החיבורים שאומתה מול Dell מחליפה את זו של הספק (USB-C = חיבור שמעביר גם תמונה)
   for (const p of products) {
-    const ports = state.extras[String(p.sku || "").trim().toUpperCase()]?.ports;
-    if (ports) p.ports = ports;
+    const x = state.extras[String(p.sku || "").trim().toUpperCase()];
+    if (x?.ports) p.ports = x.ports;
+    // שורות מפרט שגויות אצל הספק (hideSpecs) לא מוצגות ולא נמצאות בחיפוש, גם אחרי העדכון היומי
+    if (x?.hideSpecs) p.fullSpecs = (p.fullSpecs || []).filter((s) => !x.hideSpecs.includes(s.label));
   }
   // סדר המוצרים: לפי CATEGORY_ORDER, ובתוך כל מחלקה קודם במלאי ואז מלאי בדרך, לפי מחיר עולה
   const rank = (p) => {
